@@ -1,0 +1,3049 @@
+{
+  "$schema": "../culm.schema.json",
+  "id": "d5",
+  "title": "Guarantees and their limits · Culm docs",
+  "slug": "/overview-guarantees-and-their-limits",
+  "on": true,
+  "inMenu": false,
+  "inFooter": false,
+  "icon": "",
+  "root": {
+    "kind": "column",
+    "style": {
+      "base": {
+        "width": "fill",
+        "bg": "#262626",
+        "color": "#FFF9DF",
+        "align": "center"
+      }
+    },
+    "children": [
+      {
+        "kind": "column",
+        "slot": {
+          "align": "center"
+        },
+        "style": {
+          "base": {
+            "width": "fill",
+            "maxWidth": {
+              "n": 1200,
+              "unit": "px"
+            },
+            "borderLeft": {
+              "width": 1,
+              "color": "#3F3E39"
+            },
+            "borderRight": {
+              "width": 1,
+              "color": "#3F3E39"
+            }
+          }
+        },
+        "children": [
+          {
+            "kind": "row",
+            "style": {
+              "base": {
+                "width": "fill",
+                "align": "stretch"
+              },
+              "tablet": {
+                "direction": "column"
+              }
+            },
+            "children": [
+              {
+                "kind": "column",
+                "props": {
+                  "as": "aside"
+                },
+                "style": {
+                  "base": {
+                    "width": {
+                      "n": 264,
+                      "unit": "px"
+                    },
+                    "padding": [
+                      40,
+                      28,
+                      48,
+                      40
+                    ],
+                    "gap": 28,
+                    "borderRight": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    }
+                  },
+                  "tablet": {
+                    "width": "fill",
+                    "order": 2,
+                    "padding": [
+                      28,
+                      {
+                        "n": 4,
+                        "unit": "%"
+                      },
+                      28,
+                      {
+                        "n": 4,
+                        "unit": "%"
+                      }
+                    ],
+                    "borderRight": {
+                      "width": 0,
+                      "color": "#3F3E39"
+                    },
+                    "borderTop": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Get started"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p5n5"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Introduction",
+                              "link": {
+                                "page": "/"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5n6"
+                      }
+                    ],
+                    "id": "p5n4"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Concepts"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p5n8"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Overview",
+                              "link": {
+                                "page": "/overview"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5n9"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Plug-ins",
+                              "link": {
+                                "page": "/overview-plug-ins"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5na"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Changing a site",
+                              "link": {
+                                "page": "/overview-changing-a-site"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5nb"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Compiling",
+                              "link": {
+                                "page": "/overview-compiling"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5nc"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "■  ",
+                              "style": {
+                                "color": "#FF9400",
+                                "size": 11
+                              }
+                            },
+                            {
+                              "text": "Guarantees and their limits",
+                              "style": {
+                                "weight": 700
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5nd"
+                      }
+                    ],
+                    "id": "p5n7"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Folder sites"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p5nf"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The folder",
+                              "link": {
+                                "page": "/folder"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5ng"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Ids",
+                              "link": {
+                                "page": "/folder-ids"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5nh"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": ".culm/: Culm's own record",
+                              "link": {
+                                "page": "/folder-culm-culms-own-record"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5ni"
+                      }
+                    ],
+                    "id": "p5ne"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Agents"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p5nk"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The MCP server",
+                              "link": {
+                                "page": "/mcp-server"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5nl"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Every reply",
+                              "link": {
+                                "page": "/mcp-server-every-reply"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5nm"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Section profile (--sections)",
+                              "link": {
+                                "page": "/mcp-server-section-profile-sections"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5nn"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Full editing API (--full)",
+                              "link": {
+                                "page": "/mcp-server-full-editing-api-full"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5no"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Server instructions",
+                              "link": {
+                                "page": "/mcp-server-server-instructions"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5np"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Hosting the MCP server",
+                              "link": {
+                                "page": "/hosting-mcp"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5nq"
+                      }
+                    ],
+                    "id": "p5nj"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Apps"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p5ns"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Declared tools",
+                              "link": {
+                                "page": "/actions"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5nt"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What is not prevented",
+                              "link": {
+                                "page": "/actions-what-is-not-prevented"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5nu"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Islands and trust",
+                              "link": {
+                                "page": "/islands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5nv"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Live data",
+                              "link": {
+                                "page": "/live-data"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5nw"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The site policy",
+                              "link": {
+                                "page": "/policy"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5nx"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Packages",
+                              "link": {
+                                "page": "/packages"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5ny"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What an agent may do",
+                              "link": {
+                                "page": "/packages-what-an-agent-may-do"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5nz"
+                      }
+                    ],
+                    "id": "p5nr"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Reading and surfaces"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p5n11"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Reading: Markdown twins",
+                              "link": {
+                                "page": "/reading"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5n12"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Surfaces",
+                              "link": {
+                                "page": "/surfaces"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5n13"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Refusals",
+                              "link": {
+                                "page": "/surfaces-refusals"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5n14"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The patch",
+                              "link": {
+                                "page": "/surfaces-the-patch"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5n15"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Generative UI",
+                              "link": {
+                                "page": "/generative-ui"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5n16"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "MCP Apps view",
+                              "link": {
+                                "page": "/generative-ui-mcp-apps-view"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5n17"
+                      }
+                    ],
+                    "id": "p5n10"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Effects"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p5n19"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "GPU and WebAssembly",
+                              "link": {
+                                "page": "/gpu"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5n1a"
+                      }
+                    ],
+                    "id": "p5n18"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Packages"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p5n1c"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The culm command",
+                              "link": {
+                                "page": "/cli"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5n1d"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The surface package",
+                              "link": {
+                                "page": "/surface-package"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5n1e"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The WebMCP package",
+                              "link": {
+                                "page": "/webmcp-package"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5n1f"
+                      }
+                    ],
+                    "id": "p5n1b"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "More"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p5n1h"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Benchmarks",
+                              "link": {
+                                "url": "https://culm.dev/compare"
+                              },
+                              "style": {
+                                "color": "#ADA897"
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p5n1i"
+                      }
+                    ],
+                    "id": "p5n1g"
+                  }
+                ],
+                "id": "p5n3"
+              },
+              {
+                "kind": "column",
+                "slot": {
+                  "grow": 1,
+                  "align": "start"
+                },
+                "props": {
+                  "as": "article"
+                },
+                "style": {
+                  "base": {
+                    "gap": 18,
+                    "maxWidth": {
+                      "n": 800,
+                      "unit": "px"
+                    },
+                    "width": "fill",
+                    "padding": [
+                      40,
+                      {
+                        "n": 4,
+                        "unit": "%"
+                      },
+                      72,
+                      {
+                        "n": 4,
+                        "unit": "%"
+                      }
+                    ]
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Concepts"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 13,
+                        "color": "#ADA897"
+                      }
+                    },
+                    "id": "p5n1k"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "h1",
+                      "runs": [
+                        {
+                          "text": "Guarantees and their limits"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 46,
+                        "weight": 800,
+                        "lineHeight": 1.04,
+                        "letterSpacing": -0.03,
+                        "balance": true
+                      },
+                      "phone": {
+                        "size": 30
+                      }
+                    },
+                    "id": "p5n1l"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "What the code holds today, each backed by tests:"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p5n1m"
+                  },
+                  {
+                    "kind": "list",
+                    "props": {
+                      "marker": "disc"
+                    },
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          22
+                        ],
+                        "color": "#E9E3CB",
+                        "width": "fill"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "validateSite",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, "
+                                },
+                                {
+                                  "text": "migrate",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, "
+                                },
+                                {
+                                  "text": "checkRows",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, the three compile functions, "
+                                },
+                                {
+                                  "text": "plan",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, "
+                                },
+                                {
+                                  "text": "apply",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, "
+                                },
+                                {
+                                  "text": "restore",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, the four reads, "
+                                },
+                                {
+                                  "text": "catalogue",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, "
+                                },
+                                {
+                                  "text": "diffSites",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, "
+                                },
+                                {
+                                  "text": "runChecks",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " and "
+                                },
+                                {
+                                  "text": "compareReports",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " return problems for bad input and do not throw. "
+                                },
+                                {
+                                  "text": "buildIdentity",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " rejects when its input cannot be written as JSON."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n1p"
+                          }
+                        ],
+                        "id": "p5n1o"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "No operation changes the document it is given."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n1r"
+                          }
+                        ],
+                        "id": "p5n1q"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A batch is saved whole or not at all, a request key applies once, and a reply of a read never passes "
+                                },
+                                {
+                                  "text": "READ_CAP",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n1t"
+                          }
+                        ],
+                        "id": "p5n1s"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Culm writes every byte of HTML through one writer with one escape function. A text, an attribute value, a page title or a row cannot open a tag."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n1v"
+                          }
+                        ],
+                        "id": "p5n1u"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Addresses are limited to "
+                                },
+                                {
+                                  "text": "http",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, "
+                                },
+                                {
+                                  "text": "https",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, "
+                                },
+                                {
+                                  "text": "mailto",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, in-page anchors and in-site paths. Anything else writes no "
+                                },
+                                {
+                                  "text": "href",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " or "
+                                },
+                                {
+                                  "text": "src",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n1x"
+                          }
+                        ],
+                        "id": "p5n1w"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Every value from the document that reaches CSS is checked first as a known keyword, a number or a colour."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n1z"
+                          }
+                        ],
+                        "id": "p5n1y"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A file path produced by "
+                                },
+                                {
+                                  "text": "compileSite",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " comes from a validated slug and cannot leave the bundle."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n21"
+                          }
+                        ],
+                        "id": "p5n20"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "The same document, rows and options compile to the same bytes."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n23"
+                          }
+                        ],
+                        "id": "p5n22"
+                      }
+                    ],
+                    "id": "p5n1n"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "What the tools add, each backed by tests:"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p5n24"
+                  },
+                  {
+                    "kind": "list",
+                    "props": {
+                      "marker": "disc"
+                    },
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          22
+                        ],
+                        "color": "#E9E3CB",
+                        "width": "fill"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A folder loaded and written back with no change leaves every file byte for byte the same, comments included. A write to a file that changed since it was loaded is "
+                                },
+                                {
+                                  "text": "SOURCE_CONFLICT",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " and changes nothing."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n27"
+                          }
+                        ],
+                        "id": "p5n26"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Every problem and measure finding on a folder site names a file and a line."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n29"
+                          }
+                        ],
+                        "id": "p5n28"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "culm dev",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, "
+                                },
+                                {
+                                  "text": "culm mcp --port",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " and the measure runner bind or serve "
+                                },
+                                {
+                                  "text": "127.0.0.1",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " only. The loader reads inside the project folder only, and "
+                                },
+                                {
+                                  "text": "culm build",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " deletes only inside an output folder that holds a manifest it wrote."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n2b"
+                          }
+                        ],
+                        "id": "p5n2a"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Measure never downloads a browser and never contacts an address outside the compiled bundle. "
+                                },
+                                {
+                                  "text": "build",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " and "
+                                },
+                                {
+                                  "text": "dev",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " make no network request."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n2d"
+                          }
+                        ],
+                        "id": "p5n2c"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "The dev server's reload code is in no file "
+                                },
+                                {
+                                  "text": "build",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " writes."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n2f"
+                          }
+                        ],
+                        "id": "p5n2e"
+                      }
+                    ],
+                    "id": "p5n25"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "What it does not do:"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p5n2g"
+                  },
+                  {
+                    "kind": "list",
+                    "props": {
+                      "marker": "disc"
+                    },
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          22
+                        ],
+                        "color": "#E9E3CB",
+                        "width": "fill"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Culm builds local files; it does not publish them to a host, and it runs no backend. A built page can sign a visitor in to a web service you declare, in the visitor's browser; the service decides what the key unlocks, and a page marked \"signed-in only\" is still a public file ("
+                                },
+                                {
+                                  "text": "app/live-data.md",
+                                  "link": {
+                                    "page": "/live-data"
+                                  }
+                                },
+                                {
+                                  "text": ")."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n2j"
+                          }
+                        ],
+                        "id": "p5n2i"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A plug-in named in "
+                                },
+                                {
+                                  "text": "culm.json",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " runs as code with your rights, and a caller that can write the files can bypass every operation. Both are stated in \"What this does not protect\" in "
+                                },
+                                {
+                                  "text": "folder-sites.md",
+                                  "link": {
+                                    "page": "/folder"
+                                  }
+                                },
+                                {
+                                  "text": "."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n2l"
+                          }
+                        ],
+                        "id": "p5n2k"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Measure covers the default state of each part. Hover, focus, open and other states are listed as skipped, not measured."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n2n"
+                          }
+                        ],
+                        "id": "p5n2m"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A removed or moved page does not rewrite the links that pointed at it. The result says which links now lead nowhere."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n2p"
+                          }
+                        ],
+                        "id": "p5n2o"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A plug-in's block functions and rules are ordinary code that runs with the product's rights. Culm checks what they return. It does not sandbox them."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n2r"
+                          }
+                        ],
+                        "id": "p5n2q"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "The site policy limits what a page loads and where its scripts and forms send things. It does not restrict navigation, and on a host that cannot send headers it is only a "
+                                },
+                                {
+                                  "text": "<meta>",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " ("
+                                },
+                                {
+                                  "text": "app/policy.md",
+                                  "link": {
+                                    "page": "/policy"
+                                  }
+                                },
+                                {
+                                  "text": ")."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n2t"
+                          }
+                        ],
+                        "id": "p5n2s"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "An in-page island is trusted code that can read the sign-in key. A framed island can leak the rows it was granted, and WebRTC egress from a frame is open (measured in Chromium with the test driver's flags dropped; Safari and Firefox not run) ("
+                                },
+                                {
+                                  "text": "app/islands.md",
+                                  "link": {
+                                    "page": "/islands"
+                                  }
+                                },
+                                {
+                                  "text": ")."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n2v"
+                          }
+                        ],
+                        "id": "p5n2u"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A package's approval is disclosure, not a review, and the lock file needs code review. A shell with a pseudo-terminal could still approve a package, as it could edit the lock by hand ("
+                                },
+                                {
+                                  "text": "app/packages.md",
+                                  "link": {
+                                    "page": "/packages"
+                                  }
+                                },
+                                {
+                                  "text": ")."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p5n2x"
+                          }
+                        ],
+                        "id": "p5n2w"
+                      }
+                    ],
+                    "id": "p5n2h"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "h1",
+                      "runs": [
+                        {
+                          "text": "Package layout"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 46,
+                        "weight": 800,
+                        "lineHeight": 1.04,
+                        "letterSpacing": -0.03,
+                        "balance": true
+                      }
+                    },
+                    "id": "p5n2y"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "@culmjs/core",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " exports its public names from the package root, and by area from "
+                        },
+                        {
+                          "text": "/document",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "/style",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "/layout",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "/scripts",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "/registry",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "/validate",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "/data",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "/compile",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "/ops",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " and "
+                        },
+                        {
+                          "text": "/measure",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠. A test pins the exact set of names the root exports, so a new public name is always a deliberate change."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p5n2z"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Inside, the code is layered in this order: "
+                        },
+                        {
+                          "text": "scripts",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "document",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "style",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "layout",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "registry",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "validate",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "data",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "compile",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "ops",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "measure",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠. A script fails the build when a layer imports from a later one."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p5n30"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "@culmjs/tools",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " is a separate package. Its source imports "
+                        },
+                        {
+                          "text": "@culmjs/core",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " by its public sub-paths only, never by a relative path into another package, and the lint rules hold that boundary. "
+                        },
+                        {
+                          "text": "@culmjs/webmcp",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " is a third package, a plug-in; its source imports only the root of "
+                        },
+                        {
+                          "text": "@culmjs/core",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " and its own files, and the lint rules hold that too. "
+                        },
+                        {
+                          "text": "@culmjs/surface",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " is a fourth package; its source imports the root of "
+                        },
+                        {
+                          "text": "@culmjs/core",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "@culmjs/core/internal/projection",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " and "
+                        },
+                        {
+                          "text": "@culmjs/core/scripts",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, and "
+                        },
+                        {
+                          "text": "mount.js",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " bundles what it uses. "
+                        },
+                        {
+                          "text": "npm test",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " needs no browser and no network; the tests that open Chrome are in "
+                        },
+                        {
+                          "text": "packages/tools/__browser__",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "packages/webmcp/__browser__",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " and "
+                        },
+                        {
+                          "text": "packages/surface/__browser__",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " and run with "
+                        },
+                        {
+                          "text": "npm run test:browser",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p5n31"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "justify": "between",
+                        "gap": 28,
+                        "wrap": true,
+                        "width": "fill",
+                        "padding": [
+                          28,
+                          0,
+                          0,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Previous"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 13,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p5n34"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Compiling",
+                                  "link": {
+                                    "page": "/overview-compiling"
+                                  },
+                                  "style": {
+                                    "color": "#FFF9DF",
+                                    "weight": 700
+                                  }
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17
+                              }
+                            },
+                            "id": "p5n35"
+                          }
+                        ],
+                        "id": "p5n33"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Next"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 13,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p5n37"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "The folder",
+                                  "link": {
+                                    "page": "/folder"
+                                  },
+                                  "style": {
+                                    "color": "#FFF9DF",
+                                    "weight": 700
+                                  }
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17
+                              }
+                            },
+                            "id": "p5n38"
+                          }
+                        ],
+                        "id": "p5n36"
+                      }
+                    ],
+                    "id": "p5n32"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Edit this page on GitHub",
+                          "link": {
+                            "url": "https://github.com/Culmjs/core/blob/main/docs/overview.md"
+                          },
+                          "style": {
+                            "color": "#ADA897"
+                          }
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 13
+                      }
+                    },
+                    "id": "p5n39"
+                  }
+                ],
+                "id": "p5n1j"
+              }
+            ],
+            "id": "p5n2"
+          }
+        ],
+        "id": "p5n1"
+      }
+    ],
+    "id": "p5n0"
+  }
+}

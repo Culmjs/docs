@@ -1,0 +1,557 @@
+{
+  "$schema": "./culm.schema.json",
+  "name": "Culm docs",
+  "centreMaxWidth": true,
+  "look": {
+    "id": "culm",
+    "name": "Culm",
+    "family": "Minimal",
+    "brand": "#FF9400",
+    "ink": "#FFF9DF",
+    "bg": "#262626",
+    "headingFont": "up:archivo",
+    "bodyFont": "up:archivo",
+    "corners": 0,
+    "dark": "light",
+    "headingWeight": 800
+  },
+  "styles": {
+    "colors": [
+      {
+        "id": "ink",
+        "name": "Ink",
+        "value": "#FFF9DF"
+      },
+      {
+        "id": "canvas",
+        "name": "Canvas",
+        "value": "#262626"
+      },
+      {
+        "id": "brand",
+        "name": "Brand",
+        "value": "#FF9400"
+      },
+      {
+        "id": "muted",
+        "name": "Muted",
+        "value": "#ADA897"
+      },
+      {
+        "id": "line",
+        "name": "Line",
+        "value": "#3F3E39"
+      }
+    ],
+    "text": [
+      {
+        "id": "eyebrow",
+        "name": "Eyebrow",
+        "decl": {
+          "font": "up:archivo",
+          "size": 11,
+          "color": "muted",
+          "weight": 600,
+          "upper": true,
+          "letterSpacing": 0.12
+        }
+      },
+      {
+        "id": "body",
+        "name": "Body",
+        "decl": {
+          "font": "up:archivo",
+          "size": 17,
+          "color": "ink",
+          "weight": 400,
+          "lineHeight": 1.6
+        }
+      },
+      {
+        "id": "lead",
+        "name": "Lead",
+        "decl": {
+          "font": "up:archivo",
+          "size": 20,
+          "color": "muted",
+          "weight": 400,
+          "lineHeight": 1.5
+        }
+      },
+      {
+        "id": "h3",
+        "name": "H3",
+        "decl": {
+          "font": "up:archivo",
+          "size": 24,
+          "color": "ink",
+          "weight": 600,
+          "lineHeight": 1.25
+        }
+      },
+      {
+        "id": "h2",
+        "name": "H2",
+        "decl": {
+          "font": "up:archivo",
+          "size": 32,
+          "color": "ink",
+          "weight": 700,
+          "lineHeight": 1.2
+        }
+      },
+      {
+        "id": "h1",
+        "name": "H1",
+        "decl": {
+          "font": "up:archivo",
+          "size": 48,
+          "color": "ink",
+          "weight": 700,
+          "lineHeight": 1.1
+        }
+      }
+    ],
+    "space": {
+      "xs": 4,
+      "s": 8,
+      "m": 16,
+      "l": 24,
+      "xl": 40,
+      "2xl": 64
+    },
+    "shadows": [
+      {
+        "id": "card",
+        "name": "Card",
+        "value": "soft"
+      }
+    ],
+    "textRange": {
+      "min": 11,
+      "max": 96,
+      "displayMax": 240
+    }
+  },
+  "fonts": [
+    "sys:sans",
+    "sys:mono",
+    "up:archivo"
+  ],
+  "languages": [
+    {
+      "code": "en"
+    }
+  ],
+  "pages": [
+    "index.json",
+    "overview.json",
+    "overview-plug-ins.json",
+    "overview-changing-a-site.json",
+    "overview-compiling.json",
+    "overview-guarantees-and-their-limits.json",
+    "folder.json",
+    "folder-ids.json",
+    "folder-culm-culms-own-record.json",
+    "mcp-server.json",
+    "mcp-server-every-reply.json",
+    "mcp-server-section-profile-sections.json",
+    "mcp-server-full-editing-api-full.json",
+    "mcp-server-server-instructions.json",
+    "hosting-mcp.json",
+    "actions.json",
+    "actions-what-is-not-prevented.json",
+    "islands.json",
+    "live-data.json",
+    "policy.json",
+    "packages.json",
+    "packages-what-an-agent-may-do.json",
+    "reading.json",
+    "surfaces.json",
+    "surfaces-refusals.json",
+    "surfaces-the-patch.json",
+    "generative-ui.json",
+    "generative-ui-mcp-apps-view.json",
+    "gpu.json",
+    "cli.json",
+    "surface-package.json",
+    "webmcp-package.json"
+  ],
+  "header": {
+    "kind": "column",
+    "id": "header",
+    "name": "Header",
+    "style": {
+      "base": {
+        "width": "fill",
+        "bg": "#262626",
+        "color": "#FFF9DF",
+        "align": "center",
+        "borderBottom": {
+          "width": 1,
+          "color": "#3F3E39"
+        }
+      }
+    },
+    "children": [
+      {
+        "kind": "row",
+        "slot": {
+          "align": "center"
+        },
+        "style": {
+          "base": {
+            "width": "fill",
+            "maxWidth": {
+              "n": 1200,
+              "unit": "px"
+            },
+            "align": "center",
+            "justify": "between",
+            "gap": 14,
+            "padding": [
+              14,
+              {
+                "n": 4,
+                "unit": "%"
+              },
+              14,
+              {
+                "n": 4,
+                "unit": "%"
+              }
+            ],
+            "borderLeft": {
+              "width": 1,
+              "color": "#3F3E39"
+            },
+            "borderRight": {
+              "width": 1,
+              "color": "#3F3E39"
+            }
+          },
+          "phone": {
+            "direction": "row",
+            "wrap": true
+          }
+        },
+        "children": [
+          {
+            "kind": "image",
+            "props": {
+              "assetId": "culm-logo-reverse.svg",
+              "alt": "Culm"
+            },
+            "style": {
+              "base": {
+                "width": {
+                  "n": 162,
+                  "unit": "px"
+                },
+                "height": {
+                  "n": 47,
+                  "unit": "px"
+                }
+              },
+              "phone": {
+                "width": {
+                  "n": 90,
+                  "unit": "px"
+                },
+                "height": {
+                  "n": 26,
+                  "unit": "px"
+                }
+              }
+            },
+            "id": "hd1"
+          },
+          {
+            "kind": "row",
+            "props": {
+              "as": "nav"
+            },
+            "style": {
+              "base": {
+                "align": "center",
+                "gap": 28
+              },
+              "phone": {
+                "direction": "row",
+                "gap": 12,
+                "wrap": true
+              }
+            },
+            "children": [
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "culm.dev",
+                      "link": {
+                        "url": "https://culm.dev"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "hd3"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "Docs",
+                      "link": {
+                        "page": "/"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "hd4"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "Benchmarks",
+                      "link": {
+                        "url": "https://culm.dev/compare"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "hd5"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "GitHub",
+                      "link": {
+                        "url": "https://github.com/Culmjs/core"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "hd6"
+              }
+            ],
+            "id": "hd2"
+          }
+        ],
+        "id": "hd0"
+      }
+    ]
+  },
+  "footer": {
+    "kind": "column",
+    "id": "footer",
+    "name": "Footer",
+    "style": {
+      "base": {
+        "width": "fill",
+        "bg": "#262626",
+        "color": "#FFF9DF",
+        "align": "center",
+        "borderTop": {
+          "width": 1,
+          "color": "#3F3E39"
+        }
+      }
+    },
+    "children": [
+      {
+        "kind": "row",
+        "slot": {
+          "align": "center"
+        },
+        "style": {
+          "base": {
+            "width": "fill",
+            "maxWidth": {
+              "n": 1200,
+              "unit": "px"
+            },
+            "align": "center",
+            "justify": "between",
+            "gap": 14,
+            "padding": [
+              14,
+              {
+                "n": 4,
+                "unit": "%"
+              },
+              14,
+              {
+                "n": 4,
+                "unit": "%"
+              }
+            ],
+            "borderLeft": {
+              "width": 1,
+              "color": "#3F3E39"
+            },
+            "borderRight": {
+              "width": 1,
+              "color": "#3F3E39"
+            }
+          },
+          "phone": {
+            "direction": "row",
+            "wrap": true
+          }
+        },
+        "children": [
+          {
+            "kind": "text",
+            "props": {
+              "level": "p",
+              "runs": [
+                {
+                  "text": "Culm docs · MIT licence"
+                }
+              ]
+            },
+            "style": {
+              "base": {
+                "size": 13,
+                "color": "#ADA897"
+              }
+            },
+            "id": "ft1"
+          },
+          {
+            "kind": "row",
+            "props": {
+              "as": "nav"
+            },
+            "style": {
+              "base": {
+                "align": "center",
+                "gap": 28
+              },
+              "phone": {
+                "direction": "row",
+                "gap": 12,
+                "wrap": true
+              }
+            },
+            "children": [
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "culm.dev",
+                      "link": {
+                        "url": "https://culm.dev"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "ft3"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "Source",
+                      "link": {
+                        "url": "https://github.com/Culmjs/core"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "ft4"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "Brand assets",
+                      "link": {
+                        "url": "https://github.com/Culmjs/core/tree/main/docs/brand"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "ft5"
+              }
+            ],
+            "id": "ft2"
+          }
+        ],
+        "id": "ft0"
+      }
+    ]
+  }
+}

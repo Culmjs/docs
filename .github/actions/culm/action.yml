@@ -1,0 +1,60 @@
+name: Build a Culm site
+description: Installs Culm from a checkout of the core repository, builds the site, and uploads it as the GitHub Pages artifact.
+# The Culm packages are not on npm yet, so they are built from a checkout of Culmjs/core and installed from tarballs.
+inputs:
+  path:
+    description: The folder of the Culm site, relative to the repository root.
+    default: .
+  out:
+    description: The folder `culm build` writes to, relative to `path`.
+    default: dist
+  node-version:
+    description: The Node.js version. Culm needs 22.18 or later.
+    default: '22'
+  core-repo:
+    description: The repository that holds the Culm packages.
+    default: Culmjs/core
+  core-ref:
+    description: The branch, tag or commit of core-repo to build.
+    default: main
+  core-token:
+    description: A token that can read core-repo, needed only while it is private.
+    default: ''
+  upload:
+    description: Upload the built site as the GitHub Pages artifact. Set to false to only check that it builds.
+    default: 'true'
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: ${{ inputs.node-version }}
+    - uses: actions/checkout@v4
+      with:
+        repository: ${{ inputs.core-repo }}
+        ref: ${{ inputs.core-ref }}
+        path: .culm-core
+        token: ${{ inputs.core-token != '' && inputs.core-token || github.token }}
+    - name: Build the Culm packages
+      shell: bash
+      working-directory: .culm-core
+      run: |
+        npm ci
+        npm run pack:all
+    - name: Install the site
+      shell: bash
+      working-directory: ${{ inputs.path }}
+      run: |
+        npm install --no-audit --no-fund
+        npm install --no-audit --no-fund --no-save "$GITHUB_WORKSPACE"/.culm-core/.pack/culmjs-core-*.tgz "$GITHUB_WORKSPACE"/.culm-core/.pack/culmjs-tools-*.tgz
+    - name: Build the site
+      shell: bash
+      working-directory: ${{ inputs.path }}
+      env:
+        CULM_CORE: ${{ github.workspace }}/.culm-core/
+      run: npm run build
+    - name: Upload the site
+      if: ${{ inputs.upload == 'true' }}
+      uses: actions/upload-pages-artifact@v3
+      with:
+        path: ${{ inputs.path }}/${{ inputs.out }}
