@@ -151,7 +151,8 @@
     "overview-compiling.json",
     "overview-guarantees-and-their-limits.json",
     "folder.json",
-    "folder-ids.json",
+    "folder-the-files.json",
+    "folder-what-is-kept-when-culm-writes.json",
     "folder-culm-culms-own-record.json",
     "mcp-server.json",
     "mcp-server-every-reply.json",
@@ -240,7 +241,10 @@
             "kind": "image",
             "props": {
               "assetId": "culm-logo-reverse.svg",
-              "alt": "Culm"
+              "alt": "Culm docs, home",
+              "link": {
+                "page": "/"
+              }
             },
             "style": {
               "base": {

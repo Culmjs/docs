@@ -10,7 +10,7 @@ const barRow = (left, links, max) =>
 
 export const header = (max = 1200) =>
   col(
-    [barRow(img('culm-logo-reverse.svg', 'Culm', { width: px(162), height: px(47) }, { phone: { width: px(90), height: px(26) } }), [navLink('culm.dev', SITE), navLink('Docs', '/'), navLink('Benchmarks', SITE + '/compare'), navLink('GitHub', GH)], max)],
+    [barRow(img('culm-logo-reverse.svg', 'Culm docs, home', { width: px(162), height: px(47) }, { props: { link: { page: '/' } }, phone: { width: px(90), height: px(26) } }), [navLink('culm.dev', SITE), navLink('Docs', '/'), navLink('Benchmarks', SITE + '/compare'), navLink('GitHub', GH)], max)],
     { width: 'fill', bg: C.bg, color: C.text, align: 'center', borderBottom: LINE },
     { id: 'header', name: 'Header' },
   )
