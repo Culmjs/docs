@@ -273,7 +273,32 @@
           },
           {
             "required": [
+              "host"
+            ]
+          },
+          {
+            "required": [
+              "images"
+            ]
+          },
+          {
+            "required": [
               "features"
+            ]
+          },
+          {
+            "required": [
+              "limits"
+            ]
+          },
+          {
+            "required": [
+              "favicon"
+            ]
+          },
+          {
+            "required": [
+              "packages"
             ]
           },
           {
@@ -345,6 +370,27 @@
           },
           "additionalProperties": false
         },
+        "limits": {
+          "type": "object",
+          "properties": {
+            "css": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                {
+                  "const": false
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "favicon": {
+          "type": "string",
+          "pattern": "^assets/[^?#%]+\\.(?:ico|svg|png)$"
+        },
         "agents": {
           "type": "object",
           "properties": {
@@ -387,7 +433,27 @@
         },
         {
           "required": [
+            "host"
+          ]
+        },
+        {
+          "required": [
+            "images"
+          ]
+        },
+        {
+          "required": [
             "features"
+          ]
+        },
+        {
+          "required": [
+            "limits"
+          ]
+        },
+        {
+          "required": [
+            "favicon"
           ]
         },
         {
@@ -841,7 +907,8 @@
                   "properties": {
                     "every": {
                       "type": "number",
-                      "minimum": 5
+                      "minimum": 5,
+                      "maximum": 86400
                     }
                   },
                   "required": [
@@ -6268,7 +6335,8 @@
             },
             "height": {
               "type": "number"
-            }
+            },
+            "link": {}
           }
         },
         "style": {
