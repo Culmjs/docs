@@ -5,7 +5,7 @@
   "scripts": {
     "gen": "node scripts/build-site.mjs",
     "dev": "node scripts/build-site.mjs && culm dev",
-    "build": "node scripts/build-site.mjs && culm build",
+    "build": "node scripts/build-site.mjs && culm build && cp -R public/. dist/",
     "check": "culm check"
   },
   "dependencies": {
