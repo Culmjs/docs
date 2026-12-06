@@ -45,7 +45,7 @@ runs:
       shell: bash
       working-directory: ${{ inputs.path }}
       run: |
-        npm install --no-audit --no-fund
+        # One install: a site that lists @culmjs/* in package.json would 404 against npm if the tarballs came second.
         npm install --no-audit --no-fund --no-save "$GITHUB_WORKSPACE"/.culm-core/.pack/culmjs-core-*.tgz "$GITHUB_WORKSPACE"/.culm-core/.pack/culmjs-tools-*.tgz
     - name: Build the site
       shell: bash
