@@ -8,7 +8,7 @@ The pages are generated from the markdown that ships with the core repository (`
 
 ## Running locally
 
-Culm is not on npm yet, so the packages are built from a checkout of the core repository. Node.js 22.18 or later.
+This site builds against the core repository's main branch, which can be ahead of the npm release, so the packages are built from a checkout. Node.js 22.18 or later. To start your own site from npm, run `npx culmjs init my-site`.
 
 ```sh
 git clone https://github.com/Culmjs/core ../core
