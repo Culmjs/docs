@@ -1,6 +1,6 @@
 {
   "$schema": "../culm.schema.json",
-  "id": "de",
+  "id": "d17",
   "title": "Server instructions · Culm docs",
   "slug": "/mcp-server-server-instructions",
   "on": true,
@@ -129,7 +129,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pen5"
+                        "id": "p17n5"
                       },
                       {
                         "kind": "text",
@@ -153,10 +153,402 @@
                             "size": 15
                           }
                         },
-                        "id": "pen6"
+                        "id": "p17n6"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What Culm does and does not",
+                              "link": {
+                                "page": "/not-supported"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n7"
                       }
                     ],
-                    "id": "pen4"
+                    "id": "p17n4"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Guides"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p17n9"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Nodes at a glance",
+                              "link": {
+                                "page": "/nodes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17na"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Text and links",
+                              "link": {
+                                "page": "/nodes-text-and-links"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nb"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Values from a data source",
+                              "link": {
+                                "page": "/nodes-values-from-a-data-source"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nc"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A table whose head stays",
+                              "link": {
+                                "page": "/nodes-a-table-whose-head-stays"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nd"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "States, tabs and dialogs",
+                              "link": {
+                                "page": "/states"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17ne"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Forms",
+                              "link": {
+                                "page": "/forms"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nf"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A question that depends on an answer",
+                              "link": {
+                                "page": "/forms-a-question-that-depends-on-an-answer"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17ng"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Lists and rows",
+                              "link": {
+                                "page": "/lists"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nh"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Filter by a field",
+                              "link": {
+                                "page": "/lists-filter-by-a-field"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17ni"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Motion",
+                              "link": {
+                                "page": "/motion"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nj"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A card whose picture zooms",
+                              "link": {
+                                "page": "/motion-a-card-whose-picture-zooms"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nk"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Charts and shapes",
+                              "link": {
+                                "page": "/shapes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nl"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Every geometry",
+                              "link": {
+                                "page": "/shapes-every-geometry"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nm"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Write a plug-in",
+                              "link": {
+                                "page": "/plug-ins"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nn"
+                      }
+                    ],
+                    "id": "p17n8"
                   },
                   {
                     "kind": "column",
@@ -185,7 +577,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pen8"
+                        "id": "p17np"
                       },
                       {
                         "kind": "text",
@@ -209,7 +601,247 @@
                             "size": 15
                           }
                         },
-                        "id": "pen9"
+                        "id": "p17nq"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Nodes",
+                              "link": {
+                                "page": "/overview-nodes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nr"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Style layers and values",
+                              "link": {
+                                "page": "/overview-style-layers-and-values"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17ns"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Kinds and limits",
+                              "link": {
+                                "page": "/overview-kinds-and-limits"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nt"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Required content and text size",
+                              "link": {
+                                "page": "/overview-required-content-and-text-size"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nu"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Colours and shadows",
+                              "link": {
+                                "page": "/overview-colours-and-shadows"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nv"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Focus, buttons and linked blocks",
+                              "link": {
+                                "page": "/overview-focus-buttons-and-linked-blocks"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nw"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Menus and layers that open on hover",
+                              "link": {
+                                "page": "/overview-menus-and-layers-that-open-on-hover"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nx"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Shapes and placement",
+                              "link": {
+                                "page": "/overview-shapes-and-placement"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17ny"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "State and width layers",
+                              "link": {
+                                "page": "/overview-state-and-width-layers"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17nz"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Versions and migration",
+                              "link": {
+                                "page": "/overview-versions-and-migration"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n10"
                       },
                       {
                         "kind": "text",
@@ -233,7 +865,31 @@
                             "size": 15
                           }
                         },
-                        "id": "pena"
+                        "id": "p17n11"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Validation",
+                              "link": {
+                                "page": "/overview-validation"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n12"
                       },
                       {
                         "kind": "text",
@@ -257,7 +913,7 @@
                             "size": 15
                           }
                         },
-                        "id": "penb"
+                        "id": "p17n13"
                       },
                       {
                         "kind": "text",
@@ -281,7 +937,7 @@
                             "size": 15
                           }
                         },
-                        "id": "penc"
+                        "id": "p17n14"
                       },
                       {
                         "kind": "text",
@@ -289,9 +945,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Guarantees and their limits",
+                              "text": "Measure",
                               "link": {
-                                "page": "/overview-guarantees-and-their-limits"
+                                "page": "/overview-measure"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -305,10 +961,34 @@
                             "size": 15
                           }
                         },
-                        "id": "pend"
+                        "id": "p17n15"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A new site",
+                              "link": {
+                                "page": "/overview-a-new-site"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n16"
                       }
                     ],
-                    "id": "pen7"
+                    "id": "p17no"
                   },
                   {
                     "kind": "column",
@@ -337,7 +1017,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "penf"
+                        "id": "p17n18"
                       },
                       {
                         "kind": "text",
@@ -361,7 +1041,7 @@
                             "size": 15
                           }
                         },
-                        "id": "peng"
+                        "id": "p17n19"
                       },
                       {
                         "kind": "text",
@@ -385,7 +1065,7 @@
                             "size": 15
                           }
                         },
-                        "id": "penh"
+                        "id": "p17n1a"
                       },
                       {
                         "kind": "text",
@@ -393,9 +1073,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "What is kept when Culm writes",
+                              "text": "Pick a winner",
                               "link": {
-                                "page": "/folder-what-is-kept-when-culm-writes"
+                                "page": "/folder-pick-a-winner"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -409,7 +1089,55 @@
                             "size": 15
                           }
                         },
-                        "id": "peni"
+                        "id": "p17n1b"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Ids",
+                              "link": {
+                                "page": "/folder-ids"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n1c"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Commands",
+                              "link": {
+                                "page": "/folder-commands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n1d"
                       },
                       {
                         "kind": "text",
@@ -433,10 +1161,10 @@
                             "size": 15
                           }
                         },
-                        "id": "penj"
+                        "id": "p17n1e"
                       }
                     ],
-                    "id": "pene"
+                    "id": "p17n17"
                   },
                   {
                     "kind": "column",
@@ -465,7 +1193,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "penl"
+                        "id": "p17n1g"
                       },
                       {
                         "kind": "text",
@@ -489,7 +1217,7 @@
                             "size": 15
                           }
                         },
-                        "id": "penm"
+                        "id": "p17n1h"
                       },
                       {
                         "kind": "text",
@@ -513,7 +1241,7 @@
                             "size": 15
                           }
                         },
-                        "id": "penn"
+                        "id": "p17n1i"
                       },
                       {
                         "kind": "text",
@@ -537,7 +1265,7 @@
                             "size": 15
                           }
                         },
-                        "id": "peno"
+                        "id": "p17n1j"
                       },
                       {
                         "kind": "text",
@@ -561,7 +1289,7 @@
                             "size": 15
                           }
                         },
-                        "id": "penp"
+                        "id": "p17n1k"
                       },
                       {
                         "kind": "text",
@@ -588,7 +1316,31 @@
                             "size": 15
                           }
                         },
-                        "id": "penq"
+                        "id": "p17n1l"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Fonts, icons, borders and aliases",
+                              "link": {
+                                "page": "/mcp-server-fonts-icons-borders-and-aliases"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n1m"
                       },
                       {
                         "kind": "text",
@@ -612,10 +1364,10 @@
                             "size": 15
                           }
                         },
-                        "id": "penr"
+                        "id": "p17n1n"
                       }
                     ],
-                    "id": "penk"
+                    "id": "p17n1f"
                   },
                   {
                     "kind": "column",
@@ -644,7 +1396,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pent"
+                        "id": "p17n1p"
                       },
                       {
                         "kind": "text",
@@ -668,7 +1420,7 @@
                             "size": 15
                           }
                         },
-                        "id": "penu"
+                        "id": "p17n1q"
                       },
                       {
                         "kind": "text",
@@ -676,9 +1428,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "What is not prevented",
+                              "text": "What can carry a tool",
                               "link": {
-                                "page": "/actions-what-is-not-prevented"
+                                "page": "/actions-what-can-carry-a-tool"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -692,7 +1444,79 @@
                             "size": 15
                           }
                         },
-                        "id": "penv"
+                        "id": "p17n1r"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The input table",
+                              "link": {
+                                "page": "/actions-the-input-table"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n1s"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A waiting form shows the values it sends",
+                              "link": {
+                                "page": "/actions-a-waiting-form-shows-the-values-it-s"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n1t"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Turning tools on",
+                              "link": {
+                                "page": "/actions-turning-tools-on"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n1u"
                       },
                       {
                         "kind": "text",
@@ -716,7 +1540,31 @@
                             "size": 15
                           }
                         },
-                        "id": "penw"
+                        "id": "p17n1v"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Framed islands",
+                              "link": {
+                                "page": "/islands-framed-islands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n1w"
                       },
                       {
                         "kind": "text",
@@ -740,7 +1588,55 @@
                             "size": 15
                           }
                         },
-                        "id": "penx"
+                        "id": "p17n1x"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Values and their three lifetimes",
+                              "link": {
+                                "page": "/live-data-values-and-their-three-lifetimes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n1y"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Changing pages in place",
+                              "link": {
+                                "page": "/live-data-changing-pages-in-place"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n1z"
                       },
                       {
                         "kind": "text",
@@ -764,7 +1660,55 @@
                             "size": 15
                           }
                         },
-                        "id": "peny"
+                        "id": "p17n20"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "When you add a vendor script",
+                              "link": {
+                                "page": "/policy-when-you-add-a-vendor-script"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n21"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Limits",
+                              "link": {
+                                "page": "/policy-limits"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n22"
                       },
                       {
                         "kind": "text",
@@ -788,7 +1732,7 @@
                             "size": 15
                           }
                         },
-                        "id": "penz"
+                        "id": "p17n23"
                       },
                       {
                         "kind": "text",
@@ -796,9 +1740,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "What an agent may do",
+                              "text": "Approval",
                               "link": {
-                                "page": "/packages-what-an-agent-may-do"
+                                "page": "/packages-approval"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -812,10 +1756,10 @@
                             "size": 15
                           }
                         },
-                        "id": "pen10"
+                        "id": "p17n24"
                       }
                     ],
-                    "id": "pens"
+                    "id": "p17n1o"
                   },
                   {
                     "kind": "column",
@@ -844,7 +1788,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pen12"
+                        "id": "p17n26"
                       },
                       {
                         "kind": "text",
@@ -868,7 +1812,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pen13"
+                        "id": "p17n27"
                       },
                       {
                         "kind": "text",
@@ -892,7 +1836,31 @@
                             "size": 15
                           }
                         },
-                        "id": "pen14"
+                        "id": "p17n28"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Operations",
+                              "link": {
+                                "page": "/surfaces-operations"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n29"
                       },
                       {
                         "kind": "text",
@@ -916,7 +1884,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pen15"
+                        "id": "p17n2a"
                       },
                       {
                         "kind": "text",
@@ -924,9 +1892,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "The patch",
+                              "text": "Notices",
                               "link": {
-                                "page": "/surfaces-the-patch"
+                                "page": "/surfaces-notices"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -940,7 +1908,103 @@
                             "size": 15
                           }
                         },
-                        "id": "pen16"
+                        "id": "p17n2b"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What the page draws itself",
+                              "link": {
+                                "page": "/surfaces-what-the-page-draws-itself"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n2c"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Security",
+                              "link": {
+                                "page": "/surfaces-security"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n2d"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A surface in a page",
+                              "link": {
+                                "page": "/surface-in-a-page"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n2e"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Page tools",
+                              "link": {
+                                "page": "/surface-in-a-page-page-tools"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n2f"
                       },
                       {
                         "kind": "text",
@@ -964,7 +2028,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pen17"
+                        "id": "p17n2g"
                       },
                       {
                         "kind": "text",
@@ -972,9 +2036,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "MCP Apps view",
+                              "text": "Replay and restore",
                               "link": {
-                                "page": "/generative-ui-mcp-apps-view"
+                                "page": "/generative-ui-replay-and-restore"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -988,10 +2052,34 @@
                             "size": 15
                           }
                         },
-                        "id": "pen18"
+                        "id": "p17n2h"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Not built",
+                              "link": {
+                                "page": "/generative-ui-not-built"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n2i"
                       }
                     ],
-                    "id": "pen11"
+                    "id": "p17n25"
                   },
                   {
                     "kind": "column",
@@ -1020,7 +2108,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pen1a"
+                        "id": "p17n2k"
                       },
                       {
                         "kind": "text",
@@ -1044,10 +2132,10 @@
                             "size": 15
                           }
                         },
-                        "id": "pen1b"
+                        "id": "p17n2l"
                       }
                     ],
-                    "id": "pen19"
+                    "id": "p17n2j"
                   },
                   {
                     "kind": "column",
@@ -1076,7 +2164,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pen1d"
+                        "id": "p17n2n"
                       },
                       {
                         "kind": "text",
@@ -1100,7 +2188,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pen1e"
+                        "id": "p17n2o"
                       },
                       {
                         "kind": "text",
@@ -1124,7 +2212,55 @@
                             "size": 15
                           }
                         },
-                        "id": "pen1f"
+                        "id": "p17n2p"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "In the browser",
+                              "link": {
+                                "page": "/surface-package-in-the-browser"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n2q"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Streaming",
+                              "link": {
+                                "page": "/surface-package-streaming"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n2r"
                       },
                       {
                         "kind": "text",
@@ -1148,10 +2284,58 @@
                             "size": 15
                           }
                         },
-                        "id": "pen1g"
+                        "id": "p17n2s"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What a call does",
+                              "link": {
+                                "page": "/webmcp-package-what-a-call-does"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n2t"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Failures",
+                              "link": {
+                                "page": "/webmcp-package-failures"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p17n2u"
                       }
                     ],
-                    "id": "pen1c"
+                    "id": "p17n2m"
                   },
                   {
                     "kind": "column",
@@ -1180,7 +2364,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pen1i"
+                        "id": "p17n2w"
                       },
                       {
                         "kind": "text",
@@ -1203,13 +2387,13 @@
                             "size": 15
                           }
                         },
-                        "id": "pen1j"
+                        "id": "p17n2x"
                       }
                     ],
-                    "id": "pen1h"
+                    "id": "p17n2v"
                   }
                 ],
-                "id": "pen3"
+                "id": "p17n3"
               },
               {
                 "kind": "column",
@@ -1259,7 +2443,7 @@
                         "color": "#ADA897"
                       }
                     },
-                    "id": "pen1l"
+                    "id": "p17n2z"
                   },
                   {
                     "kind": "text",
@@ -1283,7 +2467,7 @@
                         "size": 30
                       }
                     },
-                    "id": "pen1m"
+                    "id": "p17n30"
                   },
                   {
                     "kind": "text",
@@ -1577,7 +2761,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pen1n"
+                    "id": "p17n31"
                   },
                   {
                     "kind": "text",
@@ -1765,7 +2949,7 @@
                           }
                         },
                         {
-                          "text": " reads it, so a package component is opaque), so the first request gives the guide, the pages and the starting outline. It is in the reply only, never in a tool description. When the reply would pass the read cap, the outline is cut first, then the pages (⁠"
+                          "text": " reads it, so a package component is opaque), so the first request gives the guide, the pages and the starting outline. It is in the reply only, never in a tool description. When the reply would pass the read cap, the outline is cut first, then the pages, then the plug-in block list (⁠"
                         },
                         {
                           "text": "cut",
@@ -1801,7 +2985,19 @@
                           }
                         },
                         {
-                          "text": " reads the rest); the guide is never cut. The reason is cost: in code mode Codex appends a server's "
+                          "text": " reads the rest of the outline and pages, but a cut block list cannot be read back through "
+                        },
+                        {
+                          "text": "find",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠; that takes thousands of blocks); the guide is never cut. The reason is cost: in code mode Codex appends a server's "
                         },
                         {
                           "text": "instructions",
@@ -1860,7 +3056,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pen1o"
+                    "id": "p17n32"
                   },
                   {
                     "kind": "text",
@@ -1879,9 +3075,12 @@
                         "lineHeight": 1.04,
                         "letterSpacing": -0.03,
                         "balance": true
+                      },
+                      "phone": {
+                        "size": 30
                       }
                     },
-                    "id": "pen1p"
+                    "id": "p17n33"
                   },
                   {
                     "kind": "text",
@@ -1909,7 +3108,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pen1q"
+                    "id": "p17n34"
                   },
                   {
                     "kind": "list",
@@ -1963,7 +3162,7 @@
                                   "text": " takes "
                                 },
                                 {
-                                  "text": "tool: { name, description, confirm? }",
+                                  "text": "tool: { name, description, confirm?, returns?, fields? }",
                                   "style": {
                                     "font": "sys:mono",
                                     "size": 14,
@@ -1983,7 +3182,31 @@
                                   }
                                 },
                                 {
-                                  "text": " clears it), and a node given to "
+                                  "text": " clears it; "
+                                },
+                                {
+                                  "text": "returns",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " is "
+                                },
+                                {
+                                  "text": "\"text\"",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " or a list of site values), and a node given to "
                                 },
                                 {
                                   "text": "insert",
@@ -2042,10 +3265,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen1t"
+                            "id": "p17n37"
                           }
                         ],
-                        "id": "pen1s"
+                        "id": "p17n36"
                       },
                       {
                         "kind": "column",
@@ -2102,6 +3325,29 @@
                                 },
                                 {
                                   "text": "setActs { tree, id, acts }",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E"
+                                  }
+                                },
+                                {
+                                  "text": "⁠, where an entry of "
+                                },
+                                {
+                                  "text": "acts",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " is a name or "
+                                },
+                                {
+                                  "text": "{ act, name?, description? }",
                                   "style": {
                                     "font": "sys:mono",
                                     "size": 14,
@@ -2216,10 +3462,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen1v"
+                            "id": "p17n39"
                           }
                         ],
-                        "id": "pen1u"
+                        "id": "p17n38"
                       },
                       {
                         "kind": "column",
@@ -2301,10 +3547,34 @@
                                   }
                                 },
                                 {
-                                  "text": " and "
+                                  "text": "⁠, "
                                 },
                                 {
                                   "text": "confirm",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, "
+                                },
+                                {
+                                  "text": "returns",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " and "
+                                },
+                                {
+                                  "text": "changes",
                                   "style": {
                                     "font": "sys:mono",
                                     "size": 14,
@@ -2336,10 +3606,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen1x"
+                            "id": "p17n3b"
                           }
                         ],
-                        "id": "pen1w"
+                        "id": "p17n3a"
                       },
                       {
                         "kind": "column",
@@ -2417,13 +3687,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen1z"
+                            "id": "p17n3d"
                           }
                         ],
-                        "id": "pen1y"
+                        "id": "p17n3c"
                       }
                     ],
-                    "id": "pen1r"
+                    "id": "p17n35"
                   },
                   {
                     "kind": "text",
@@ -2451,9 +3721,12 @@
                         "lineHeight": 1.04,
                         "letterSpacing": -0.03,
                         "balance": true
+                      },
+                      "phone": {
+                        "size": 30
                       }
                     },
-                    "id": "pen20"
+                    "id": "p17n3e"
                   },
                   {
                     "kind": "text",
@@ -2553,7 +3826,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pen21"
+                    "id": "p17n3f"
                   },
                   {
                     "kind": "text",
@@ -2576,7 +3849,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pen22"
+                    "id": "p17n3g"
                   },
                   {
                     "kind": "list",
@@ -2659,7 +3932,31 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠), rule "
+                                  "text": "⁠), or a "
+                                },
+                                {
+                                  "text": "restore",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " that takes "
+                                },
+                                {
+                                  "text": "required",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " off a node that still exists in the restored revision (rolling back to a revision before a required block was inserted is still allowed), rule "
                                 },
                                 {
                                   "text": "protected",
@@ -2682,10 +3979,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen25"
+                            "id": "p17n3j"
                           }
                         ],
-                        "id": "pen24"
+                        "id": "p17n3i"
                       },
                       {
                         "kind": "column",
@@ -2701,7 +3998,31 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "removing the site's text size range or widening it, rule "
+                                  "text": "removing the site's text size range or widening it (⁠"
+                                },
+                                {
+                                  "text": "setSiteStyles",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, or a "
+                                },
+                                {
+                                  "text": "restore",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " relative to head), rule "
                                 },
                                 {
                                   "text": "textRange",
@@ -2724,13 +4045,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen27"
+                            "id": "p17n3l"
                           }
                         ],
-                        "id": "pen26"
+                        "id": "p17n3k"
                       }
                     ],
-                    "id": "pen23"
+                    "id": "p17n3h"
                   },
                   {
                     "kind": "text",
@@ -2803,7 +4124,7 @@
                         {
                           "text": "overview.md",
                           "link": {
-                            "page": "/overview"
+                            "page": "/overview-required-content-and-text-size"
                           }
                         },
                         {
@@ -2818,7 +4139,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pen28"
+                    "id": "p17n3m"
                   },
                   {
                     "kind": "text",
@@ -2837,7 +4158,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pen29"
+                    "id": "p17n3n"
                   },
                   {
                     "kind": "text",
@@ -2863,7 +4184,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pen2a"
+                    "id": "p17n3o"
                   },
                   {
                     "kind": "list",
@@ -2942,10 +4263,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen2d"
+                            "id": "p17n3r"
                           }
                         ],
-                        "id": "pen2c"
+                        "id": "p17n3q"
                       },
                       {
                         "kind": "column",
@@ -2982,7 +4303,19 @@
                                   }
                                 },
                                 {
-                                  "text": " binding, that is, marks a value as a key, unmarks it or sends it to another backend (rule "
+                                  "text": " binding, that is, marks a value as a key, unmarks it, sends it to another backend or changes how long it is kept (⁠"
+                                },
+                                {
+                                  "text": "keep",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠) (rule "
                                 },
                                 {
                                   "text": "secret",
@@ -3005,10 +4338,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen2f"
+                            "id": "p17n3t"
                           }
                         ],
-                        "id": "pen2e"
+                        "id": "p17n3s"
                       },
                       {
                         "kind": "column",
@@ -3056,10 +4389,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen2h"
+                            "id": "p17n3v"
                           }
                         ],
-                        "id": "pen2g"
+                        "id": "p17n3u"
                       },
                       {
                         "kind": "column",
@@ -3107,10 +4440,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen2j"
+                            "id": "p17n3x"
                           }
                         ],
-                        "id": "pen2i"
+                        "id": "p17n3w"
                       },
                       {
                         "kind": "column",
@@ -3146,13 +4479,156 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen2l"
+                            "id": "p17n3z"
                           }
                         ],
-                        "id": "pen2k"
+                        "id": "p17n3y"
                       }
                     ],
-                    "id": "pen2b"
+                    "id": "p17n3p"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "The cookie prompt's words. ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FFF9DF"
+                          }
+                        },
+                        {
+                          "text": "setSite",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " with "
+                        },
+                        {
+                          "text": "languages",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " that changes any language's "
+                        },
+                        {
+                          "text": "consent",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "consentText",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "accept",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " or "
+                        },
+                        {
+                          "text": "decline",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " label, and a "
+                        },
+                        {
+                          "text": "restore",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " that does, are refused (rule "
+                        },
+                        {
+                          "text": "consent",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠): the words of the prompt are set by a person, by hand in "
+                        },
+                        {
+                          "text": "site.json",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " outside the agent. A list that only leaves such labels out is refused too, and the refusal names them: send them again unchanged. A folder build prompts in the first language, so putting another language first is refused whenever it changes the first language's prompt words (including replacing a labelled first language with an unlabelled one). The other labels, such as "
+                        },
+                        {
+                          "text": "skip",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, stay open."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p17n40"
                   },
                   {
                     "kind": "text",
@@ -3183,7 +4659,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pen2m"
+                    "id": "p17n41"
                   },
                   {
                     "kind": "text",
@@ -3221,7 +4697,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pen2n"
+                    "id": "p17n42"
                   },
                   {
                     "kind": "list",
@@ -3303,10 +4779,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen2q"
+                            "id": "p17n45"
                           }
                         ],
-                        "id": "pen2p"
+                        "id": "p17n44"
                       },
                       {
                         "kind": "column",
@@ -3393,13 +4869,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen2s"
+                            "id": "p17n47"
                           }
                         ],
-                        "id": "pen2r"
+                        "id": "p17n46"
                       }
                     ],
-                    "id": "pen2o"
+                    "id": "p17n43"
                   },
                   {
                     "kind": "text",
@@ -3539,7 +5015,7 @@
                         {
                           "text": "app/actions.md",
                           "link": {
-                            "page": "/actions"
+                            "page": "/actions-turning-tools-on"
                           }
                         },
                         {
@@ -3554,7 +5030,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pen2t"
+                    "id": "p17n48"
                   },
                   {
                     "kind": "text",
@@ -3805,7 +5281,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pen2u"
+                    "id": "p17n49"
                   },
                   {
                     "kind": "text",
@@ -3824,9 +5300,12 @@
                         "lineHeight": 1.04,
                         "letterSpacing": -0.03,
                         "balance": true
+                      },
+                      "phone": {
+                        "size": 30
                       }
                     },
-                    "id": "pen2v"
+                    "id": "p17n4a"
                   },
                   {
                     "kind": "text",
@@ -3866,7 +5345,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pen2w"
+                    "id": "p17n4b"
                   },
                   {
                     "kind": "list",
@@ -3931,10 +5410,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen2z"
+                            "id": "p17n4e"
                           }
                         ],
-                        "id": "pen2y"
+                        "id": "p17n4d"
                       },
                       {
                         "kind": "column",
@@ -4003,10 +5482,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen31"
+                            "id": "p17n4g"
                           }
                         ],
-                        "id": "pen30"
+                        "id": "p17n4f"
                       },
                       {
                         "kind": "column",
@@ -4063,13 +5542,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen33"
+                            "id": "p17n4i"
                           }
                         ],
-                        "id": "pen32"
+                        "id": "p17n4h"
                       }
                     ],
-                    "id": "pen2x"
+                    "id": "p17n4c"
                   },
                   {
                     "kind": "text",
@@ -4099,7 +5578,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pen34"
+                    "id": "p17n4j"
                   },
                   {
                     "kind": "box",
@@ -4151,10 +5630,10 @@
                             ]
                           }
                         },
-                        "id": "pen36"
+                        "id": "p17n4l"
                       }
                     ],
-                    "id": "pen35"
+                    "id": "p17n4k"
                   },
                   {
                     "kind": "text",
@@ -4185,7 +5664,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pen37"
+                    "id": "p17n4m"
                   },
                   {
                     "kind": "text",
@@ -4204,9 +5683,12 @@
                         "lineHeight": 1.04,
                         "letterSpacing": -0.03,
                         "balance": true
+                      },
+                      "phone": {
+                        "size": 30
                       }
                     },
-                    "id": "pen38"
+                    "id": "p17n4n"
                   },
                   {
                     "kind": "list",
@@ -4252,10 +5734,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen3b"
+                            "id": "p17n4q"
                           }
                         ],
-                        "id": "pen3a"
+                        "id": "p17n4p"
                       },
                       {
                         "kind": "column",
@@ -4315,10 +5797,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen3d"
+                            "id": "p17n4s"
                           }
                         ],
-                        "id": "pen3c"
+                        "id": "p17n4r"
                       },
                       {
                         "kind": "column",
@@ -4363,655 +5845,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pen3f"
+                            "id": "p17n4u"
                           }
                         ],
-                        "id": "pen3e"
+                        "id": "p17n4t"
                       }
                     ],
-                    "id": "pen39"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "h1",
-                      "runs": [
-                        {
-                          "text": "Fonts, icons, borders and aliases"
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 46,
-                        "weight": 800,
-                        "lineHeight": 1.04,
-                        "letterSpacing": -0.03,
-                        "balance": true
-                      }
-                    },
-                    "id": "pen3g"
-                  },
-                  {
-                    "kind": "list",
-                    "props": {
-                      "marker": "disc"
-                    },
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          0,
-                          0,
-                          0,
-                          22
-                        ],
-                        "color": "#E9E3CB",
-                        "width": "fill"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "setFonts",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " takes "
-                                },
-                                {
-                                  "text": "\"sys:sans\"",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, a catalogue name or "
-                                },
-                                {
-                                  "text": "{ google: \"Lato\", weights: [400, 700] }",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E"
-                                  }
-                                },
-                                {
-                                  "text": " (weights 100 to 900; family letters, digits and spaces). On a folder site "
-                                },
-                                {
-                                  "text": "plan",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " and "
-                                },
-                                {
-                                  "text": "apply",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " fetch the latin subset from Google Fonts into "
-                                },
-                                {
-                                  "text": "fonts/<slug>/",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " (the slug is the family in lower case with dashes); a look then names it "
-                                },
-                                {
-                                  "text": "up:lato",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠. A failed fetch is "
-                                },
-                                {
-                                  "text": "FETCH_FAILED",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " and changes nothing."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "pen3j"
-                          }
-                        ],
-                        "id": "pen3i"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "An "
-                                },
-                                {
-                                  "text": "icon",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " or "
-                                },
-                                {
-                                  "text": "button",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " icon name is a built-in name (⁠"
-                                },
-                                {
-                                  "text": "star",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠) or an Iconify "
-                                },
-                                {
-                                  "text": "set:name",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " such as "
-                                },
-                                {
-                                  "text": "lucide:camera",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠. On a folder site the SVG is fetched into "
-                                },
-                                {
-                                  "text": "assets/icons/<set>/",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " with the set's licence. Only sets licensed MIT, Apache-2.0, ISC, CC-BY-3.0 or CC-BY-4.0 are accepted (⁠"
-                                },
-                                {
-                                  "text": "POLICY_VIOLATION",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, rule "
-                                },
-                                {
-                                  "text": "icon-licence",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠). A batch fetches at most 60 icons, counting only icons not already held, and at most 4 font families; more is "
-                                },
-                                {
-                                  "text": "RESOURCE_LIMIT_EXCEEDED",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "pen3l"
-                          }
-                        ],
-                        "id": "pen3k"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Aliases, rewritten by "
-                                },
-                                {
-                                  "text": "plan",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " before checking: "
-                                },
-                                {
-                                  "text": "align",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " on a text is "
-                                },
-                                {
-                                  "text": "textAlign",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠; "
-                                },
-                                {
-                                  "text": "display: \"none\"",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " in a layer is "
-                                },
-                                {
-                                  "text": "hidden: true",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, and "
-                                },
-                                {
-                                  "text": "display",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " with another value is "
-                                },
-                                {
-                                  "text": "hidden: false",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " there (an explicit "
-                                },
-                                {
-                                  "text": "hidden",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " wins); a style "
-                                },
-                                {
-                                  "text": "radius",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " on a rect shape moves to its "
-                                },
-                                {
-                                  "text": "geometry.radius",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " (a radius already there wins). A value with no mapping is refused with a hint."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "pen3n"
-                          }
-                        ],
-                        "id": "pen3m"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Borders: "
-                                },
-                                {
-                                  "text": "border",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " and "
-                                },
-                                {
-                                  "text": "borderTop",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, "
-                                },
-                                {
-                                  "text": "borderRight",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, "
-                                },
-                                {
-                                  "text": "borderBottom",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, "
-                                },
-                                {
-                                  "text": "borderLeft",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " take "
-                                },
-                                {
-                                  "text": "{ width, color }",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " (style optional, solid by default); "
-                                },
-                                {
-                                  "text": "borderWidth",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " takes a number or four numbers; "
-                                },
-                                {
-                                  "text": "borderColor",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " takes a colour name. Width is 0 to 64."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "pen3p"
-                          }
-                        ],
-                        "id": "pen3o"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "menu",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " takes "
-                                },
-                                {
-                                  "text": "foldOn: \"phone\"",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠: on a phone the links fold into a button that opens them (native "
-                                },
-                                {
-                                  "text": "details",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, no script)."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "pen3r"
-                          }
-                        ],
-                        "id": "pen3q"
-                      }
-                    ],
-                    "id": "pen3h"
+                    "id": "p17n4o"
                   },
                   {
                     "kind": "row",
@@ -5058,7 +5898,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "pen3u"
+                            "id": "p17n4x"
                           },
                           {
                             "kind": "text",
@@ -5082,10 +5922,10 @@
                                 "size": 17
                               }
                             },
-                            "id": "pen3v"
+                            "id": "p17n4y"
                           }
                         ],
-                        "id": "pen3t"
+                        "id": "p17n4w"
                       },
                       {
                         "kind": "column",
@@ -5111,7 +5951,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "pen3x"
+                            "id": "p17n50"
                           },
                           {
                             "kind": "text",
@@ -5119,9 +5959,9 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Hosting the MCP server",
+                                  "text": "Fonts, icons, borders and aliases",
                                   "link": {
-                                    "page": "/hosting-mcp"
+                                    "page": "/mcp-server-fonts-icons-borders-and-aliases"
                                   },
                                   "style": {
                                     "color": "#FFF9DF",
@@ -5135,13 +5975,13 @@
                                 "size": 17
                               }
                             },
-                            "id": "pen3y"
+                            "id": "p17n51"
                           }
                         ],
-                        "id": "pen3w"
+                        "id": "p17n4z"
                       }
                     ],
-                    "id": "pen3s"
+                    "id": "p17n4v"
                   },
                   {
                     "kind": "text",
@@ -5164,18 +6004,18 @@
                         "size": 13
                       }
                     },
-                    "id": "pen3z"
+                    "id": "p17n52"
                   }
                 ],
-                "id": "pen1k"
+                "id": "p17n2y"
               }
             ],
-            "id": "pen2"
+            "id": "p17n2"
           }
         ],
-        "id": "pen1"
+        "id": "p17n1"
       }
     ],
-    "id": "pen0"
+    "id": "p17n0"
   }
 }

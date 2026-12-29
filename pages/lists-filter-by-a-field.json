@@ -1,0 +1,5063 @@
+{
+  "$schema": "../culm.schema.json",
+  "id": "da",
+  "title": "Filter by a field · Culm docs",
+  "slug": "/lists-filter-by-a-field",
+  "on": true,
+  "inMenu": false,
+  "inFooter": false,
+  "icon": "",
+  "root": {
+    "kind": "column",
+    "style": {
+      "base": {
+        "width": "fill",
+        "bg": "#262626",
+        "color": "#FFF9DF",
+        "align": "center"
+      }
+    },
+    "children": [
+      {
+        "kind": "column",
+        "slot": {
+          "align": "center"
+        },
+        "style": {
+          "base": {
+            "width": "fill",
+            "maxWidth": {
+              "n": 1200,
+              "unit": "px"
+            },
+            "borderLeft": {
+              "width": 1,
+              "color": "#3F3E39"
+            },
+            "borderRight": {
+              "width": 1,
+              "color": "#3F3E39"
+            }
+          }
+        },
+        "children": [
+          {
+            "kind": "row",
+            "style": {
+              "base": {
+                "width": "fill",
+                "align": "stretch"
+              },
+              "tablet": {
+                "direction": "column"
+              }
+            },
+            "children": [
+              {
+                "kind": "column",
+                "props": {
+                  "as": "aside"
+                },
+                "style": {
+                  "base": {
+                    "width": {
+                      "n": 264,
+                      "unit": "px"
+                    },
+                    "padding": [
+                      40,
+                      28,
+                      48,
+                      40
+                    ],
+                    "gap": 28,
+                    "borderRight": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    }
+                  },
+                  "tablet": {
+                    "width": "fill",
+                    "order": 2,
+                    "padding": [
+                      28,
+                      {
+                        "n": 4,
+                        "unit": "%"
+                      },
+                      28,
+                      {
+                        "n": 4,
+                        "unit": "%"
+                      }
+                    ],
+                    "borderRight": {
+                      "width": 0,
+                      "color": "#3F3E39"
+                    },
+                    "borderTop": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Get started"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "pan5"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Introduction",
+                              "link": {
+                                "page": "/"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan6"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What Culm does and does not",
+                              "link": {
+                                "page": "/not-supported"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan7"
+                      }
+                    ],
+                    "id": "pan4"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Guides"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "pan9"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Nodes at a glance",
+                              "link": {
+                                "page": "/nodes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pana"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Text and links",
+                              "link": {
+                                "page": "/nodes-text-and-links"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "panb"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Values from a data source",
+                              "link": {
+                                "page": "/nodes-values-from-a-data-source"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "panc"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A table whose head stays",
+                              "link": {
+                                "page": "/nodes-a-table-whose-head-stays"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pand"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "States, tabs and dialogs",
+                              "link": {
+                                "page": "/states"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pane"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Forms",
+                              "link": {
+                                "page": "/forms"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "panf"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A question that depends on an answer",
+                              "link": {
+                                "page": "/forms-a-question-that-depends-on-an-answer"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pang"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Lists and rows",
+                              "link": {
+                                "page": "/lists"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "panh"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "■  ",
+                              "style": {
+                                "color": "#FF9400",
+                                "size": 11
+                              }
+                            },
+                            {
+                              "text": "Filter by a field",
+                              "style": {
+                                "weight": 700
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pani"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Motion",
+                              "link": {
+                                "page": "/motion"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "panj"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A card whose picture zooms",
+                              "link": {
+                                "page": "/motion-a-card-whose-picture-zooms"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pank"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Charts and shapes",
+                              "link": {
+                                "page": "/shapes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "panl"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Every geometry",
+                              "link": {
+                                "page": "/shapes-every-geometry"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "panm"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Write a plug-in",
+                              "link": {
+                                "page": "/plug-ins"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pann"
+                      }
+                    ],
+                    "id": "pan8"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Concepts"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "panp"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Overview",
+                              "link": {
+                                "page": "/overview"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "panq"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Nodes",
+                              "link": {
+                                "page": "/overview-nodes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "panr"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Style layers and values",
+                              "link": {
+                                "page": "/overview-style-layers-and-values"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pans"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Kinds and limits",
+                              "link": {
+                                "page": "/overview-kinds-and-limits"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pant"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Required content and text size",
+                              "link": {
+                                "page": "/overview-required-content-and-text-size"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "panu"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Colours and shadows",
+                              "link": {
+                                "page": "/overview-colours-and-shadows"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "panv"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Focus, buttons and linked blocks",
+                              "link": {
+                                "page": "/overview-focus-buttons-and-linked-blocks"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "panw"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Menus and layers that open on hover",
+                              "link": {
+                                "page": "/overview-menus-and-layers-that-open-on-hover"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "panx"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Shapes and placement",
+                              "link": {
+                                "page": "/overview-shapes-and-placement"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pany"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "State and width layers",
+                              "link": {
+                                "page": "/overview-state-and-width-layers"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "panz"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Versions and migration",
+                              "link": {
+                                "page": "/overview-versions-and-migration"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan10"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Plug-ins",
+                              "link": {
+                                "page": "/overview-plug-ins"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan11"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Validation",
+                              "link": {
+                                "page": "/overview-validation"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan12"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Changing a site",
+                              "link": {
+                                "page": "/overview-changing-a-site"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan13"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Compiling",
+                              "link": {
+                                "page": "/overview-compiling"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan14"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Measure",
+                              "link": {
+                                "page": "/overview-measure"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan15"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A new site",
+                              "link": {
+                                "page": "/overview-a-new-site"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan16"
+                      }
+                    ],
+                    "id": "pano"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Folder sites"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "pan18"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The folder",
+                              "link": {
+                                "page": "/folder"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan19"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The files",
+                              "link": {
+                                "page": "/folder-the-files"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1a"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Pick a winner",
+                              "link": {
+                                "page": "/folder-pick-a-winner"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1b"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Ids",
+                              "link": {
+                                "page": "/folder-ids"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1c"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Commands",
+                              "link": {
+                                "page": "/folder-commands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1d"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": ".culm/: Culm's own record",
+                              "link": {
+                                "page": "/folder-culm-culms-own-record"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1e"
+                      }
+                    ],
+                    "id": "pan17"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Agents"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "pan1g"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The MCP server",
+                              "link": {
+                                "page": "/mcp-server"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1h"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Every reply",
+                              "link": {
+                                "page": "/mcp-server-every-reply"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1i"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Section profile (--sections)",
+                              "link": {
+                                "page": "/mcp-server-section-profile-sections"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1j"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Full editing API (--full)",
+                              "link": {
+                                "page": "/mcp-server-full-editing-api-full"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1k"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Server instructions",
+                              "link": {
+                                "page": "/mcp-server-server-instructions"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1l"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Fonts, icons, borders and aliases",
+                              "link": {
+                                "page": "/mcp-server-fonts-icons-borders-and-aliases"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1m"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Hosting the MCP server",
+                              "link": {
+                                "page": "/hosting-mcp"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1n"
+                      }
+                    ],
+                    "id": "pan1f"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Apps"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "pan1p"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Declared tools",
+                              "link": {
+                                "page": "/actions"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1q"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What can carry a tool",
+                              "link": {
+                                "page": "/actions-what-can-carry-a-tool"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1r"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The input table",
+                              "link": {
+                                "page": "/actions-the-input-table"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1s"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A waiting form shows the values it sends",
+                              "link": {
+                                "page": "/actions-a-waiting-form-shows-the-values-it-s"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1t"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Turning tools on",
+                              "link": {
+                                "page": "/actions-turning-tools-on"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1u"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Islands and trust",
+                              "link": {
+                                "page": "/islands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1v"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Framed islands",
+                              "link": {
+                                "page": "/islands-framed-islands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1w"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Live data",
+                              "link": {
+                                "page": "/live-data"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1x"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Values and their three lifetimes",
+                              "link": {
+                                "page": "/live-data-values-and-their-three-lifetimes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1y"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Changing pages in place",
+                              "link": {
+                                "page": "/live-data-changing-pages-in-place"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan1z"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The site policy",
+                              "link": {
+                                "page": "/policy"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan20"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "When you add a vendor script",
+                              "link": {
+                                "page": "/policy-when-you-add-a-vendor-script"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan21"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Limits",
+                              "link": {
+                                "page": "/policy-limits"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan22"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Packages",
+                              "link": {
+                                "page": "/packages"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan23"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Approval",
+                              "link": {
+                                "page": "/packages-approval"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan24"
+                      }
+                    ],
+                    "id": "pan1o"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Reading and surfaces"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "pan26"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Reading: Markdown twins",
+                              "link": {
+                                "page": "/reading"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan27"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Surfaces",
+                              "link": {
+                                "page": "/surfaces"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan28"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Operations",
+                              "link": {
+                                "page": "/surfaces-operations"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan29"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Refusals",
+                              "link": {
+                                "page": "/surfaces-refusals"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2a"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Notices",
+                              "link": {
+                                "page": "/surfaces-notices"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2b"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What the page draws itself",
+                              "link": {
+                                "page": "/surfaces-what-the-page-draws-itself"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2c"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Security",
+                              "link": {
+                                "page": "/surfaces-security"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2d"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A surface in a page",
+                              "link": {
+                                "page": "/surface-in-a-page"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2e"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Page tools",
+                              "link": {
+                                "page": "/surface-in-a-page-page-tools"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2f"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Generative UI",
+                              "link": {
+                                "page": "/generative-ui"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2g"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Replay and restore",
+                              "link": {
+                                "page": "/generative-ui-replay-and-restore"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2h"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Not built",
+                              "link": {
+                                "page": "/generative-ui-not-built"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2i"
+                      }
+                    ],
+                    "id": "pan25"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Effects"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "pan2k"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "GPU and WebAssembly",
+                              "link": {
+                                "page": "/gpu"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2l"
+                      }
+                    ],
+                    "id": "pan2j"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Packages"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "pan2n"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The culm command",
+                              "link": {
+                                "page": "/cli"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2o"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The surface package",
+                              "link": {
+                                "page": "/surface-package"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2p"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "In the browser",
+                              "link": {
+                                "page": "/surface-package-in-the-browser"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2q"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Streaming",
+                              "link": {
+                                "page": "/surface-package-streaming"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2r"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The WebMCP package",
+                              "link": {
+                                "page": "/webmcp-package"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2s"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What a call does",
+                              "link": {
+                                "page": "/webmcp-package-what-a-call-does"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2t"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Failures",
+                              "link": {
+                                "page": "/webmcp-package-failures"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2u"
+                      }
+                    ],
+                    "id": "pan2m"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "More"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "pan2w"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Benchmarks",
+                              "link": {
+                                "url": "https://culm.dev/compare"
+                              },
+                              "style": {
+                                "color": "#ADA897"
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "pan2x"
+                      }
+                    ],
+                    "id": "pan2v"
+                  }
+                ],
+                "id": "pan3"
+              },
+              {
+                "kind": "column",
+                "slot": {
+                  "grow": 1,
+                  "align": "start"
+                },
+                "props": {
+                  "as": "article"
+                },
+                "style": {
+                  "base": {
+                    "gap": 18,
+                    "maxWidth": {
+                      "n": 800,
+                      "unit": "px"
+                    },
+                    "width": "fill",
+                    "padding": [
+                      40,
+                      {
+                        "n": 4,
+                        "unit": "%"
+                      },
+                      72,
+                      {
+                        "n": 4,
+                        "unit": "%"
+                      }
+                    ]
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Guides"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 13,
+                        "color": "#ADA897"
+                      }
+                    },
+                    "id": "pan2z"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "h1",
+                      "runs": [
+                        {
+                          "text": "Filter by a field"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 46,
+                        "weight": 800,
+                        "lineHeight": 1.04,
+                        "letterSpacing": -0.03,
+                        "balance": true
+                      },
+                      "phone": {
+                        "size": 30
+                      }
+                    },
+                    "id": "pan30"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "filter",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " works on a "
+                        },
+                        {
+                          "text": "list",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, a "
+                        },
+                        {
+                          "text": "table",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " or a "
+                        },
+                        {
+                          "text": "grid",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " whose rows are in the page. A button with only "
+                        },
+                        {
+                          "text": "{ \"filter\": \"<list>\" }",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " keeps the rows that have its "
+                        },
+                        {
+                          "text": "tag",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠. With a "
+                        },
+                        {
+                          "text": "field",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, or on a form field, the row's data is compared."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pan31"
+                  },
+                  {
+                    "kind": "box",
+                    "style": {
+                      "base": {
+                        "bg": "#1D1D1C",
+                        "border": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "padding": [
+                          18,
+                          20,
+                          18,
+                          20
+                        ],
+                        "overflow": "scroll-x",
+                        "width": "fill"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "code",
+                          "runs": [
+                            {
+                              "text": "["
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "  {"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    \"id\": \"find\","
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    \"kind\": \"field\","
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    \"props\": { \"input\": \"search\", \"label\": \"Search buses\" },"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    \"on\": ["
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "      {"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "        \"on\": \"change\","
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "        \"do\": { \"filter\": \"buses\", \"field\": [\"bus\", \"model\", \"route\"] }"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "      }"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    ]"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "  },"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "  {"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    \"id\": \"faulty\","
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    \"kind\": \"field\","
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    \"props\": { \"input\": \"checkbox\", \"label\": \"Faults\" },"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    \"on\": ["
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "      {"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "        \"on\": \"change\","
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "        \"do\": { \"filter\": \"buses\", \"field\": \"status\", \"is\": \"Fault\" }"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "      }"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    ]"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "  },"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "  {"
+                            },
+                            {
+                              "br": true
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "font": "sys:mono",
+                            "size": 13.5,
+                            "lineHeight": 1.7,
+                            "nowrap": true,
+                            "margin": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "id": "pan33"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "code",
+                          "runs": [
+                            {
+                              "text": "    \"id\": \"most\","
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    \"kind\": \"field\","
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    \"props\": {"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "      \"input\": \"range\","
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "      \"label\": \"Charge up to\","
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "      \"min\": 0,"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "      \"max\": 100,"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "      \"value\": 100"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    },"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    \"on\": ["
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "      {"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "        \"on\": \"change\","
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "        \"do\": { \"filter\": \"buses\", \"field\": \"charge\", \"bound\": \"max\" }"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "      }"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    ]"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "  }"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "]"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "font": "sys:mono",
+                            "size": 13.5,
+                            "lineHeight": 1.7,
+                            "nowrap": true,
+                            "margin": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "id": "pan34"
+                      }
+                    ],
+                    "id": "pan32"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "width": "fill",
+                        "border": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "row",
+                        "hide": {
+                          "phone": true
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 16,
+                            "padding": [
+                              12,
+                              14,
+                              12,
+                              14
+                            ],
+                            "width": "fill",
+                            "align": "start",
+                            "bg": "#1D1D1C"
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 10,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Key"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 13,
+                                    "weight": 600,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "pan38"
+                              }
+                            ],
+                            "id": "pan37"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 47,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Value"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 13,
+                                    "weight": 600,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "pan3a"
+                              }
+                            ],
+                            "id": "pan39"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 43,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "When it is left out"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 13,
+                                    "weight": 600,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "pan3c"
+                              }
+                            ],
+                            "id": "pan3b"
+                          }
+                        ],
+                        "id": "pan36"
+                      },
+                      {
+                        "kind": "row",
+                        "style": {
+                          "base": {
+                            "gap": 16,
+                            "padding": [
+                              12,
+                              14,
+                              12,
+                              14
+                            ],
+                            "width": "fill",
+                            "align": "start",
+                            "borderTop": {
+                              "width": 1,
+                              "color": "#3F3E39"
+                            }
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "gap": 10
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 10,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Key"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "pan3f"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "field",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "pan3g"
+                              }
+                            ],
+                            "id": "pan3e"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 47,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Value"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "pan3i"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "A field of the row. A "
+                                    },
+                                    {
+                                      "text": "search",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    },
+                                    {
+                                      "text": " or "
+                                    },
+                                    {
+                                      "text": "text",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    },
+                                    {
+                                      "text": " field also takes a list of 1 to 8"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "pan3j"
+                              }
+                            ],
+                            "id": "pan3h"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 43,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "When it is left out"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "pan3l"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "A search reads the words of the row, not those of its buttons"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "pan3m"
+                              }
+                            ],
+                            "id": "pan3k"
+                          }
+                        ],
+                        "id": "pan3d"
+                      },
+                      {
+                        "kind": "row",
+                        "style": {
+                          "base": {
+                            "gap": 16,
+                            "padding": [
+                              12,
+                              14,
+                              12,
+                              14
+                            ],
+                            "width": "fill",
+                            "align": "start",
+                            "borderTop": {
+                              "width": 1,
+                              "color": "#3F3E39"
+                            }
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "gap": 10
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 10,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Key"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "pan3p"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "is",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "pan3q"
+                              }
+                            ],
+                            "id": "pan3o"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 47,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Value"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "pan3s"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "The text, number or boolean the field must be; it goes with a button or a tick box"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "pan3t"
+                              }
+                            ],
+                            "id": "pan3r"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 43,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "When it is left out"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "pan3v"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "A button shows every row; a tick box asks "
+                                    },
+                                    {
+                                      "text": "true",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "pan3w"
+                              }
+                            ],
+                            "id": "pan3u"
+                          }
+                        ],
+                        "id": "pan3n"
+                      },
+                      {
+                        "kind": "row",
+                        "style": {
+                          "base": {
+                            "gap": 16,
+                            "padding": [
+                              12,
+                              14,
+                              12,
+                              14
+                            ],
+                            "width": "fill",
+                            "align": "start",
+                            "borderTop": {
+                              "width": 1,
+                              "color": "#3F3E39"
+                            }
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "gap": 10
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 10,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Key"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "pan3z"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "bound",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "pan40"
+                              }
+                            ],
+                            "id": "pan3y"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 47,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Value"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "pan42"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "\"min\"",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    },
+                                    {
+                                      "text": " or "
+                                    },
+                                    {
+                                      "text": "\"max\"",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    },
+                                    {
+                                      "text": "⁠, for a "
+                                    },
+                                    {
+                                      "text": "number",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    },
+                                    {
+                                      "text": "⁠, "
+                                    },
+                                    {
+                                      "text": "range",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    },
+                                    {
+                                      "text": " or "
+                                    },
+                                    {
+                                      "text": "date",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    },
+                                    {
+                                      "text": "⁠: the least or the most the field is"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "pan43"
+                              }
+                            ],
+                            "id": "pan41"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 43,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "When it is left out"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "pan45"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Required there"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "pan46"
+                              }
+                            ],
+                            "id": "pan44"
+                          }
+                        ],
+                        "id": "pan3x"
+                      }
+                    ],
+                    "id": "pan35"
+                  },
+                  {
+                    "kind": "list",
+                    "props": {
+                      "marker": "disc"
+                    },
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          22
+                        ],
+                        "color": "#E9E3CB",
+                        "width": "fill"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Tick boxes of one field add up:",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF"
+                                  }
+                                },
+                                {
+                                  "text": " Fault or Charging. Everything else narrows, a "
+                                },
+                                {
+                                  "text": "tag",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " too."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "pan49"
+                          }
+                        ],
+                        "id": "pan48"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A ",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF"
+                                  }
+                                },
+                                {
+                                  "text": "select",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF",
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " or a ",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF"
+                                  }
+                                },
+                                {
+                                  "text": "radio",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF",
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " keeps the rows whose field is the chosen option. A select's "
+                                },
+                                {
+                                  "text": "placeholder",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " is its empty choice, which keeps every row."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "pan4b"
+                          }
+                        ],
+                        "id": "pan4a"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A search",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF"
+                                  }
+                                },
+                                {
+                                  "text": " finds every typed word, in any order, without regard to capitals or accents; \"strasse\" finds \"Straße\". Persian typed with the ي and ك of an Arabic keyboard is found, and the other way, with or without the zero-width non-joiner. Digits are compared as they are written: \"12\" does not find \"۱۲\"."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "pan4d"
+                          }
+                        ],
+                        "id": "pan4c"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Buttons with the same ",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF"
+                                  }
+                                },
+                                {
+                                  "text": "field",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF",
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " are one choice, and the chosen one is "
+                                },
+                                {
+                                  "text": "aria-pressed",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "pan4f"
+                          }
+                        ],
+                        "id": "pan4e"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A "
+                                },
+                                {
+                                  "text": "date",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " compares the day: a field such as "
+                                },
+                                {
+                                  "text": "2026-03-01T10:00",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " is in the first of March."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "pan4h"
+                          }
+                        ],
+                        "id": "pan4g"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "An empty or disabled field does not filter. A row without the field fails a bound."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "pan4j"
+                          }
+                        ],
+                        "id": "pan4i"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A new filter starts "
+                                },
+                                {
+                                  "text": "more",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " and "
+                                },
+                                {
+                                  "text": "turn",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " again at the first rows."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "pan4l"
+                          }
+                        ],
+                        "id": "pan4k"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A row carries the fields that are compared, and no others, in its "
+                                },
+                                {
+                                  "text": "data-r",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " attribute, where anyone can read them."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "pan4n"
+                          }
+                        ],
+                        "id": "pan4m"
+                      }
+                    ],
+                    "id": "pan47"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "A live list is filtered by its backend: keep the choice in a site value and send it ("
+                        },
+                        {
+                          "text": "live data",
+                          "link": {
+                            "page": "/live-data"
+                          }
+                        },
+                        {
+                          "text": ")."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pan4o"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "h1",
+                      "runs": [
+                        {
+                          "text": "Sort"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 46,
+                        "weight": 800,
+                        "lineHeight": 1.04,
+                        "letterSpacing": -0.03,
+                        "balance": true
+                      },
+                      "phone": {
+                        "size": 30
+                      }
+                    },
+                    "id": "pan4p"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "{ \"sort\": \"buses\", \"field\": \"charge\" }",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E"
+                          }
+                        },
+                        {
+                          "text": " on a button sorts up at the first press and turns the order round at the next. With "
+                        },
+                        {
+                          "text": "\"dir\": \"asc\"",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " or "
+                        },
+                        {
+                          "text": "\"desc\"",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " the button is one fixed order and is "
+                        },
+                        {
+                          "text": "aria-pressed",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " while it holds. In a header cell of the table such a button gives the cell its "
+                        },
+                        {
+                          "text": "aria-sort",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pan4q"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "On a "
+                        },
+                        {
+                          "text": "select",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "{ \"on\": \"change\", \"do\": { \"sort\": \"buses\" } }",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E"
+                          }
+                        },
+                        {
+                          "text": " takes the order from the chosen option, whose "
+                        },
+                        {
+                          "text": "value",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " is a field, or a field and "
+                        },
+                        {
+                          "text": " desc",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠: "
+                        },
+                        {
+                          "text": "\"charge desc\"",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠. The empty choice is the order the page was built in. When a button sorts the list, the select says that order, or its empty choice where it has no option for it."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pan4r"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Numbers sort as numbers and the rest by the page's language. A row without the field is last both ways, and equal rows keep the built order. (⁠"
+                        },
+                        {
+                          "text": "repeat.sort",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " orders texts by their characters when the page is built, so \"N10\" stands before \"N2\" until a visitor sorts.) The rows move in the page itself, so reading and Tab order follow."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pan4s"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "A table that is filtered, sorted, or shown a few rows at a time has one row above the one it repeats, its header, or none."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pan4t"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "A "
+                        },
+                        {
+                          "text": "turn",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " button on a table needs its "
+                        },
+                        {
+                          "text": "chunk",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠. From its last full window it goes back to the first rows; a list and a grid show the first row after the last."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pan4u"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "When the server sorts, as it does for a live list, the header cell says the order with "
+                        },
+                        {
+                          "text": "sorted",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠: "
+                        },
+                        {
+                          "text": "\"asc\"",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " or "
+                        },
+                        {
+                          "text": "\"desc\"",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, or the site value that holds the order."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pan4v"
+                  },
+                  {
+                    "kind": "box",
+                    "style": {
+                      "base": {
+                        "bg": "#1D1D1C",
+                        "border": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "padding": [
+                          18,
+                          20,
+                          18,
+                          20
+                        ],
+                        "overflow": "scroll-x",
+                        "width": "fill"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "code",
+                          "runs": [
+                            {
+                              "text": "{ \"props\": { \"sorted\": { \"value\": \"sort\", \"asc\": \"eta\", \"desc\": \"eta-late\" } } }"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "font": "sys:mono",
+                            "size": 13.5,
+                            "lineHeight": 1.7,
+                            "nowrap": true,
+                            "margin": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "id": "pan4x"
+                      }
+                    ],
+                    "id": "pan4w"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "asc",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " and "
+                        },
+                        {
+                          "text": "desc",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " are the texts the value has when this column is sorted up or down; one of them is enough. The page is built as the value starts. The plain form needs no script and works on a surface."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pan4y"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "h1",
+                      "runs": [
+                        {
+                          "text": "Count the rows"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 46,
+                        "weight": 800,
+                        "lineHeight": 1.04,
+                        "letterSpacing": -0.03,
+                        "balance": true
+                      },
+                      "phone": {
+                        "size": 30
+                      }
+                    },
+                    "id": "pan4z"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "A run of a text counts the rows of a list: "
+                        },
+                        {
+                          "text": "shown",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " those that show, "
+                        },
+                        {
+                          "text": "total",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " all of them."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pan50"
+                  },
+                  {
+                    "kind": "box",
+                    "style": {
+                      "base": {
+                        "bg": "#1D1D1C",
+                        "border": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "padding": [
+                          18,
+                          20,
+                          18,
+                          20
+                        ],
+                        "overflow": "scroll-x",
+                        "width": "fill"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "code",
+                          "runs": [
+                            {
+                              "text": "{"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "  \"runs\": ["
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    {"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "      \"text\": \"\","
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "      \"bind\": { \"from\": \"list\", \"list\": \"buses\", \"field\": \"shown\" }"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    },"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    { \"text\": \" of \" },"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    {"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "      \"text\": \"\","
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "      \"bind\": { \"from\": \"list\", \"list\": \"buses\", \"field\": \"total\" }"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    },"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "    { \"text\": \" buses\" }"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "  ]"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "}"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "font": "sys:mono",
+                            "size": 13.5,
+                            "lineHeight": 1.7,
+                            "nowrap": true,
+                            "margin": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "id": "pan52"
+                      }
+                    ],
+                    "id": "pan51"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "A filter, a sort or a count of a list that is itself inside a row sits in that row, since each row has its own. The build writes the numbers. The text is a "
+                        },
+                        {
+                          "text": "role=\"status\"",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, so a screen reader hears each new count."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pan53"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Nothing on the page says by itself that no row matches: the count reads 0. With scripts off every row shows in the built order (a list with "
+                        },
+                        {
+                          "text": "showFirst",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " its first rows), and the fields and buttons do nothing. A surface refuses "
+                        },
+                        {
+                          "text": "filter",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " and "
+                        },
+                        {
+                          "text": "sort",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠: its server sends the rows."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pan54"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "justify": "between",
+                        "gap": 28,
+                        "wrap": true,
+                        "width": "fill",
+                        "padding": [
+                          28,
+                          0,
+                          0,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Previous"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 13,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "pan57"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Lists and rows",
+                                  "link": {
+                                    "page": "/lists"
+                                  },
+                                  "style": {
+                                    "color": "#FFF9DF",
+                                    "weight": 700
+                                  }
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17
+                              }
+                            },
+                            "id": "pan58"
+                          }
+                        ],
+                        "id": "pan56"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Next"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 13,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "pan5a"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Motion",
+                                  "link": {
+                                    "page": "/motion"
+                                  },
+                                  "style": {
+                                    "color": "#FFF9DF",
+                                    "weight": 700
+                                  }
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17
+                              }
+                            },
+                            "id": "pan5b"
+                          }
+                        ],
+                        "id": "pan59"
+                      }
+                    ],
+                    "id": "pan55"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Edit this page on GitHub",
+                          "link": {
+                            "url": "https://github.com/Culmjs/core/blob/main/docs/lists.md"
+                          },
+                          "style": {
+                            "color": "#ADA897"
+                          }
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 13
+                      }
+                    },
+                    "id": "pan5c"
+                  }
+                ],
+                "id": "pan2y"
+              }
+            ],
+            "id": "pan2"
+          }
+        ],
+        "id": "pan1"
+      }
+    ],
+    "id": "pan0"
+  }
+}

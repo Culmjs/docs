@@ -1,6 +1,6 @@
 {
   "$schema": "../culm.schema.json",
-  "id": "du",
+  "id": "d22",
   "title": "The culm command · Culm docs",
   "slug": "/cli",
   "on": true,
@@ -129,7 +129,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pun5"
+                        "id": "p22n5"
                       },
                       {
                         "kind": "text",
@@ -153,10 +153,402 @@
                             "size": 15
                           }
                         },
-                        "id": "pun6"
+                        "id": "p22n6"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What Culm does and does not",
+                              "link": {
+                                "page": "/not-supported"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n7"
                       }
                     ],
-                    "id": "pun4"
+                    "id": "p22n4"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Guides"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p22n9"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Nodes at a glance",
+                              "link": {
+                                "page": "/nodes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22na"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Text and links",
+                              "link": {
+                                "page": "/nodes-text-and-links"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nb"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Values from a data source",
+                              "link": {
+                                "page": "/nodes-values-from-a-data-source"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nc"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A table whose head stays",
+                              "link": {
+                                "page": "/nodes-a-table-whose-head-stays"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nd"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "States, tabs and dialogs",
+                              "link": {
+                                "page": "/states"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22ne"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Forms",
+                              "link": {
+                                "page": "/forms"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nf"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A question that depends on an answer",
+                              "link": {
+                                "page": "/forms-a-question-that-depends-on-an-answer"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22ng"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Lists and rows",
+                              "link": {
+                                "page": "/lists"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nh"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Filter by a field",
+                              "link": {
+                                "page": "/lists-filter-by-a-field"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22ni"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Motion",
+                              "link": {
+                                "page": "/motion"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nj"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A card whose picture zooms",
+                              "link": {
+                                "page": "/motion-a-card-whose-picture-zooms"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nk"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Charts and shapes",
+                              "link": {
+                                "page": "/shapes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nl"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Every geometry",
+                              "link": {
+                                "page": "/shapes-every-geometry"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nm"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Write a plug-in",
+                              "link": {
+                                "page": "/plug-ins"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nn"
+                      }
+                    ],
+                    "id": "p22n8"
                   },
                   {
                     "kind": "column",
@@ -185,7 +577,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pun8"
+                        "id": "p22np"
                       },
                       {
                         "kind": "text",
@@ -209,7 +601,247 @@
                             "size": 15
                           }
                         },
-                        "id": "pun9"
+                        "id": "p22nq"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Nodes",
+                              "link": {
+                                "page": "/overview-nodes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nr"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Style layers and values",
+                              "link": {
+                                "page": "/overview-style-layers-and-values"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22ns"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Kinds and limits",
+                              "link": {
+                                "page": "/overview-kinds-and-limits"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nt"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Required content and text size",
+                              "link": {
+                                "page": "/overview-required-content-and-text-size"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nu"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Colours and shadows",
+                              "link": {
+                                "page": "/overview-colours-and-shadows"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nv"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Focus, buttons and linked blocks",
+                              "link": {
+                                "page": "/overview-focus-buttons-and-linked-blocks"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nw"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Menus and layers that open on hover",
+                              "link": {
+                                "page": "/overview-menus-and-layers-that-open-on-hover"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nx"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Shapes and placement",
+                              "link": {
+                                "page": "/overview-shapes-and-placement"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22ny"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "State and width layers",
+                              "link": {
+                                "page": "/overview-state-and-width-layers"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22nz"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Versions and migration",
+                              "link": {
+                                "page": "/overview-versions-and-migration"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n10"
                       },
                       {
                         "kind": "text",
@@ -233,7 +865,31 @@
                             "size": 15
                           }
                         },
-                        "id": "puna"
+                        "id": "p22n11"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Validation",
+                              "link": {
+                                "page": "/overview-validation"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n12"
                       },
                       {
                         "kind": "text",
@@ -257,7 +913,7 @@
                             "size": 15
                           }
                         },
-                        "id": "punb"
+                        "id": "p22n13"
                       },
                       {
                         "kind": "text",
@@ -281,7 +937,7 @@
                             "size": 15
                           }
                         },
-                        "id": "punc"
+                        "id": "p22n14"
                       },
                       {
                         "kind": "text",
@@ -289,9 +945,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Guarantees and their limits",
+                              "text": "Measure",
                               "link": {
-                                "page": "/overview-guarantees-and-their-limits"
+                                "page": "/overview-measure"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -305,10 +961,34 @@
                             "size": 15
                           }
                         },
-                        "id": "pund"
+                        "id": "p22n15"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A new site",
+                              "link": {
+                                "page": "/overview-a-new-site"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n16"
                       }
                     ],
-                    "id": "pun7"
+                    "id": "p22no"
                   },
                   {
                     "kind": "column",
@@ -337,7 +1017,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "punf"
+                        "id": "p22n18"
                       },
                       {
                         "kind": "text",
@@ -361,7 +1041,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pung"
+                        "id": "p22n19"
                       },
                       {
                         "kind": "text",
@@ -385,7 +1065,7 @@
                             "size": 15
                           }
                         },
-                        "id": "punh"
+                        "id": "p22n1a"
                       },
                       {
                         "kind": "text",
@@ -393,9 +1073,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "What is kept when Culm writes",
+                              "text": "Pick a winner",
                               "link": {
-                                "page": "/folder-what-is-kept-when-culm-writes"
+                                "page": "/folder-pick-a-winner"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -409,7 +1089,55 @@
                             "size": 15
                           }
                         },
-                        "id": "puni"
+                        "id": "p22n1b"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Ids",
+                              "link": {
+                                "page": "/folder-ids"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n1c"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Commands",
+                              "link": {
+                                "page": "/folder-commands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n1d"
                       },
                       {
                         "kind": "text",
@@ -433,10 +1161,10 @@
                             "size": 15
                           }
                         },
-                        "id": "punj"
+                        "id": "p22n1e"
                       }
                     ],
-                    "id": "pune"
+                    "id": "p22n17"
                   },
                   {
                     "kind": "column",
@@ -465,7 +1193,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "punl"
+                        "id": "p22n1g"
                       },
                       {
                         "kind": "text",
@@ -489,7 +1217,7 @@
                             "size": 15
                           }
                         },
-                        "id": "punm"
+                        "id": "p22n1h"
                       },
                       {
                         "kind": "text",
@@ -513,7 +1241,7 @@
                             "size": 15
                           }
                         },
-                        "id": "punn"
+                        "id": "p22n1i"
                       },
                       {
                         "kind": "text",
@@ -537,7 +1265,7 @@
                             "size": 15
                           }
                         },
-                        "id": "puno"
+                        "id": "p22n1j"
                       },
                       {
                         "kind": "text",
@@ -561,7 +1289,7 @@
                             "size": 15
                           }
                         },
-                        "id": "punp"
+                        "id": "p22n1k"
                       },
                       {
                         "kind": "text",
@@ -585,7 +1313,31 @@
                             "size": 15
                           }
                         },
-                        "id": "punq"
+                        "id": "p22n1l"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Fonts, icons, borders and aliases",
+                              "link": {
+                                "page": "/mcp-server-fonts-icons-borders-and-aliases"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n1m"
                       },
                       {
                         "kind": "text",
@@ -609,10 +1361,10 @@
                             "size": 15
                           }
                         },
-                        "id": "punr"
+                        "id": "p22n1n"
                       }
                     ],
-                    "id": "punk"
+                    "id": "p22n1f"
                   },
                   {
                     "kind": "column",
@@ -641,7 +1393,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "punt"
+                        "id": "p22n1p"
                       },
                       {
                         "kind": "text",
@@ -665,7 +1417,7 @@
                             "size": 15
                           }
                         },
-                        "id": "punu"
+                        "id": "p22n1q"
                       },
                       {
                         "kind": "text",
@@ -673,9 +1425,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "What is not prevented",
+                              "text": "What can carry a tool",
                               "link": {
-                                "page": "/actions-what-is-not-prevented"
+                                "page": "/actions-what-can-carry-a-tool"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -689,7 +1441,79 @@
                             "size": 15
                           }
                         },
-                        "id": "punv"
+                        "id": "p22n1r"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The input table",
+                              "link": {
+                                "page": "/actions-the-input-table"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n1s"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A waiting form shows the values it sends",
+                              "link": {
+                                "page": "/actions-a-waiting-form-shows-the-values-it-s"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n1t"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Turning tools on",
+                              "link": {
+                                "page": "/actions-turning-tools-on"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n1u"
                       },
                       {
                         "kind": "text",
@@ -713,7 +1537,31 @@
                             "size": 15
                           }
                         },
-                        "id": "punw"
+                        "id": "p22n1v"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Framed islands",
+                              "link": {
+                                "page": "/islands-framed-islands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n1w"
                       },
                       {
                         "kind": "text",
@@ -737,7 +1585,55 @@
                             "size": 15
                           }
                         },
-                        "id": "punx"
+                        "id": "p22n1x"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Values and their three lifetimes",
+                              "link": {
+                                "page": "/live-data-values-and-their-three-lifetimes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n1y"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Changing pages in place",
+                              "link": {
+                                "page": "/live-data-changing-pages-in-place"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n1z"
                       },
                       {
                         "kind": "text",
@@ -761,7 +1657,55 @@
                             "size": 15
                           }
                         },
-                        "id": "puny"
+                        "id": "p22n20"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "When you add a vendor script",
+                              "link": {
+                                "page": "/policy-when-you-add-a-vendor-script"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n21"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Limits",
+                              "link": {
+                                "page": "/policy-limits"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n22"
                       },
                       {
                         "kind": "text",
@@ -785,7 +1729,7 @@
                             "size": 15
                           }
                         },
-                        "id": "punz"
+                        "id": "p22n23"
                       },
                       {
                         "kind": "text",
@@ -793,9 +1737,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "What an agent may do",
+                              "text": "Approval",
                               "link": {
-                                "page": "/packages-what-an-agent-may-do"
+                                "page": "/packages-approval"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -809,10 +1753,10 @@
                             "size": 15
                           }
                         },
-                        "id": "pun10"
+                        "id": "p22n24"
                       }
                     ],
-                    "id": "puns"
+                    "id": "p22n1o"
                   },
                   {
                     "kind": "column",
@@ -841,7 +1785,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pun12"
+                        "id": "p22n26"
                       },
                       {
                         "kind": "text",
@@ -865,7 +1809,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pun13"
+                        "id": "p22n27"
                       },
                       {
                         "kind": "text",
@@ -889,7 +1833,31 @@
                             "size": 15
                           }
                         },
-                        "id": "pun14"
+                        "id": "p22n28"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Operations",
+                              "link": {
+                                "page": "/surfaces-operations"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n29"
                       },
                       {
                         "kind": "text",
@@ -913,7 +1881,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pun15"
+                        "id": "p22n2a"
                       },
                       {
                         "kind": "text",
@@ -921,9 +1889,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "The patch",
+                              "text": "Notices",
                               "link": {
-                                "page": "/surfaces-the-patch"
+                                "page": "/surfaces-notices"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -937,7 +1905,103 @@
                             "size": 15
                           }
                         },
-                        "id": "pun16"
+                        "id": "p22n2b"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What the page draws itself",
+                              "link": {
+                                "page": "/surfaces-what-the-page-draws-itself"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n2c"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Security",
+                              "link": {
+                                "page": "/surfaces-security"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n2d"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A surface in a page",
+                              "link": {
+                                "page": "/surface-in-a-page"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n2e"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Page tools",
+                              "link": {
+                                "page": "/surface-in-a-page-page-tools"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n2f"
                       },
                       {
                         "kind": "text",
@@ -961,7 +2025,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pun17"
+                        "id": "p22n2g"
                       },
                       {
                         "kind": "text",
@@ -969,9 +2033,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "MCP Apps view",
+                              "text": "Replay and restore",
                               "link": {
-                                "page": "/generative-ui-mcp-apps-view"
+                                "page": "/generative-ui-replay-and-restore"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -985,10 +2049,34 @@
                             "size": 15
                           }
                         },
-                        "id": "pun18"
+                        "id": "p22n2h"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Not built",
+                              "link": {
+                                "page": "/generative-ui-not-built"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n2i"
                       }
                     ],
-                    "id": "pun11"
+                    "id": "p22n25"
                   },
                   {
                     "kind": "column",
@@ -1017,7 +2105,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pun1a"
+                        "id": "p22n2k"
                       },
                       {
                         "kind": "text",
@@ -1041,10 +2129,10 @@
                             "size": 15
                           }
                         },
-                        "id": "pun1b"
+                        "id": "p22n2l"
                       }
                     ],
-                    "id": "pun19"
+                    "id": "p22n2j"
                   },
                   {
                     "kind": "column",
@@ -1073,7 +2161,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pun1d"
+                        "id": "p22n2n"
                       },
                       {
                         "kind": "text",
@@ -1100,7 +2188,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pun1e"
+                        "id": "p22n2o"
                       },
                       {
                         "kind": "text",
@@ -1124,7 +2212,55 @@
                             "size": 15
                           }
                         },
-                        "id": "pun1f"
+                        "id": "p22n2p"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "In the browser",
+                              "link": {
+                                "page": "/surface-package-in-the-browser"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n2q"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Streaming",
+                              "link": {
+                                "page": "/surface-package-streaming"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n2r"
                       },
                       {
                         "kind": "text",
@@ -1148,10 +2284,58 @@
                             "size": 15
                           }
                         },
-                        "id": "pun1g"
+                        "id": "p22n2s"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What a call does",
+                              "link": {
+                                "page": "/webmcp-package-what-a-call-does"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n2t"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Failures",
+                              "link": {
+                                "page": "/webmcp-package-failures"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p22n2u"
                       }
                     ],
-                    "id": "pun1c"
+                    "id": "p22n2m"
                   },
                   {
                     "kind": "column",
@@ -1180,7 +2364,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pun1i"
+                        "id": "p22n2w"
                       },
                       {
                         "kind": "text",
@@ -1203,13 +2387,13 @@
                             "size": 15
                           }
                         },
-                        "id": "pun1j"
+                        "id": "p22n2x"
                       }
                     ],
-                    "id": "pun1h"
+                    "id": "p22n2v"
                   }
                 ],
-                "id": "pun3"
+                "id": "p22n3"
               },
               {
                 "kind": "column",
@@ -1259,7 +2443,7 @@
                         "color": "#ADA897"
                       }
                     },
-                    "id": "pun1l"
+                    "id": "p22n2z"
                   },
                   {
                     "kind": "text",
@@ -1283,7 +2467,7 @@
                         "size": 30
                       }
                     },
-                    "id": "pun1m"
+                    "id": "p22n30"
                   },
                   {
                     "kind": "text",
@@ -1303,7 +2487,16 @@
                           }
                         },
                         {
-                          "text": " command line and the tools behind it: a folder of JSON files becomes a Culm site."
+                          "text": " command line and the tools behind it, for "
+                        },
+                        {
+                          "text": "Culm",
+                          "link": {
+                            "url": "https://culm.dev"
+                          }
+                        },
+                        {
+                          "text": ", the JavaScript framework for websites that an agent builds. A folder of JSON files becomes a site that an agent can edit and Culm compiles to static HTML and CSS."
                         }
                       ]
                     },
@@ -1314,7 +2507,352 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pun1n"
+                    "id": "p22n31"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Website",
+                          "link": {
+                            "url": "https://culm.dev"
+                          }
+                        },
+                        {
+                          "text": " · "
+                        },
+                        {
+                          "text": "Documentation",
+                          "link": {
+                            "url": "https://docs.culm.dev"
+                          }
+                        },
+                        {
+                          "text": " · "
+                        },
+                        {
+                          "text": "Source",
+                          "link": {
+                            "url": "https://github.com/Culmjs/core"
+                          }
+                        },
+                        {
+                          "text": " · "
+                        },
+                        {
+                          "text": "Issues",
+                          "link": {
+                            "url": "https://github.com/Culmjs/core/issues"
+                          }
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p22n32"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "h2",
+                      "runs": [
+                        {
+                          "text": "Get started"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 27,
+                        "weight": 700,
+                        "lineHeight": 1.2,
+                        "balance": true,
+                        "padding": [
+                          28,
+                          0,
+                          0,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill"
+                      }
+                    },
+                    "id": "p22n33"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Needs Node.js 22.18 or later. This is a beta, published under the "
+                        },
+                        {
+                          "text": "beta",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " tag."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p22n34"
+                  },
+                  {
+                    "kind": "box",
+                    "style": {
+                      "base": {
+                        "bg": "#1D1D1C",
+                        "border": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "padding": [
+                          18,
+                          20,
+                          18,
+                          20
+                        ],
+                        "overflow": "scroll-x",
+                        "width": "fill"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "code",
+                          "runs": [
+                            {
+                              "text": "npx -p @culmjs/tools@beta culm init my-site"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "cd my-site"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "npm install"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "npm run dev"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "font": "sys:mono",
+                            "size": 13.5,
+                            "lineHeight": 1.7,
+                            "nowrap": true,
+                            "margin": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "id": "p22n36"
+                      }
+                    ],
+                    "id": "p22n35"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "init",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " writes a blank one-page site with a "
+                        },
+                        {
+                          "text": "package.json",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " that depends on the Culm packages it needs. Its scripts run the installed command: "
+                        },
+                        {
+                          "text": "npm run dev",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "npm run check",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " and "
+                        },
+                        {
+                          "text": "npm run build",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠. Run any other command as "
+                        },
+                        {
+                          "text": "npx --no culm <command>",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠; "
+                        },
+                        {
+                          "text": "--no",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " keeps npx from installing a package named "
+                        },
+                        {
+                          "text": "culm",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " from npm when the site has no install."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p22n37"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "To let an agent edit the site, add a stdio MCP server to your agent host: command "
+                        },
+                        {
+                          "text": "<site>/node_modules/.bin/culm",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, arguments "
+                        },
+                        {
+                          "text": "[\"mcp\"]",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, working directory the folder that holds "
+                        },
+                        {
+                          "text": "culm.json",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p22n38"
                   },
                   {
                     "kind": "text",
@@ -1345,7 +2883,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "pun1o"
+                    "id": "p22n39"
                   },
                   {
                     "kind": "box",
@@ -1391,13 +2929,19 @@
                               "br": true
                             },
                             {
-                              "text": "culm build                          write the compiled site to the output folder"
+                              "text": "culm build [--fresh]                write the compiled site to the output folder; --fresh compiles"
                             },
                             {
                               "br": true
                             },
                             {
-                              "text": "culm check [--chrome path] [--classes 1,2,3]"
+                              "text": "                                    every page, also those that did not change"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "culm check [--chrome path] [--classes 1,2,3] [--pages a,b] [--widths 1280,834,390] [--no-states]"
                             },
                             {
                               "br": true
@@ -1415,6 +2959,30 @@
                               "br": true
                             },
                             {
+                              "text": "                                    --plugin <folder> on dev, build and check runs the plug-in you are writing"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "                                    in that folder, with your rights; give it again for another"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "                                    culm check --plugin . in the folder of a plug-in, with no site there, tries"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "                                    each of its blocks on an empty page"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
                               "text": "culm add <spec>                     copy a package, name@1.2.3 or git+https://host/repo.git#<commit>, into"
                             },
                             {
@@ -1422,6 +2990,24 @@
                             },
                             {
                               "text": "                                    packages/ and wait for a person to approve it; nothing of it runs"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "culm add font <family> [--weights 400,700] [--italic]"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "                                    fetch a Google font and its licence into fonts/"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "culm add icon <set:name> …          fetch Iconify icons, such as lucide:camera, with the licence of their set"
                             },
                             {
                               "br": true
@@ -1445,13 +3031,19 @@
                               "br": true
                             },
                             {
-                              "text": "culm agents on|off                  turn the site's declared tools on (a person at a terminal, who types the"
+                              "text": "culm agents on|off [--name text]    turn the site's declared tools on (a person at a terminal, who types the"
                             },
                             {
                               "br": true
                             },
                             {
-                              "text": "                                    site's name; with no terminal it exits 2) or off"
+                              "text": "                                    site's name; with no terminal it exits 2, unless --name gives the site's"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "                                    name and culm.json holds \"agents\": { \"mayTurnToolsOn\": true }) or off"
                             },
                             {
                               "br": true
@@ -1461,15 +3053,68 @@
                             },
                             {
                               "br": true
-                            },
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "font": "sys:mono",
+                            "size": 13.5,
+                            "lineHeight": 1.7,
+                            "nowrap": true,
+                            "margin": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "id": "p22n3b"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "code",
+                          "runs": [
                             {
-                              "text": "culm render [spec.json | page] --out <file>"
+                              "text": "culm render [spec.json | page] --out <file> [--id node] [--size name|WxH] [--scale 1-4]"
                             },
                             {
                               "br": true
                             },
                             {
-                              "text": "                                    export a standalone node, page or shape as PNG, WebP or SVG"
+                              "text": "            [--format png|webp|svg] [--transparent] [--dark] [--chrome path]"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "                                    export a standalone node, page or shape as PNG, WebP or SVG; --id exports one"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "                                    node of the page and reports only the findings inside it; --size is"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "                                    square, og, poster, story, wide, icon or WIDTHxHEIGHT (16 to 4096 each,"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "                                    default 1200x630); a width of 600 or less draws the phone layout,"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "                                    1024 or less the tablet layout; --dark uses the dark scheme"
                             },
                             {
                               "br": true
@@ -1506,6 +3151,18 @@
                             },
                             {
                               "text": "                                    also offers add_package (it cannot approve)"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "culm --version                      print the version of @culmjs/tools"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "culm --help                         print the commands"
                             }
                           ]
                         },
@@ -1523,10 +3180,10 @@
                             ]
                           }
                         },
-                        "id": "pun1q"
+                        "id": "p22n3c"
                       }
                     ],
-                    "id": "pun1p"
+                    "id": "p22n3a"
                   },
                   {
                     "kind": "text",
@@ -1545,7 +3202,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pun1r"
+                    "id": "p22n3d"
                   },
                   {
                     "kind": "box",
@@ -1591,10 +3248,10 @@
                             ]
                           }
                         },
-                        "id": "pun1t"
+                        "id": "p22n3f"
                       }
                     ],
-                    "id": "pun1s"
+                    "id": "p22n3e"
                   },
                   {
                     "kind": "text",
@@ -1696,7 +3353,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pun1u"
+                    "id": "p22n3g"
                   },
                   {
                     "kind": "text",
@@ -1751,7 +3408,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pun1v"
+                    "id": "p22n3h"
                   },
                   {
                     "kind": "text",
@@ -1782,7 +3439,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "pun1w"
+                    "id": "p22n3i"
                   },
                   {
                     "kind": "text",
@@ -1858,7 +3515,19 @@
                           }
                         },
                         {
-                          "text": " and names these three ways."
+                          "text": " and names these three ways. If Chrome is found but does not start, the message ends with what Chrome itself wrote. On Linux, Chrome run by a user who is not root needs unprivileged user namespaces for its sandbox; where the system restricts them (Ubuntu 23.10 and later, some containers) Chrome closes with "
+                        },
+                        {
+                          "text": "No usable sandbox",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠. Give that Chrome an AppArmor profile that allows them, or run "
                         }
                       ]
                     },
@@ -1869,7 +3538,87 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pun1x"
+                    "id": "p22n3j"
+                  },
+                  {
+                    "kind": "box",
+                    "style": {
+                      "base": {
+                        "bg": "#1D1D1C",
+                        "border": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "padding": [
+                          18,
+                          20,
+                          18,
+                          20
+                        ],
+                        "overflow": "scroll-x",
+                        "width": "fill"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "code",
+                          "runs": [
+                            {
+                              "text": "sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "font": "sys:mono",
+                            "size": 13.5,
+                            "lineHeight": 1.7,
+                            "nowrap": true,
+                            "margin": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "id": "p22n3l"
+                      }
+                    ],
+                    "id": "p22n3k"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": ". Culm passes "
+                        },
+                        {
+                          "text": "--no-sandbox",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " only when it runs as root, and has no option to turn the sandbox off otherwise."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p22n3m"
                   },
                   {
                     "kind": "text",
@@ -1900,7 +3649,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "pun1y"
+                    "id": "p22n3n"
                   },
                   {
                     "kind": "text",
@@ -1965,19 +3714,7 @@
                           }
                         },
                         {
-                          "text": " serves a folder with; the "
-                        },
-                        {
-                          "text": "agents.mayTurnToolsOn",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " setting is honoured only when you pass "
+                          "text": " serves a folder with; "
                         },
                         {
                           "text": "{ local: true }",
@@ -1989,7 +3726,42 @@
                           }
                         },
                         {
-                          "text": "⁠), "
+                          "text": " as the fifth argument, "
+                        },
+                        {
+                          "text": "folderMcpOptions(dir, project, undefined, undefined, { local: true })",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E"
+                          }
+                        },
+                        {
+                          "text": "⁠, honours the "
+                        },
+                        {
+                          "text": "agents.mayTurnToolsOn",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " setting and offers "
+                        },
+                        {
+                          "text": "add_package",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠; without it, neither), "
                         },
                         {
                           "text": "loadFolder",
@@ -2144,7 +3916,264 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pun1z"
+                    "id": "p22n3o"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "It also exports five types: "
+                        },
+                        {
+                          "text": "Project",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " (what "
+                        },
+                        {
+                          "text": "openProject",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " returns), "
+                        },
+                        {
+                          "text": "Loaded",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " and "
+                        },
+                        {
+                          "text": "LoadOptions",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " (the result and the options of "
+                        },
+                        {
+                          "text": "loadFolder",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠), "
+                        },
+                        {
+                          "text": "McpOptions",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " (what "
+                        },
+                        {
+                          "text": "createMcpServer",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " takes and "
+                        },
+                        {
+                          "text": "folderMcpOptions",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " returns) and "
+                        },
+                        {
+                          "text": "FolderSnapshot",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " (one consistent read of a folder's head, data, limits, trackers and asset hashes for "
+                        },
+                        {
+                          "text": "measure",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "render",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " and "
+                        },
+                        {
+                          "text": "build",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠)."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p22n3p"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "The sub-path "
+                        },
+                        {
+                          "text": "@culmjs/tools/cli",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " exports "
+                        },
+                        {
+                          "text": "main(argv)",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, the function the "
+                        },
+                        {
+                          "text": "culm",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " command runs. The "
+                        },
+                        {
+                          "text": "culmjs",
+                          "link": {
+                            "url": "https://www.npmjs.com/package/culmjs"
+                          },
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " package calls it, so "
+                        },
+                        {
+                          "text": "npx culmjs init my-site",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " does what "
+                        },
+                        {
+                          "text": "culm init my-site",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " does."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p22n3q"
                   },
                   {
                     "kind": "text",
@@ -2164,10 +4193,10 @@
                           }
                         },
                         {
-                          "text": " as a peer dependency. See "
+                          "text": " as a peer dependency. Its type declarations name Node's own types (⁠"
                         },
                         {
-                          "text": "docs/folder-sites.md",
+                          "text": "node:stream",
                           "style": {
                             "font": "sys:mono",
                             "size": 14,
@@ -2176,15 +4205,57 @@
                           }
                         },
                         {
-                          "text": " and "
+                          "text": "⁠, "
                         },
                         {
-                          "text": "docs/mcp.md",
+                          "text": "NonSharedBuffer",
                           "style": {
                             "font": "sys:mono",
                             "size": 14,
                             "bg": "#33322E",
                             "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠), so a TypeScript project that imports it with "
+                        },
+                        {
+                          "text": "skipLibCheck",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " off also needs "
+                        },
+                        {
+                          "text": "@types/node",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠; version 22 was checked. See "
+                        },
+                        {
+                          "text": "folder sites",
+                          "link": {
+                            "url": "https://github.com/Culmjs/core/blob/main/docs/folder-sites.md"
+                          }
+                        },
+                        {
+                          "text": " and "
+                        },
+                        {
+                          "text": "the MCP reference",
+                          "link": {
+                            "url": "https://github.com/Culmjs/core/blob/main/docs/mcp.md"
                           }
                         },
                         {
@@ -2199,7 +4270,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pun20"
+                    "id": "p22n3r"
                   },
                   {
                     "kind": "row",
@@ -2246,7 +4317,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "pun23"
+                            "id": "p22n3u"
                           },
                           {
                             "kind": "text",
@@ -2270,10 +4341,10 @@
                                 "size": 17
                               }
                             },
-                            "id": "pun24"
+                            "id": "p22n3v"
                           }
                         ],
-                        "id": "pun22"
+                        "id": "p22n3t"
                       },
                       {
                         "kind": "column",
@@ -2299,7 +4370,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "pun26"
+                            "id": "p22n3x"
                           },
                           {
                             "kind": "text",
@@ -2323,13 +4394,13 @@
                                 "size": 17
                               }
                             },
-                            "id": "pun27"
+                            "id": "p22n3y"
                           }
                         ],
-                        "id": "pun25"
+                        "id": "p22n3w"
                       }
                     ],
-                    "id": "pun21"
+                    "id": "p22n3s"
                   },
                   {
                     "kind": "text",
@@ -2352,18 +4423,18 @@
                         "size": 13
                       }
                     },
-                    "id": "pun28"
+                    "id": "p22n3z"
                   }
                 ],
-                "id": "pun1k"
+                "id": "p22n2y"
               }
             ],
-            "id": "pun2"
+            "id": "p22n2"
           }
         ],
-        "id": "pun1"
+        "id": "p22n1"
       }
     ],
-    "id": "pun0"
+    "id": "p22n0"
   }
 }

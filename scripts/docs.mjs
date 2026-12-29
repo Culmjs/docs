@@ -35,6 +35,14 @@ const merge = (title, secs, names) => '# ' + title + '\n\n' + names.map((n) => s
 const FILES = [
   // [source file, nav group, nav title for the first page]
   ['README.md', 'Get started', 'Introduction'],
+  ['docs/not-supported.md', 'Get started', 'What Culm does and does not'],
+  ['docs/nodes.md', 'Guides', 'Nodes at a glance'],
+  ['docs/states.md', 'Guides', 'States, tabs and dialogs'],
+  ['docs/forms.md', 'Guides', 'Forms'],
+  ['docs/lists.md', 'Guides', 'Lists and rows'],
+  ['docs/motion.md', 'Guides', 'Motion'],
+  ['docs/shapes.md', 'Guides', 'Charts and shapes'],
+  ['docs/plug-ins.md', 'Guides', 'Write a plug-in'],
   ['docs/overview.md', 'Concepts', 'Overview'],
   ['docs/folder-sites.md', 'Folder sites', 'The folder'],
   ['docs/mcp.md', 'Agents', 'The MCP server'],
@@ -46,6 +54,7 @@ const FILES = [
   ['docs/app/packages.md', 'Apps', 'Packages'],
   ['docs/app/reading.md', 'Reading and surfaces', 'Reading: Markdown twins'],
   ['docs/app/surfaces.md', 'Reading and surfaces', 'Surfaces'],
+  ['docs/app/surface-in-a-page.md', 'Reading and surfaces', 'A surface in a page'],
   ['docs/app/generative-ui.md', 'Reading and surfaces', 'Generative UI'],
   ['docs/gpu/exit.md', 'Effects', 'GPU and WebAssembly'],
   ['packages/tools/README.md', 'Packages', 'The culm command'],
@@ -53,6 +62,16 @@ const FILES = [
   ['packages/webmcp/README.md', 'Packages', 'The WebMCP package'],
 ]
 const CHUNK = 14000
+// addresses the site had until 0.0.1-beta.11 (it was last built on 2026-12-12), each with its section: `redirects` leads to the page that has it now
+const OLD = {
+  '/generative-ui-describesurface': 'docs/app/generative-ui.md#describesurface',
+  '/overview-package-layout': 'docs/overview.md#package-layout',
+  '/overview-the-site-document': 'docs/overview.md#the-site-document',
+  '/packages-the-lock-file-needs-code-review': 'docs/app/packages.md#the-lock-file-needs-code-review',
+  '/surface-package-limits': 'packages/surface/README.md#limits',
+  '/surfaces-rows': 'docs/app/surfaces.md#rows',
+}
+export const redirects = {}
 const SLUG = { 'README.md': '', 'docs/overview.md': 'overview', 'docs/folder-sites.md': 'folder', 'docs/mcp.md': 'mcp-server', 'docs/hosting-mcp.md': 'hosting-mcp', 'docs/gpu/exit.md': 'gpu', 'packages/tools/README.md': 'cli', 'packages/surface/README.md': 'surface-package', 'packages/webmcp/README.md': 'webmcp-package' }
 // The marketing site, which the docs link back to; each site is served from the root of its own domain.
 const SITE = process.env.CULM_SITE_URL ?? 'https://culm.dev'
@@ -77,7 +96,7 @@ const sources = () => {
       const first = i === 0
       const t = first ? title : c.names[0].replace(/`/g, '')
       const md = first ? '# ' + title + '\n\n' + pre.trim() + '\n\n' + body : demote(body.replace(/^## .*\n/, '## ' + t + '\n'))
-      const tail = slugOf(c.names[0]).replace(/-+/g, '-').replace(/^-|-$/g, '').slice(0, 36).replace(/-$/, '')
+      const tail = slugOf(c.names[0] ?? '').replace(/-+/g, '-').replace(/^-|-$/g, '').slice(0, 36).replace(/-$/, '')
       const slug = first ? '/' + base : '/' + (base || 'introduction') + '-' + (tail || i)
       pages.push({ slug, title: t, group, src, text: md })
     })
@@ -114,6 +133,8 @@ export const docsPages = () => {
     p.tokens = md.parse(p.text, {})
     p.tokens.forEach((t, i) => t.type === 'heading_open' && (anchorOf[p.src + '#' + slugOf(p.tokens[i + 1].content)] ??= p.slug))
   }
+
+  for (const [old, section] of Object.entries(OLD)) if (!pages.some((p) => p.slug === old)) redirects[old] = anchorOf[section]
 
   const resolve = (href, p) => {
     if (/^(https?:|mailto:)/.test(href)) return toLink(href)
@@ -196,7 +217,7 @@ export const docsPages = () => {
     return runs.length ? runs : [{ text: ' ' }]
   }
   /** Text nodes for a list of runs: a new node at each stand-alone code block, and wherever one text would pass its 50-run ceiling. */
-  const texts = (level, runs, style) => {
+  const texts = (level, runs, style, x) => {
     const out = []
     let cur = []
     const flush = () => {
@@ -204,7 +225,7 @@ export const docsPages = () => {
       while (cur.length && !cur.at(-1).br && !cur.at(-1).text.trim()) cur.pop()
       if (cur.length) {
         cur[0] = cur[0].br ? cur[0] : { ...cur[0], text: cur[0].text.trimStart() }
-        for (let i = 0; i < cur.length; i += 48) out.push(tx(level, cur.slice(i, i + 48), style))
+        for (let i = 0; i < cur.length; i += 48) out.push(tx(level, cur.slice(i, i + 48), style, x))
       }
       cur = []
     }
@@ -220,15 +241,16 @@ export const docsPages = () => {
   const longestWord = (runs) => Math.max(0, ...runs.flatMap((r) => (r.block || r.br ? [] : r.style?.nowrap ? [r.text.length * 8.6 + 8] : words(r.text).map((w) => w.length * 8))))
 
   /** Block tokens from `i` up to the token of type `end` to nodes. Returns [nodes, next index]. */
-  const blocks = (toks, i, end, p) => {
+  const blocks = (toks, i, end, p, lists = 0) => {
     const out = []
     while (i < toks.length && toks[i].type !== end) {
       const t = toks[i]
       if (t.type === 'heading_open') {
-        out.push(...texts(t.tag, runsOf(toks[i + 1], p, Infinity), S[t.tag] || S.h4))
+        out.push(...texts(t.tag, runsOf(toks[i + 1], p, Infinity), S[t.tag] || S.h4, t.tag === 'h1' ? { phone: S.h1Phone } : undefined))
         i += 3
       } else if (t.type === 'paragraph_open') {
-        out.push(...texts('p', runsOf(toks[i + 1], p), S.p))
+        // each list around it takes 22 px of the column, about three characters
+        out.push(...texts('p', runsOf(toks[i + 1], p, LONGEST - 3 * Math.max(0, lists - 1)), S.p))
         i += 3
       } else if (t.type === 'fence' || t.type === 'code_block') {
         out.push(code(t.content))
@@ -238,7 +260,7 @@ export const docsPages = () => {
         const items = []
         i++
         while (toks[i].type !== close) {
-          const [kids, next] = blocks(toks, i + 1, 'list_item_close', p)
+          const [kids, next] = blocks(toks, i + 1, 'list_item_close', p, lists + 1)
           items.push(col(kids, { gap: 12 }))
           i = next + 1
         }

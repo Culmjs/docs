@@ -1,6 +1,6 @@
 {
   "$schema": "../culm.schema.json",
-  "id": "dr",
+  "id": "d1y",
   "title": "Generative UI · Culm docs",
   "slug": "/generative-ui",
   "on": true,
@@ -129,7 +129,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "prn5"
+                        "id": "p1yn5"
                       },
                       {
                         "kind": "text",
@@ -153,10 +153,402 @@
                             "size": 15
                           }
                         },
-                        "id": "prn6"
+                        "id": "p1yn6"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What Culm does and does not",
+                              "link": {
+                                "page": "/not-supported"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn7"
                       }
                     ],
-                    "id": "prn4"
+                    "id": "p1yn4"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Guides"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p1yn9"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Nodes at a glance",
+                              "link": {
+                                "page": "/nodes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yna"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Text and links",
+                              "link": {
+                                "page": "/nodes-text-and-links"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynb"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Values from a data source",
+                              "link": {
+                                "page": "/nodes-values-from-a-data-source"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ync"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A table whose head stays",
+                              "link": {
+                                "page": "/nodes-a-table-whose-head-stays"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynd"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "States, tabs and dialogs",
+                              "link": {
+                                "page": "/states"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yne"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Forms",
+                              "link": {
+                                "page": "/forms"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynf"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A question that depends on an answer",
+                              "link": {
+                                "page": "/forms-a-question-that-depends-on-an-answer"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yng"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Lists and rows",
+                              "link": {
+                                "page": "/lists"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynh"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Filter by a field",
+                              "link": {
+                                "page": "/lists-filter-by-a-field"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yni"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Motion",
+                              "link": {
+                                "page": "/motion"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynj"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A card whose picture zooms",
+                              "link": {
+                                "page": "/motion-a-card-whose-picture-zooms"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynk"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Charts and shapes",
+                              "link": {
+                                "page": "/shapes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynl"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Every geometry",
+                              "link": {
+                                "page": "/shapes-every-geometry"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynm"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Write a plug-in",
+                              "link": {
+                                "page": "/plug-ins"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynn"
+                      }
+                    ],
+                    "id": "p1yn8"
                   },
                   {
                     "kind": "column",
@@ -185,7 +577,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "prn8"
+                        "id": "p1ynp"
                       },
                       {
                         "kind": "text",
@@ -209,7 +601,247 @@
                             "size": 15
                           }
                         },
-                        "id": "prn9"
+                        "id": "p1ynq"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Nodes",
+                              "link": {
+                                "page": "/overview-nodes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynr"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Style layers and values",
+                              "link": {
+                                "page": "/overview-style-layers-and-values"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yns"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Kinds and limits",
+                              "link": {
+                                "page": "/overview-kinds-and-limits"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynt"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Required content and text size",
+                              "link": {
+                                "page": "/overview-required-content-and-text-size"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynu"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Colours and shadows",
+                              "link": {
+                                "page": "/overview-colours-and-shadows"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynv"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Focus, buttons and linked blocks",
+                              "link": {
+                                "page": "/overview-focus-buttons-and-linked-blocks"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynw"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Menus and layers that open on hover",
+                              "link": {
+                                "page": "/overview-menus-and-layers-that-open-on-hover"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynx"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Shapes and placement",
+                              "link": {
+                                "page": "/overview-shapes-and-placement"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yny"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "State and width layers",
+                              "link": {
+                                "page": "/overview-state-and-width-layers"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1ynz"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Versions and migration",
+                              "link": {
+                                "page": "/overview-versions-and-migration"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn10"
                       },
                       {
                         "kind": "text",
@@ -233,7 +865,31 @@
                             "size": 15
                           }
                         },
-                        "id": "prna"
+                        "id": "p1yn11"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Validation",
+                              "link": {
+                                "page": "/overview-validation"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn12"
                       },
                       {
                         "kind": "text",
@@ -257,7 +913,7 @@
                             "size": 15
                           }
                         },
-                        "id": "prnb"
+                        "id": "p1yn13"
                       },
                       {
                         "kind": "text",
@@ -281,7 +937,7 @@
                             "size": 15
                           }
                         },
-                        "id": "prnc"
+                        "id": "p1yn14"
                       },
                       {
                         "kind": "text",
@@ -289,9 +945,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Guarantees and their limits",
+                              "text": "Measure",
                               "link": {
-                                "page": "/overview-guarantees-and-their-limits"
+                                "page": "/overview-measure"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -305,10 +961,34 @@
                             "size": 15
                           }
                         },
-                        "id": "prnd"
+                        "id": "p1yn15"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A new site",
+                              "link": {
+                                "page": "/overview-a-new-site"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn16"
                       }
                     ],
-                    "id": "prn7"
+                    "id": "p1yno"
                   },
                   {
                     "kind": "column",
@@ -337,7 +1017,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "prnf"
+                        "id": "p1yn18"
                       },
                       {
                         "kind": "text",
@@ -361,7 +1041,7 @@
                             "size": 15
                           }
                         },
-                        "id": "prng"
+                        "id": "p1yn19"
                       },
                       {
                         "kind": "text",
@@ -385,7 +1065,7 @@
                             "size": 15
                           }
                         },
-                        "id": "prnh"
+                        "id": "p1yn1a"
                       },
                       {
                         "kind": "text",
@@ -393,9 +1073,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "What is kept when Culm writes",
+                              "text": "Pick a winner",
                               "link": {
-                                "page": "/folder-what-is-kept-when-culm-writes"
+                                "page": "/folder-pick-a-winner"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -409,7 +1089,55 @@
                             "size": 15
                           }
                         },
-                        "id": "prni"
+                        "id": "p1yn1b"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Ids",
+                              "link": {
+                                "page": "/folder-ids"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn1c"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Commands",
+                              "link": {
+                                "page": "/folder-commands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn1d"
                       },
                       {
                         "kind": "text",
@@ -433,10 +1161,10 @@
                             "size": 15
                           }
                         },
-                        "id": "prnj"
+                        "id": "p1yn1e"
                       }
                     ],
-                    "id": "prne"
+                    "id": "p1yn17"
                   },
                   {
                     "kind": "column",
@@ -465,7 +1193,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "prnl"
+                        "id": "p1yn1g"
                       },
                       {
                         "kind": "text",
@@ -489,7 +1217,7 @@
                             "size": 15
                           }
                         },
-                        "id": "prnm"
+                        "id": "p1yn1h"
                       },
                       {
                         "kind": "text",
@@ -513,7 +1241,7 @@
                             "size": 15
                           }
                         },
-                        "id": "prnn"
+                        "id": "p1yn1i"
                       },
                       {
                         "kind": "text",
@@ -537,7 +1265,7 @@
                             "size": 15
                           }
                         },
-                        "id": "prno"
+                        "id": "p1yn1j"
                       },
                       {
                         "kind": "text",
@@ -561,7 +1289,7 @@
                             "size": 15
                           }
                         },
-                        "id": "prnp"
+                        "id": "p1yn1k"
                       },
                       {
                         "kind": "text",
@@ -585,7 +1313,31 @@
                             "size": 15
                           }
                         },
-                        "id": "prnq"
+                        "id": "p1yn1l"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Fonts, icons, borders and aliases",
+                              "link": {
+                                "page": "/mcp-server-fonts-icons-borders-and-aliases"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn1m"
                       },
                       {
                         "kind": "text",
@@ -609,10 +1361,10 @@
                             "size": 15
                           }
                         },
-                        "id": "prnr"
+                        "id": "p1yn1n"
                       }
                     ],
-                    "id": "prnk"
+                    "id": "p1yn1f"
                   },
                   {
                     "kind": "column",
@@ -641,7 +1393,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "prnt"
+                        "id": "p1yn1p"
                       },
                       {
                         "kind": "text",
@@ -665,7 +1417,7 @@
                             "size": 15
                           }
                         },
-                        "id": "prnu"
+                        "id": "p1yn1q"
                       },
                       {
                         "kind": "text",
@@ -673,9 +1425,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "What is not prevented",
+                              "text": "What can carry a tool",
                               "link": {
-                                "page": "/actions-what-is-not-prevented"
+                                "page": "/actions-what-can-carry-a-tool"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -689,7 +1441,79 @@
                             "size": 15
                           }
                         },
-                        "id": "prnv"
+                        "id": "p1yn1r"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The input table",
+                              "link": {
+                                "page": "/actions-the-input-table"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn1s"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A waiting form shows the values it sends",
+                              "link": {
+                                "page": "/actions-a-waiting-form-shows-the-values-it-s"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn1t"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Turning tools on",
+                              "link": {
+                                "page": "/actions-turning-tools-on"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn1u"
                       },
                       {
                         "kind": "text",
@@ -713,7 +1537,31 @@
                             "size": 15
                           }
                         },
-                        "id": "prnw"
+                        "id": "p1yn1v"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Framed islands",
+                              "link": {
+                                "page": "/islands-framed-islands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn1w"
                       },
                       {
                         "kind": "text",
@@ -737,7 +1585,55 @@
                             "size": 15
                           }
                         },
-                        "id": "prnx"
+                        "id": "p1yn1x"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Values and their three lifetimes",
+                              "link": {
+                                "page": "/live-data-values-and-their-three-lifetimes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn1y"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Changing pages in place",
+                              "link": {
+                                "page": "/live-data-changing-pages-in-place"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn1z"
                       },
                       {
                         "kind": "text",
@@ -761,7 +1657,55 @@
                             "size": 15
                           }
                         },
-                        "id": "prny"
+                        "id": "p1yn20"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "When you add a vendor script",
+                              "link": {
+                                "page": "/policy-when-you-add-a-vendor-script"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn21"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Limits",
+                              "link": {
+                                "page": "/policy-limits"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn22"
                       },
                       {
                         "kind": "text",
@@ -785,7 +1729,7 @@
                             "size": 15
                           }
                         },
-                        "id": "prnz"
+                        "id": "p1yn23"
                       },
                       {
                         "kind": "text",
@@ -793,9 +1737,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "What an agent may do",
+                              "text": "Approval",
                               "link": {
-                                "page": "/packages-what-an-agent-may-do"
+                                "page": "/packages-approval"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -809,10 +1753,10 @@
                             "size": 15
                           }
                         },
-                        "id": "prn10"
+                        "id": "p1yn24"
                       }
                     ],
-                    "id": "prns"
+                    "id": "p1yn1o"
                   },
                   {
                     "kind": "column",
@@ -841,7 +1785,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "prn12"
+                        "id": "p1yn26"
                       },
                       {
                         "kind": "text",
@@ -865,7 +1809,7 @@
                             "size": 15
                           }
                         },
-                        "id": "prn13"
+                        "id": "p1yn27"
                       },
                       {
                         "kind": "text",
@@ -889,7 +1833,31 @@
                             "size": 15
                           }
                         },
-                        "id": "prn14"
+                        "id": "p1yn28"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Operations",
+                              "link": {
+                                "page": "/surfaces-operations"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn29"
                       },
                       {
                         "kind": "text",
@@ -913,7 +1881,7 @@
                             "size": 15
                           }
                         },
-                        "id": "prn15"
+                        "id": "p1yn2a"
                       },
                       {
                         "kind": "text",
@@ -921,9 +1889,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "The patch",
+                              "text": "Notices",
                               "link": {
-                                "page": "/surfaces-the-patch"
+                                "page": "/surfaces-notices"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -937,7 +1905,103 @@
                             "size": 15
                           }
                         },
-                        "id": "prn16"
+                        "id": "p1yn2b"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What the page draws itself",
+                              "link": {
+                                "page": "/surfaces-what-the-page-draws-itself"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn2c"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Security",
+                              "link": {
+                                "page": "/surfaces-security"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn2d"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A surface in a page",
+                              "link": {
+                                "page": "/surface-in-a-page"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn2e"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Page tools",
+                              "link": {
+                                "page": "/surface-in-a-page-page-tools"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn2f"
                       },
                       {
                         "kind": "text",
@@ -964,7 +2028,7 @@
                             "size": 15
                           }
                         },
-                        "id": "prn17"
+                        "id": "p1yn2g"
                       },
                       {
                         "kind": "text",
@@ -972,9 +2036,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "MCP Apps view",
+                              "text": "Replay and restore",
                               "link": {
-                                "page": "/generative-ui-mcp-apps-view"
+                                "page": "/generative-ui-replay-and-restore"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -988,10 +2052,34 @@
                             "size": 15
                           }
                         },
-                        "id": "prn18"
+                        "id": "p1yn2h"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Not built",
+                              "link": {
+                                "page": "/generative-ui-not-built"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn2i"
                       }
                     ],
-                    "id": "prn11"
+                    "id": "p1yn25"
                   },
                   {
                     "kind": "column",
@@ -1020,7 +2108,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "prn1a"
+                        "id": "p1yn2k"
                       },
                       {
                         "kind": "text",
@@ -1044,10 +2132,10 @@
                             "size": 15
                           }
                         },
-                        "id": "prn1b"
+                        "id": "p1yn2l"
                       }
                     ],
-                    "id": "prn19"
+                    "id": "p1yn2j"
                   },
                   {
                     "kind": "column",
@@ -1076,7 +2164,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "prn1d"
+                        "id": "p1yn2n"
                       },
                       {
                         "kind": "text",
@@ -1100,7 +2188,7 @@
                             "size": 15
                           }
                         },
-                        "id": "prn1e"
+                        "id": "p1yn2o"
                       },
                       {
                         "kind": "text",
@@ -1124,7 +2212,55 @@
                             "size": 15
                           }
                         },
-                        "id": "prn1f"
+                        "id": "p1yn2p"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "In the browser",
+                              "link": {
+                                "page": "/surface-package-in-the-browser"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn2q"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Streaming",
+                              "link": {
+                                "page": "/surface-package-streaming"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn2r"
                       },
                       {
                         "kind": "text",
@@ -1148,10 +2284,58 @@
                             "size": 15
                           }
                         },
-                        "id": "prn1g"
+                        "id": "p1yn2s"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What a call does",
+                              "link": {
+                                "page": "/webmcp-package-what-a-call-does"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn2t"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Failures",
+                              "link": {
+                                "page": "/webmcp-package-failures"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1yn2u"
                       }
                     ],
-                    "id": "prn1c"
+                    "id": "p1yn2m"
                   },
                   {
                     "kind": "column",
@@ -1180,7 +2364,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "prn1i"
+                        "id": "p1yn2w"
                       },
                       {
                         "kind": "text",
@@ -1203,13 +2387,13 @@
                             "size": 15
                           }
                         },
-                        "id": "prn1j"
+                        "id": "p1yn2x"
                       }
                     ],
-                    "id": "prn1h"
+                    "id": "p1yn2v"
                   }
                 ],
-                "id": "prn3"
+                "id": "p1yn3"
               },
               {
                 "kind": "column",
@@ -1259,7 +2443,7 @@
                         "color": "#ADA897"
                       }
                     },
-                    "id": "prn1l"
+                    "id": "p1yn2z"
                   },
                   {
                     "kind": "text",
@@ -1283,7 +2467,7 @@
                         "size": 30
                       }
                     },
-                    "id": "prn1m"
+                    "id": "p1yn30"
                   },
                   {
                     "kind": "text",
@@ -1311,7 +2495,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn1n"
+                    "id": "p1yn31"
                   },
                   {
                     "kind": "text",
@@ -1345,7 +2529,7 @@
                         {
                           "text": "package README",
                           "link": {
-                            "page": "/surface-package"
+                            "page": "/surface-package-streaming"
                           }
                         },
                         {
@@ -1360,7 +2544,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn1o"
+                    "id": "p1yn32"
                   },
                   {
                     "kind": "text",
@@ -1391,7 +2575,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "prn1p"
+                    "id": "p1yn33"
                   },
                   {
                     "kind": "text",
@@ -1442,7 +2626,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn1q"
+                    "id": "p1yn34"
                   },
                   {
                     "kind": "box",
@@ -1476,7 +2660,7 @@
                               "br": true
                             },
                             {
-                              "text": "for await (const chunk of modelText) {"
+                              "text": "for await (const chunk of reply) {"
                             },
                             {
                               "br": true
@@ -1524,10 +2708,10 @@
                             ]
                           }
                         },
-                        "id": "prn1s"
+                        "id": "p1yn36"
                       }
                     ],
-                    "id": "prn1r"
+                    "id": "p1yn35"
                   },
                   {
                     "kind": "text",
@@ -1552,7 +2736,7 @@
                         ]
                       }
                     },
-                    "id": "prn1t"
+                    "id": "p1yn37"
                   },
                   {
                     "kind": "list",
@@ -1608,7 +2792,19 @@
                                   }
                                 },
                                 {
-                                  "text": " takes that last part as a line."
+                                  "text": " takes that last part as a line. When the answer stopped before its end (a token limit, a lost connection), call "
+                                },
+                                {
+                                  "text": "close({ cut: true })",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠: the line it stopped in is refused with that reason instead of drawn half-written, and every line before it stays."
                                 }
                               ]
                             },
@@ -1619,10 +2815,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn1w"
+                            "id": "p1yn3a"
                           }
                         ],
-                        "id": "prn1v"
+                        "id": "p1yn39"
                       },
                       {
                         "kind": "column",
@@ -1673,10 +2869,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn1y"
+                            "id": "p1yn3c"
                           }
                         ],
-                        "id": "prn1x"
+                        "id": "p1yn3b"
                       },
                       {
                         "kind": "column",
@@ -1703,10 +2899,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn20"
+                            "id": "p1yn3e"
                           }
                         ],
-                        "id": "prn1z"
+                        "id": "p1yn3d"
                       },
                       {
                         "kind": "column",
@@ -1722,12 +2918,12 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Every other line must be one op written as a JSON object: one of the nine operations in "
+                                  "text": "Every other line must be one op written as a JSON object: one of the operations in "
                                 },
                                 {
                                   "text": "surfaces.md",
                                   "link": {
-                                    "page": "/surfaces"
+                                    "page": "/surfaces-operations"
                                   }
                                 },
                                 {
@@ -1754,10 +2950,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn22"
+                            "id": "p1yn3g"
                           }
                         ],
-                        "id": "prn21"
+                        "id": "p1yn3f"
                       },
                       {
                         "kind": "column",
@@ -1817,10 +3013,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn24"
+                            "id": "p1yn3i"
                           }
                         ],
-                        "id": "prn23"
+                        "id": "p1yn3h"
                       },
                       {
                         "kind": "column",
@@ -1848,7 +3044,7 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠, counted as JavaScript string length). A longer line is refused once, the rest of it up to its newline is dropped, and the next line is read as usual."
+                                  "text": "⁠, counted as JavaScript string length). A longer line is refused once, the rest of it up to its newline is dropped, and the next line is read as usual; an indented one under a section already dropped is dropped with the section, with no refusal of its own."
                                 }
                               ]
                             },
@@ -1859,10 +3055,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn26"
+                            "id": "p1yn3k"
                           }
                         ],
-                        "id": "prn25"
+                        "id": "p1yn3j"
                       },
                       {
                         "kind": "column",
@@ -1889,10 +3085,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn28"
+                            "id": "p1yn3m"
                           }
                         ],
-                        "id": "prn27"
+                        "id": "p1yn3l"
                       },
                       {
                         "kind": "column",
@@ -1952,13 +3148,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn2a"
+                            "id": "p1yn3o"
                           }
                         ],
-                        "id": "prn29"
+                        "id": "p1yn3n"
                       }
                     ],
-                    "id": "prn1u"
+                    "id": "p1yn38"
                   },
                   {
                     "kind": "text",
@@ -1983,7 +3179,7 @@
                         ]
                       }
                     },
-                    "id": "prn2b"
+                    "id": "p1yn3p"
                   },
                   {
                     "kind": "text",
@@ -2025,7 +3221,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn2c"
+                    "id": "p1yn3q"
                   },
                   {
                     "kind": "list",
@@ -2081,7 +3277,22 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠, or "
+                                  "text": " (with "
+                                },
+                                {
+                                  "text": "notices",
+                                  "link": {
+                                    "page": "/surfaces-notices"
+                                  },
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " when it brings one), or "
                                 },
                                 {
                                   "text": "{ line, ok: false, problems }",
@@ -2115,10 +3326,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn2f"
+                            "id": "p1yn3t"
                           }
                         ],
-                        "id": "prn2e"
+                        "id": "p1yn3s"
                       },
                       {
                         "kind": "column",
@@ -2166,10 +3377,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn2h"
+                            "id": "p1yn3v"
                           }
                         ],
-                        "id": "prn2g"
+                        "id": "p1yn3u"
                       },
                       {
                         "kind": "column",
@@ -2217,13 +3428,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn2j"
+                            "id": "p1yn3x"
                           }
                         ],
-                        "id": "prn2i"
+                        "id": "p1yn3w"
                       }
                     ],
-                    "id": "prn2d"
+                    "id": "p1yn3r"
                   },
                   {
                     "kind": "text",
@@ -2275,7 +3486,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn2k"
+                    "id": "p1yn3y"
                   },
                   {
                     "kind": "text",
@@ -2300,7 +3511,7 @@
                         ]
                       }
                     },
-                    "id": "prn2l"
+                    "id": "p1yn3z"
                   },
                   {
                     "kind": "text",
@@ -2319,7 +3530,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn2m"
+                    "id": "p1yn40"
                   },
                   {
                     "kind": "column",
@@ -2384,10 +3595,10 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn2q"
+                                "id": "p1yn44"
                               }
                             ],
-                            "id": "prn2p"
+                            "id": "p1yn43"
                           },
                           {
                             "kind": "column",
@@ -2420,10 +3631,10 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn2s"
+                                "id": "p1yn46"
                               }
                             ],
-                            "id": "prn2r"
+                            "id": "p1yn45"
                           },
                           {
                             "kind": "column",
@@ -2456,13 +3667,13 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn2u"
+                                "id": "p1yn48"
                               }
                             ],
-                            "id": "prn2t"
+                            "id": "p1yn47"
                           }
                         ],
-                        "id": "prn2o"
+                        "id": "p1yn42"
                       },
                       {
                         "kind": "row",
@@ -2523,7 +3734,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn2x"
+                                "id": "p1yn4b"
                               },
                               {
                                 "kind": "text",
@@ -2542,10 +3753,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "prn2y"
+                                "id": "p1yn4c"
                               }
                             ],
-                            "id": "prn2w"
+                            "id": "p1yn4a"
                           },
                           {
                             "kind": "column",
@@ -2582,7 +3793,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn30"
+                                "id": "p1yn4e"
                               },
                               {
                                 "kind": "text",
@@ -2607,10 +3818,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "prn31"
+                                "id": "p1yn4f"
                               }
                             ],
-                            "id": "prn2z"
+                            "id": "p1yn4d"
                           },
                           {
                             "kind": "column",
@@ -2647,7 +3858,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn33"
+                                "id": "p1yn4h"
                               },
                               {
                                 "kind": "text",
@@ -2672,13 +3883,13 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "prn34"
+                                "id": "p1yn4i"
                               }
                             ],
-                            "id": "prn32"
+                            "id": "p1yn4g"
                           }
                         ],
-                        "id": "prn2v"
+                        "id": "p1yn49"
                       },
                       {
                         "kind": "row",
@@ -2739,7 +3950,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn37"
+                                "id": "p1yn4l"
                               },
                               {
                                 "kind": "text",
@@ -2758,10 +3969,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "prn38"
+                                "id": "p1yn4m"
                               }
                             ],
-                            "id": "prn36"
+                            "id": "p1yn4k"
                           },
                           {
                             "kind": "column",
@@ -2798,7 +4009,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn3a"
+                                "id": "p1yn4o"
                               },
                               {
                                 "kind": "text",
@@ -2823,10 +4034,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "prn3b"
+                                "id": "p1yn4p"
                               }
                             ],
-                            "id": "prn39"
+                            "id": "p1yn4n"
                           },
                           {
                             "kind": "column",
@@ -2863,7 +4074,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn3d"
+                                "id": "p1yn4r"
                               },
                               {
                                 "kind": "text",
@@ -2888,13 +4099,13 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "prn3e"
+                                "id": "p1yn4s"
                               }
                             ],
-                            "id": "prn3c"
+                            "id": "p1yn4q"
                           }
                         ],
-                        "id": "prn35"
+                        "id": "p1yn4j"
                       },
                       {
                         "kind": "row",
@@ -2955,7 +4166,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn3h"
+                                "id": "p1yn4v"
                               },
                               {
                                 "kind": "text",
@@ -2983,10 +4194,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "prn3i"
+                                "id": "p1yn4w"
                               }
                             ],
-                            "id": "prn3g"
+                            "id": "p1yn4u"
                           },
                           {
                             "kind": "column",
@@ -3023,7 +4234,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn3k"
+                                "id": "p1yn4y"
                               },
                               {
                                 "kind": "text",
@@ -3054,10 +4265,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "prn3l"
+                                "id": "p1yn4z"
                               }
                             ],
-                            "id": "prn3j"
+                            "id": "p1yn4x"
                           },
                           {
                             "kind": "column",
@@ -3094,7 +4305,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn3n"
+                                "id": "p1yn51"
                               },
                               {
                                 "kind": "text",
@@ -3113,13 +4324,13 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "prn3o"
+                                "id": "p1yn52"
                               }
                             ],
-                            "id": "prn3m"
+                            "id": "p1yn50"
                           }
                         ],
-                        "id": "prn3f"
+                        "id": "p1yn4t"
                       },
                       {
                         "kind": "row",
@@ -3180,7 +4391,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn3r"
+                                "id": "p1yn55"
                               },
                               {
                                 "kind": "text",
@@ -3211,10 +4422,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "prn3s"
+                                "id": "p1yn56"
                               }
                             ],
-                            "id": "prn3q"
+                            "id": "p1yn54"
                           },
                           {
                             "kind": "column",
@@ -3251,7 +4462,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn3u"
+                                "id": "p1yn58"
                               },
                               {
                                 "kind": "text",
@@ -3276,10 +4487,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "prn3v"
+                                "id": "p1yn59"
                               }
                             ],
-                            "id": "prn3t"
+                            "id": "p1yn57"
                           },
                           {
                             "kind": "column",
@@ -3316,7 +4527,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn3x"
+                                "id": "p1yn5b"
                               },
                               {
                                 "kind": "text",
@@ -3341,13 +4552,13 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "prn3y"
+                                "id": "p1yn5c"
                               }
                             ],
-                            "id": "prn3w"
+                            "id": "p1yn5a"
                           }
                         ],
-                        "id": "prn3p"
+                        "id": "p1yn53"
                       },
                       {
                         "kind": "row",
@@ -3408,7 +4619,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn41"
+                                "id": "p1yn5f"
                               },
                               {
                                 "kind": "text",
@@ -3463,10 +4674,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "prn42"
+                                "id": "p1yn5g"
                               }
                             ],
-                            "id": "prn40"
+                            "id": "p1yn5e"
                           },
                           {
                             "kind": "column",
@@ -3503,7 +4714,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn44"
+                                "id": "p1yn5i"
                               },
                               {
                                 "kind": "text",
@@ -3528,10 +4739,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "prn45"
+                                "id": "p1yn5j"
                               }
                             ],
-                            "id": "prn43"
+                            "id": "p1yn5h"
                           },
                           {
                             "kind": "column",
@@ -3568,7 +4779,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "prn47"
+                                "id": "p1yn5l"
                               },
                               {
                                 "kind": "text",
@@ -3593,16 +4804,16 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "prn48"
+                                "id": "p1yn5m"
                               }
                             ],
-                            "id": "prn46"
+                            "id": "p1yn5k"
                           }
                         ],
-                        "id": "prn3z"
+                        "id": "p1yn5d"
                       }
                     ],
-                    "id": "prn2n"
+                    "id": "p1yn41"
                   },
                   {
                     "kind": "text",
@@ -3702,7 +4913,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn49"
+                    "id": "p1yn5n"
                   },
                   {
                     "kind": "text",
@@ -3757,7 +4968,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn4a"
+                    "id": "p1yn5o"
                   },
                   {
                     "kind": "text",
@@ -3788,7 +4999,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn4b"
+                    "id": "p1yn5p"
                   },
                   {
                     "kind": "text",
@@ -3813,7 +5024,7 @@
                         ]
                       }
                     },
-                    "id": "prn4c"
+                    "id": "p1yn5q"
                   },
                   {
                     "kind": "text",
@@ -3832,7 +5043,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn4d"
+                    "id": "p1yn5r"
                   },
                   {
                     "kind": "box",
@@ -3878,10 +5089,10 @@
                             ]
                           }
                         },
-                        "id": "prn4f"
+                        "id": "p1yn5t"
                       }
                     ],
-                    "id": "prn4e"
+                    "id": "p1yn5s"
                   },
                   {
                     "kind": "text",
@@ -3900,7 +5111,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn4g"
+                    "id": "p1yn5u"
                   },
                   {
                     "kind": "text",
@@ -3931,7 +5142,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn4h"
+                    "id": "p1yn5v"
                   },
                   {
                     "kind": "text",
@@ -3962,7 +5173,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "prn4i"
+                    "id": "p1yn5w"
                   },
                   {
                     "kind": "text",
@@ -3978,7 +5189,7 @@
                           }
                         },
                         {
-                          "text": " reads an indented outline, one line per node, and turns it into the same nine operations, run through the same checks as JSON lines. The default, "
+                          "text": " reads an indented outline, one line per node, and turns it into nine of those operations, run through the same checks as JSON lines. The default, "
                         },
                         {
                           "text": "{ spelling: 'core' }",
@@ -4036,7 +5247,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn4j"
+                    "id": "p1yn5x"
                   },
                   {
                     "kind": "text",
@@ -4055,7 +5266,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn4k"
+                    "id": "p1yn5y"
                   },
                   {
                     "kind": "box",
@@ -4149,10 +5360,10 @@
                             ]
                           }
                         },
-                        "id": "prn4m"
+                        "id": "p1yn60"
                       }
                     ],
-                    "id": "prn4l"
+                    "id": "p1yn5z"
                   },
                   {
                     "kind": "text",
@@ -4177,7 +5388,7 @@
                         ]
                       }
                     },
-                    "id": "prn4n"
+                    "id": "p1yn61"
                   },
                   {
                     "kind": "list",
@@ -4235,10 +5446,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn4q"
+                            "id": "p1yn64"
                           }
                         ],
-                        "id": "prn4p"
+                        "id": "p1yn63"
                       },
                       {
                         "kind": "column",
@@ -4299,7 +5510,19 @@
                                   }
                                 },
                                 {
-                                  "text": " id already on the page when the stream starts (0 on an empty page), plus every node and block line the stream has read before it, whether or not the surface accepted it, plus one. So a second stream on the same surface, such as a repair turn, or one after "
+                                  "text": " id already on the page when the stream starts (0 on an empty page), plus every node line and every block line the stream has read before it, whether or not the surface accepted it, plus one. A node line the decoder cannot read counts too, but a block line it cannot read does not, nor does a node line over the length limit outside a refused section, an op line or a "
+                                },
+                                {
+                                  "text": "{",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " line. So a second stream on the same surface, such as a repair turn, or one after "
                                 },
                                 {
                                   "text": "apply",
@@ -4346,10 +5569,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn4s"
+                            "id": "p1yn66"
                           }
                         ],
-                        "id": "prn4r"
+                        "id": "p1yn65"
                       },
                       {
                         "kind": "column",
@@ -4496,10 +5719,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn4u"
+                            "id": "p1yn68"
                           }
                         ],
-                        "id": "prn4t"
+                        "id": "p1yn67"
                       },
                       {
                         "kind": "column",
@@ -4515,10 +5738,34 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "The text is last on the line and fills the kind's main setting: a text node's words, a button's or field's label, a details summary, an image's alt, an icon's name. It is bare when it starts with a letter from A to Z, a digit or "
+                                  "text": "The text is last on the line and fills the kind's main setting: a text node's words, a button's or field's label, a details summary, an image's alt, an icon's name. It is bare when it starts with a letter from A to Z, a digit or a currency sign such as "
                                 },
                                 {
                                   "text": "$",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, "
+                                },
+                                {
+                                  "text": "£",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " or "
+                                },
+                                {
+                                  "text": "€",
                                   "style": {
                                     "font": "sys:mono",
                                     "size": 14,
@@ -4562,10 +5809,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn4w"
+                            "id": "p1yn6a"
                           }
                         ],
-                        "id": "prn4v"
+                        "id": "p1yn69"
                       },
                       {
                         "kind": "column",
@@ -4613,10 +5860,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn4y"
+                            "id": "p1yn6c"
                           }
                         ],
-                        "id": "prn4x"
+                        "id": "p1yn6b"
                       },
                       {
                         "kind": "column",
@@ -4656,7 +5903,126 @@
                                   }
                                 },
                                 {
-                                  "text": " at the end gives it a base style; both are sent as their own ops after the node's add. "
+                                  "text": "⁠, written after the settings and before the text (⁠"
+                                },
+                                {
+                                  "text": "text.t | color=brand Hello",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E"
+                                  }
+                                },
+                                {
+                                  "text": "⁠), gives it a base style, where a style that is on or off may be a bare word (⁠"
+                                },
+                                {
+                                  "text": "row.r | wrap gap=8",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠): so a text that is only such a word, "
+                                },
+                                {
+                                  "text": "italic",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " say, goes in quotes there; both travel in the node's "
+                                },
+                                {
+                                  "text": "add",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠: "
+                                },
+                                {
+                                  "text": "|",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " is merged into the node's "
+                                },
+                                {
+                                  "text": "style.base",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, "
+                                },
+                                {
+                                  "text": "!",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " is the node's "
+                                },
+                                {
+                                  "text": "action",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠. A bare "
+                                },
+                                {
+                                  "text": "!name",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, with no description, is refused on a line of its own after the "
+                                },
+                                {
+                                  "text": "add",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, and the section stays. "
                                 },
                                 {
                                   "text": "^parent",
@@ -4691,10 +6057,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn50"
+                            "id": "p1yn6e"
                           }
                         ],
-                        "id": "prn4z"
+                        "id": "p1yn6d"
                       },
                       {
                         "kind": "column",
@@ -4773,7 +6139,7 @@
                                   "text": " (remove), "
                                 },
                                 {
-                                  "text": "&block.id look [^parent[:index]]",
+                                  "text": "&block.id look [key=value ...] [^parent[:index]]",
                                   "style": {
                                     "font": "sys:mono",
                                     "size": 14,
@@ -4781,7 +6147,79 @@
                                   }
                                 },
                                 {
-                                  "text": " (insertBlock), "
+                                  "text": " (insertBlock: the first bare word is the look, and each "
+                                },
+                                {
+                                  "text": "key=value",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, or a later bare word for "
+                                },
+                                {
+                                  "text": "true",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, is a setting of the block; a block may have a dotted id, for example "
+                                },
+                                {
+                                  "text": "&ui.card.c1",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, read as the longest block name the profile lists; a bare name two listed blocks could both read, such as "
+                                },
+                                {
+                                  "text": "&ui.card",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " with "
+                                },
+                                {
+                                  "text": "ui",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " and "
+                                },
+                                {
+                                  "text": "ui.card",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " listed, is refused: give the id), "
                                 },
                                 {
                                   "text": "%id key=value",
@@ -4805,7 +6243,19 @@
                                   }
                                 },
                                 {
-                                  "text": " (setAction)."
+                                  "text": " (setAction). An op line starts in column 0: the same line indented is a node line, never an op, so "
+                                },
+                                {
+                                  "text": "  -hero",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " under a section is refused as bad text and removes nothing."
                                 }
                               ]
                             },
@@ -4816,10 +6266,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn52"
+                            "id": "p1yn6g"
                           }
                         ],
-                        "id": "prn51"
+                        "id": "p1yn6f"
                       },
                       {
                         "kind": "column",
@@ -4858,10 +6308,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn54"
+                            "id": "p1yn6i"
                           }
                         ],
-                        "id": "prn53"
+                        "id": "p1yn6h"
                       },
                       {
                         "kind": "column",
@@ -4888,13 +6338,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn56"
+                            "id": "p1yn6k"
                           }
                         ],
-                        "id": "prn55"
+                        "id": "p1yn6j"
                       }
                     ],
-                    "id": "prn4o"
+                    "id": "p1yn62"
                   },
                   {
                     "kind": "text",
@@ -4919,7 +6369,7 @@
                         ]
                       }
                     },
-                    "id": "prn57"
+                    "id": "p1yn6l"
                   },
                   {
                     "kind": "text",
@@ -4974,7 +6424,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn58"
+                    "id": "p1yn6m"
                   },
                   {
                     "kind": "text",
@@ -4999,7 +6449,7 @@
                         ]
                       }
                     },
-                    "id": "prn59"
+                    "id": "p1yn6n"
                   },
                   {
                     "kind": "list",
@@ -5054,10 +6504,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn5c"
+                            "id": "p1yn6q"
                           }
                         ],
-                        "id": "prn5b"
+                        "id": "p1yn6p"
                       },
                       {
                         "kind": "column",
@@ -5073,19 +6523,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "A section's result names its first line. The ops from "
-                                },
-                                {
-                                  "text": "!",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " and "
+                                  "text": "A section is one result, one count and at most one patch, named by its first line, however many "
                                 },
                                 {
                                   "text": "|",
@@ -5097,7 +6535,43 @@
                                   }
                                 },
                                 {
-                                  "text": " name the line of their node. A problem that names a node on another line of the section ends with "
+                                  "text": " styles and "
+                                },
+                                {
+                                  "text": "!",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " actions it holds. A bad style or action refuses the whole section: its problem names the node, for example "
+                                },
+                                {
+                                  "text": "INVALID_NODE",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " with the path "
+                                },
+                                {
+                                  "text": "style.base.color",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠. A problem that names a node on another line of the section ends with "
                                 },
                                 {
                                   "text": "(line N)",
@@ -5120,10 +6594,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn5e"
+                            "id": "p1yn6s"
                           }
                         ],
-                        "id": "prn5d"
+                        "id": "p1yn6r"
                       },
                       {
                         "kind": "column",
@@ -5139,7 +6613,37 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "A line the decoder cannot read is passed to the surface as written, so it is refused with the surface's own code, usually "
+                                  "text": "A line the decoder cannot read refuses its whole section when it is below the section's first line: nothing of the section is applied, one refusal names the bad line, and the section's remaining indented lines are dropped without a result. The next top-level, op or block line starts a new section. Unnamed ids still count the dropped nodes."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p1yn6u"
+                          }
+                        ],
+                        "id": "p1yn6t"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A line the decoder cannot read is refused by the decoder, with the code "
                                 },
                                 {
                                   "text": "INVALID_OPERATION",
@@ -5163,10 +6667,21 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠. So are prose and code fences, except a line that starts with A to Z, a digit or "
+                                  "text": " and the message "
                                 },
                                 {
-                                  "text": "$",
+                                  "text": "This is not an outline line: <reason>.",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E"
+                                  }
+                                },
+                                {
+                                  "text": "⁠, for example "
+                                },
+                                {
+                                  "text": "a line has one text",
                                   "style": {
                                     "font": "sys:mono",
                                     "size": 14,
@@ -5175,7 +6690,30 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠: by the grammar that is a text node, so a capitalised prose line such as "
+                                  "text": "⁠. Where the usual cause is text written without quotes, the message adds "
+                                },
+                                {
+                                  "text": "Text that does not start with A to Z, a digit or $ goes in \"quotes\".",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E"
+                                  }
+                                },
+                                {
+                                  "text": " A line that is JSON (starts with "
+                                },
+                                {
+                                  "text": "{",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠) keeps the core's message. Prose and code fences are refused the same way, except a line that starts with A to Z, a digit or a currency sign: by the grammar that is a text node, so a capitalised prose line such as "
                                 },
                                 {
                                   "text": "Here is the page:",
@@ -5187,7 +6725,31 @@
                                   }
                                 },
                                 {
-                                  "text": " lands on the page. The outline description tells the model to write no prose and no code fences for this reason. An unreadable line inside a section ends the section there: the part above it is sent as it is, and every later line of the section, below it or beside it, is refused one by one, each counting toward the 500."
+                                  "text": " lands on the page. The outline description tells the model to write no prose and no code fences for this reason. An unreadable line below a section's first line refuses the whole section, as above. A refused "
+                                },
+                                {
+                                  "text": "UNKNOWN_KIND",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " ends with the same sentence about quotes, and so does the first bare word that is no setting of its kind (⁠"
+                                },
+                                {
+                                  "text": "text invoice overdue",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠). A line indented too far, or with a tab, is told one space for each level."
                                 }
                               ]
                             },
@@ -5198,10 +6760,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn5g"
+                            "id": "p1yn6w"
                           }
                         ],
-                        "id": "prn5f"
+                        "id": "p1yn6v"
                       },
                       {
                         "kind": "column",
@@ -5264,10 +6826,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn5i"
+                            "id": "p1yn6y"
                           }
                         ],
-                        "id": "prn5h"
+                        "id": "p1yn6x"
                       },
                       {
                         "kind": "column",
@@ -5318,13 +6880,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn5k"
+                            "id": "p1yn70"
                           }
                         ],
-                        "id": "prn5j"
+                        "id": "p1yn6z"
                       }
                     ],
-                    "id": "prn5a"
+                    "id": "p1yn6o"
                   },
                   {
                     "kind": "text",
@@ -5349,7 +6911,7 @@
                         ]
                       }
                     },
-                    "id": "prn5l"
+                    "id": "p1yn71"
                   },
                   {
                     "kind": "text",
@@ -5357,7 +6919,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "The ceilings are the same numbers. The 500 counts the ops sent to the surface, applied or refused, so a section with a style and an action counts three. The 1,000,000-character cap holds for each line the model writes and for each op line sent; a section whose lines pass 1,000,000 characters in all is refused whole with "
+                          "text": "The ceilings are the same numbers. The 500 counts the ops sent to the surface, applied or refused, so a section counts one, however many styles and actions it holds. The 1,000,000-character cap holds for each line the model writes and for each op line sent; a section whose lines pass 1,000,000 characters in all is refused whole with "
                         },
                         {
                           "text": "RESOURCE_LIMIT_EXCEEDED",
@@ -5381,7 +6943,55 @@
                           }
                         },
                         {
-                          "text": "⁠, and its lines are not held. The element and depth ceilings hold per section."
+                          "text": "⁠, and its lines are not held. The element and depth ceilings hold per section. Every "
+                        },
+                        {
+                          "text": "RESOURCE_LIMIT_EXCEEDED",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " here carries "
+                        },
+                        {
+                          "text": "measured",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " and "
+                        },
+                        {
+                          "text": "limit",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠: the 501st line gives "
+                        },
+                        {
+                          "text": "stopped",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " with 501 and 500, a long line its length and 1,000,000, and a section its characters and 1,000,000."
                         }
                       ]
                     },
@@ -5392,7 +7002,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn5m"
+                    "id": "p1yn72"
                   },
                   {
                     "kind": "text",
@@ -5417,7 +7027,7 @@
                         ]
                       }
                     },
-                    "id": "prn5n"
+                    "id": "p1yn73"
                   },
                   {
                     "kind": "text",
@@ -5433,7 +7043,19 @@
                           }
                         },
                         {
-                          "text": " returns the text for this spelling: the grammar with example sections, the order and writing rules adapted to sections, and the same generated lists of kinds, settings, blocks and ceilings. Each example section is tried on a throwaway surface and printed only if it is accepted. The text has its own version, 1; the default text and "
+                          "text": " returns the text for this spelling: the grammar with example sections, the order and writing rules adapted to sections, and the same generated lists of kinds, settings, blocks and ceilings. Each example section is tried on a throwaway surface and printed only if it is accepted. The text has its own version, "
+                        },
+                        {
+                          "text": "OUTLINE_VERSION",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, 3 (the default text has "
                         },
                         {
                           "text": "DESCRIBE_VERSION",
@@ -5445,7 +7067,7 @@
                           }
                         },
                         {
-                          "text": " do not change. A product that caches the text should key it on the spelling and the version together."
+                          "text": "⁠, also 3). A product that caches the text should key it on the spelling, the topic and the version together."
                         }
                       ]
                     },
@@ -5456,7 +7078,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn5o"
+                    "id": "p1yn74"
                   },
                   {
                     "kind": "text",
@@ -5487,7 +7109,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "prn5p"
+                    "id": "p1yn75"
                   },
                   {
                     "kind": "text",
@@ -5521,7 +7143,7 @@
                         {
                           "text": "README",
                           "link": {
-                            "page": "/surface-package"
+                            "page": "/surface-package-streaming"
                           }
                         },
                         {
@@ -5536,7 +7158,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "prn5q"
+                    "id": "p1yn76"
                   },
                   {
                     "kind": "list",
@@ -5654,10 +7276,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn5t"
+                            "id": "p1yn79"
                           }
                         ],
-                        "id": "prn5s"
+                        "id": "p1yn78"
                       },
                       {
                         "kind": "column",
@@ -5696,659 +7318,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "prn5v"
+                            "id": "p1yn7b"
                           }
                         ],
-                        "id": "prn5u"
+                        "id": "p1yn7a"
                       }
                     ],
-                    "id": "prn5r"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "h2",
-                      "runs": [
-                        {
-                          "text": "Replay and restore"
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 27,
-                        "weight": 700,
-                        "lineHeight": 1.2,
-                        "balance": true,
-                        "padding": [
-                          28,
-                          0,
-                          0,
-                          0
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill"
-                      }
-                    },
-                    "id": "prn5w"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "The 500-line ceiling comes with a time budget: replaying a 500-op stream (Node "
-                        },
-                        {
-                          "text": "apply",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " for each line, plus the mount patching all 500) should take at most 5,000 ms of compute on the reference machine. This is a compute budget, not a limit on how long a model may take to write. The measured times are in "
-                        },
-                        {
-                          "text": "limits.md",
-                          "link": {
-                            "url": "https://github.com/Culmjs/core/blob/main/docs/app/limits.md#stage-9-generative-ui"
-                          }
-                        },
-                        {
-                          "text": "."
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "prn5x"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "To restore a surface, do not replay its stream. Use "
-                        },
-                        {
-                          "text": "surface.snapshot()",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " for a new mount, or "
-                        },
-                        {
-                          "text": "surface.state()",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " to rebuild the surface (see the "
-                        },
-                        {
-                          "text": "README",
-                          "link": {
-                            "page": "/surface-package"
-                          }
-                        },
-                        {
-                          "text": ")."
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "prn5y"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "h2",
-                      "runs": [
-                        {
-                          "text": "describeSurface",
-                          "style": {
-                            "font": "sys:mono"
-                          }
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 27,
-                        "weight": 700,
-                        "lineHeight": 1.2,
-                        "balance": true,
-                        "padding": [
-                          28,
-                          0,
-                          0,
-                          0
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill"
-                      }
-                    },
-                    "id": "prn5z"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "describeSurface(registry, profile)",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E"
-                          }
-                        },
-                        {
-                          "text": " (from "
-                        },
-                        {
-                          "text": "@culmjs/surface",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": "⁠, Node entry only; it is not in "
-                        },
-                        {
-                          "text": "client.js",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": "⁠) returns the text a product gives its model so that the model writes valid lines for a surface with that profile: "
-                        },
-                        {
-                          "text": "{ ok: true, text, version }",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E"
-                          }
-                        },
-                        {
-                          "text": "⁠, or "
-                        },
-                        {
-                          "text": "{ ok: false, problems }",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": "⁠."
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "prn60"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "The text holds, in order:"
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "prn61"
-                  },
-                  {
-                    "kind": "list",
-                    "props": {
-                      "marker": "decimal"
-                    },
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          0,
-                          0,
-                          0,
-                          22
-                        ],
-                        "color": "#E9E3CB",
-                        "width": "fill"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Culm surface description, version 1.",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E"
-                                  }
-                                },
-                                {
-                                  "text": " (⁠"
-                                },
-                                {
-                                  "text": "DESCRIBE_VERSION",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, raised whenever the structure of the text changes)."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "prn64"
-                          }
-                        ],
-                        "id": "prn63"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "The grammar: one op per line, a JSON object, one of the nine, with one example line for each op. No example has "
-                                },
-                                {
-                                  "text": "tree",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, and the text does not mention it. Where the profile has nothing an op could name, the text says so in place of an example."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "prn66"
-                          }
-                        ],
-                        "id": "prn65"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "The id rule: 1 to 20 lower-case letters or digits."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "prn68"
-                          }
-                        ],
-                        "id": "prn67"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "The order rules (⁠"
-                                },
-                                {
-                                  "text": "ORDER_RULES",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, exported), as above."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "prn6a"
-                          }
-                        ],
-                        "id": "prn69"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "The profile's kinds with their props, and its blocks with their looks and settings, from core's "
-                                },
-                                {
-                                  "text": "catalogue",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "prn6c"
-                          }
-                        ],
-                        "id": "prn6b"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "The ceilings: the profile's elements and depth, and 500 ops in one stream."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "prn6e"
-                          }
-                        ],
-                        "id": "prn6d"
-                      }
-                    ],
-                    "id": "prn62"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "Example lines for blocks and settings are chosen by trying them on a fresh surface with the profile, so each example is one the surface accepts."
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "prn6f"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "The text is at most 6,000 characters. Past that, "
-                        },
-                        {
-                          "text": "describeSurface",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " returns "
-                        },
-                        {
-                          "text": "RESOURCE_LIMIT_EXCEEDED",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": "⁠, path "
-                        },
-                        {
-                          "text": "profile",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": "⁠, with "
-                        },
-                        {
-                          "text": "measured",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " and "
-                        },
-                        {
-                          "text": "limit",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": "⁠: list fewer kinds or blocks."
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "prn6g"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "describeSurface",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " does not check the profile itself: it returns text for a profile that "
-                        },
-                        {
-                          "text": "createSurface",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " would refuse."
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "prn6h"
+                    "id": "p1yn77"
                   },
                   {
                     "kind": "row",
@@ -6395,7 +7371,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "prn6k"
+                            "id": "p1yn7e"
                           },
                           {
                             "kind": "text",
@@ -6403,9 +7379,9 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "The patch",
+                                  "text": "Page tools",
                                   "link": {
-                                    "page": "/surfaces-the-patch"
+                                    "page": "/surface-in-a-page-page-tools"
                                   },
                                   "style": {
                                     "color": "#FFF9DF",
@@ -6419,10 +7395,10 @@
                                 "size": 17
                               }
                             },
-                            "id": "prn6l"
+                            "id": "p1yn7f"
                           }
                         ],
-                        "id": "prn6j"
+                        "id": "p1yn7d"
                       },
                       {
                         "kind": "column",
@@ -6448,7 +7424,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "prn6n"
+                            "id": "p1yn7h"
                           },
                           {
                             "kind": "text",
@@ -6456,9 +7432,9 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "MCP Apps view",
+                                  "text": "Replay and restore",
                                   "link": {
-                                    "page": "/generative-ui-mcp-apps-view"
+                                    "page": "/generative-ui-replay-and-restore"
                                   },
                                   "style": {
                                     "color": "#FFF9DF",
@@ -6472,13 +7448,13 @@
                                 "size": 17
                               }
                             },
-                            "id": "prn6o"
+                            "id": "p1yn7i"
                           }
                         ],
-                        "id": "prn6m"
+                        "id": "p1yn7g"
                       }
                     ],
-                    "id": "prn6i"
+                    "id": "p1yn7c"
                   },
                   {
                     "kind": "text",
@@ -6501,18 +7477,18 @@
                         "size": 13
                       }
                     },
-                    "id": "prn6p"
+                    "id": "p1yn7j"
                   }
                 ],
-                "id": "prn1k"
+                "id": "p1yn2y"
               }
             ],
-            "id": "prn2"
+            "id": "p1yn2"
           }
         ],
-        "id": "prn1"
+        "id": "p1yn1"
       }
     ],
-    "id": "prn0"
+    "id": "p1yn0"
   }
 }

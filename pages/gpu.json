@@ -1,6 +1,6 @@
 {
   "$schema": "../culm.schema.json",
-  "id": "dt",
+  "id": "d21",
   "title": "GPU and WebAssembly · Culm docs",
   "slug": "/gpu",
   "on": true,
@@ -129,7 +129,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "ptn5"
+                        "id": "p21n5"
                       },
                       {
                         "kind": "text",
@@ -153,10 +153,402 @@
                             "size": 15
                           }
                         },
-                        "id": "ptn6"
+                        "id": "p21n6"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What Culm does and does not",
+                              "link": {
+                                "page": "/not-supported"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n7"
                       }
                     ],
-                    "id": "ptn4"
+                    "id": "p21n4"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Guides"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p21n9"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Nodes at a glance",
+                              "link": {
+                                "page": "/nodes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21na"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Text and links",
+                              "link": {
+                                "page": "/nodes-text-and-links"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nb"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Values from a data source",
+                              "link": {
+                                "page": "/nodes-values-from-a-data-source"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nc"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A table whose head stays",
+                              "link": {
+                                "page": "/nodes-a-table-whose-head-stays"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nd"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "States, tabs and dialogs",
+                              "link": {
+                                "page": "/states"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21ne"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Forms",
+                              "link": {
+                                "page": "/forms"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nf"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A question that depends on an answer",
+                              "link": {
+                                "page": "/forms-a-question-that-depends-on-an-answer"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21ng"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Lists and rows",
+                              "link": {
+                                "page": "/lists"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nh"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Filter by a field",
+                              "link": {
+                                "page": "/lists-filter-by-a-field"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21ni"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Motion",
+                              "link": {
+                                "page": "/motion"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nj"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A card whose picture zooms",
+                              "link": {
+                                "page": "/motion-a-card-whose-picture-zooms"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nk"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Charts and shapes",
+                              "link": {
+                                "page": "/shapes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nl"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Every geometry",
+                              "link": {
+                                "page": "/shapes-every-geometry"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nm"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Write a plug-in",
+                              "link": {
+                                "page": "/plug-ins"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nn"
+                      }
+                    ],
+                    "id": "p21n8"
                   },
                   {
                     "kind": "column",
@@ -185,7 +577,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "ptn8"
+                        "id": "p21np"
                       },
                       {
                         "kind": "text",
@@ -209,7 +601,247 @@
                             "size": 15
                           }
                         },
-                        "id": "ptn9"
+                        "id": "p21nq"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Nodes",
+                              "link": {
+                                "page": "/overview-nodes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nr"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Style layers and values",
+                              "link": {
+                                "page": "/overview-style-layers-and-values"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21ns"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Kinds and limits",
+                              "link": {
+                                "page": "/overview-kinds-and-limits"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nt"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Required content and text size",
+                              "link": {
+                                "page": "/overview-required-content-and-text-size"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nu"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Colours and shadows",
+                              "link": {
+                                "page": "/overview-colours-and-shadows"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nv"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Focus, buttons and linked blocks",
+                              "link": {
+                                "page": "/overview-focus-buttons-and-linked-blocks"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nw"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Menus and layers that open on hover",
+                              "link": {
+                                "page": "/overview-menus-and-layers-that-open-on-hover"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nx"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Shapes and placement",
+                              "link": {
+                                "page": "/overview-shapes-and-placement"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21ny"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "State and width layers",
+                              "link": {
+                                "page": "/overview-state-and-width-layers"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21nz"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Versions and migration",
+                              "link": {
+                                "page": "/overview-versions-and-migration"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n10"
                       },
                       {
                         "kind": "text",
@@ -233,7 +865,31 @@
                             "size": 15
                           }
                         },
-                        "id": "ptna"
+                        "id": "p21n11"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Validation",
+                              "link": {
+                                "page": "/overview-validation"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n12"
                       },
                       {
                         "kind": "text",
@@ -257,7 +913,7 @@
                             "size": 15
                           }
                         },
-                        "id": "ptnb"
+                        "id": "p21n13"
                       },
                       {
                         "kind": "text",
@@ -281,7 +937,7 @@
                             "size": 15
                           }
                         },
-                        "id": "ptnc"
+                        "id": "p21n14"
                       },
                       {
                         "kind": "text",
@@ -289,9 +945,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Guarantees and their limits",
+                              "text": "Measure",
                               "link": {
-                                "page": "/overview-guarantees-and-their-limits"
+                                "page": "/overview-measure"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -305,10 +961,34 @@
                             "size": 15
                           }
                         },
-                        "id": "ptnd"
+                        "id": "p21n15"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A new site",
+                              "link": {
+                                "page": "/overview-a-new-site"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n16"
                       }
                     ],
-                    "id": "ptn7"
+                    "id": "p21no"
                   },
                   {
                     "kind": "column",
@@ -337,7 +1017,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "ptnf"
+                        "id": "p21n18"
                       },
                       {
                         "kind": "text",
@@ -361,7 +1041,7 @@
                             "size": 15
                           }
                         },
-                        "id": "ptng"
+                        "id": "p21n19"
                       },
                       {
                         "kind": "text",
@@ -385,7 +1065,7 @@
                             "size": 15
                           }
                         },
-                        "id": "ptnh"
+                        "id": "p21n1a"
                       },
                       {
                         "kind": "text",
@@ -393,9 +1073,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "What is kept when Culm writes",
+                              "text": "Pick a winner",
                               "link": {
-                                "page": "/folder-what-is-kept-when-culm-writes"
+                                "page": "/folder-pick-a-winner"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -409,7 +1089,55 @@
                             "size": 15
                           }
                         },
-                        "id": "ptni"
+                        "id": "p21n1b"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Ids",
+                              "link": {
+                                "page": "/folder-ids"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n1c"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Commands",
+                              "link": {
+                                "page": "/folder-commands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n1d"
                       },
                       {
                         "kind": "text",
@@ -433,10 +1161,10 @@
                             "size": 15
                           }
                         },
-                        "id": "ptnj"
+                        "id": "p21n1e"
                       }
                     ],
-                    "id": "ptne"
+                    "id": "p21n17"
                   },
                   {
                     "kind": "column",
@@ -465,7 +1193,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "ptnl"
+                        "id": "p21n1g"
                       },
                       {
                         "kind": "text",
@@ -489,7 +1217,7 @@
                             "size": 15
                           }
                         },
-                        "id": "ptnm"
+                        "id": "p21n1h"
                       },
                       {
                         "kind": "text",
@@ -513,7 +1241,7 @@
                             "size": 15
                           }
                         },
-                        "id": "ptnn"
+                        "id": "p21n1i"
                       },
                       {
                         "kind": "text",
@@ -537,7 +1265,7 @@
                             "size": 15
                           }
                         },
-                        "id": "ptno"
+                        "id": "p21n1j"
                       },
                       {
                         "kind": "text",
@@ -561,7 +1289,7 @@
                             "size": 15
                           }
                         },
-                        "id": "ptnp"
+                        "id": "p21n1k"
                       },
                       {
                         "kind": "text",
@@ -585,7 +1313,31 @@
                             "size": 15
                           }
                         },
-                        "id": "ptnq"
+                        "id": "p21n1l"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Fonts, icons, borders and aliases",
+                              "link": {
+                                "page": "/mcp-server-fonts-icons-borders-and-aliases"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n1m"
                       },
                       {
                         "kind": "text",
@@ -609,10 +1361,10 @@
                             "size": 15
                           }
                         },
-                        "id": "ptnr"
+                        "id": "p21n1n"
                       }
                     ],
-                    "id": "ptnk"
+                    "id": "p21n1f"
                   },
                   {
                     "kind": "column",
@@ -641,7 +1393,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "ptnt"
+                        "id": "p21n1p"
                       },
                       {
                         "kind": "text",
@@ -665,7 +1417,7 @@
                             "size": 15
                           }
                         },
-                        "id": "ptnu"
+                        "id": "p21n1q"
                       },
                       {
                         "kind": "text",
@@ -673,9 +1425,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "What is not prevented",
+                              "text": "What can carry a tool",
                               "link": {
-                                "page": "/actions-what-is-not-prevented"
+                                "page": "/actions-what-can-carry-a-tool"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -689,7 +1441,79 @@
                             "size": 15
                           }
                         },
-                        "id": "ptnv"
+                        "id": "p21n1r"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The input table",
+                              "link": {
+                                "page": "/actions-the-input-table"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n1s"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A waiting form shows the values it sends",
+                              "link": {
+                                "page": "/actions-a-waiting-form-shows-the-values-it-s"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n1t"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Turning tools on",
+                              "link": {
+                                "page": "/actions-turning-tools-on"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n1u"
                       },
                       {
                         "kind": "text",
@@ -713,7 +1537,31 @@
                             "size": 15
                           }
                         },
-                        "id": "ptnw"
+                        "id": "p21n1v"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Framed islands",
+                              "link": {
+                                "page": "/islands-framed-islands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n1w"
                       },
                       {
                         "kind": "text",
@@ -737,7 +1585,55 @@
                             "size": 15
                           }
                         },
-                        "id": "ptnx"
+                        "id": "p21n1x"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Values and their three lifetimes",
+                              "link": {
+                                "page": "/live-data-values-and-their-three-lifetimes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n1y"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Changing pages in place",
+                              "link": {
+                                "page": "/live-data-changing-pages-in-place"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n1z"
                       },
                       {
                         "kind": "text",
@@ -761,7 +1657,55 @@
                             "size": 15
                           }
                         },
-                        "id": "ptny"
+                        "id": "p21n20"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "When you add a vendor script",
+                              "link": {
+                                "page": "/policy-when-you-add-a-vendor-script"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n21"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Limits",
+                              "link": {
+                                "page": "/policy-limits"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n22"
                       },
                       {
                         "kind": "text",
@@ -785,7 +1729,7 @@
                             "size": 15
                           }
                         },
-                        "id": "ptnz"
+                        "id": "p21n23"
                       },
                       {
                         "kind": "text",
@@ -793,9 +1737,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "What an agent may do",
+                              "text": "Approval",
                               "link": {
-                                "page": "/packages-what-an-agent-may-do"
+                                "page": "/packages-approval"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -809,10 +1753,10 @@
                             "size": 15
                           }
                         },
-                        "id": "ptn10"
+                        "id": "p21n24"
                       }
                     ],
-                    "id": "ptns"
+                    "id": "p21n1o"
                   },
                   {
                     "kind": "column",
@@ -841,7 +1785,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "ptn12"
+                        "id": "p21n26"
                       },
                       {
                         "kind": "text",
@@ -865,7 +1809,7 @@
                             "size": 15
                           }
                         },
-                        "id": "ptn13"
+                        "id": "p21n27"
                       },
                       {
                         "kind": "text",
@@ -889,7 +1833,31 @@
                             "size": 15
                           }
                         },
-                        "id": "ptn14"
+                        "id": "p21n28"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Operations",
+                              "link": {
+                                "page": "/surfaces-operations"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n29"
                       },
                       {
                         "kind": "text",
@@ -913,7 +1881,7 @@
                             "size": 15
                           }
                         },
-                        "id": "ptn15"
+                        "id": "p21n2a"
                       },
                       {
                         "kind": "text",
@@ -921,9 +1889,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "The patch",
+                              "text": "Notices",
                               "link": {
-                                "page": "/surfaces-the-patch"
+                                "page": "/surfaces-notices"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -937,7 +1905,103 @@
                             "size": 15
                           }
                         },
-                        "id": "ptn16"
+                        "id": "p21n2b"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What the page draws itself",
+                              "link": {
+                                "page": "/surfaces-what-the-page-draws-itself"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n2c"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Security",
+                              "link": {
+                                "page": "/surfaces-security"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n2d"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A surface in a page",
+                              "link": {
+                                "page": "/surface-in-a-page"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n2e"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Page tools",
+                              "link": {
+                                "page": "/surface-in-a-page-page-tools"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n2f"
                       },
                       {
                         "kind": "text",
@@ -961,7 +2025,7 @@
                             "size": 15
                           }
                         },
-                        "id": "ptn17"
+                        "id": "p21n2g"
                       },
                       {
                         "kind": "text",
@@ -969,9 +2033,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "MCP Apps view",
+                              "text": "Replay and restore",
                               "link": {
-                                "page": "/generative-ui-mcp-apps-view"
+                                "page": "/generative-ui-replay-and-restore"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -985,10 +2049,34 @@
                             "size": 15
                           }
                         },
-                        "id": "ptn18"
+                        "id": "p21n2h"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Not built",
+                              "link": {
+                                "page": "/generative-ui-not-built"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n2i"
                       }
                     ],
-                    "id": "ptn11"
+                    "id": "p21n25"
                   },
                   {
                     "kind": "column",
@@ -1017,7 +2105,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "ptn1a"
+                        "id": "p21n2k"
                       },
                       {
                         "kind": "text",
@@ -1044,10 +2132,10 @@
                             "size": 15
                           }
                         },
-                        "id": "ptn1b"
+                        "id": "p21n2l"
                       }
                     ],
-                    "id": "ptn19"
+                    "id": "p21n2j"
                   },
                   {
                     "kind": "column",
@@ -1076,7 +2164,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "ptn1d"
+                        "id": "p21n2n"
                       },
                       {
                         "kind": "text",
@@ -1100,7 +2188,7 @@
                             "size": 15
                           }
                         },
-                        "id": "ptn1e"
+                        "id": "p21n2o"
                       },
                       {
                         "kind": "text",
@@ -1124,7 +2212,55 @@
                             "size": 15
                           }
                         },
-                        "id": "ptn1f"
+                        "id": "p21n2p"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "In the browser",
+                              "link": {
+                                "page": "/surface-package-in-the-browser"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n2q"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Streaming",
+                              "link": {
+                                "page": "/surface-package-streaming"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n2r"
                       },
                       {
                         "kind": "text",
@@ -1148,10 +2284,58 @@
                             "size": 15
                           }
                         },
-                        "id": "ptn1g"
+                        "id": "p21n2s"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What a call does",
+                              "link": {
+                                "page": "/webmcp-package-what-a-call-does"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n2t"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Failures",
+                              "link": {
+                                "page": "/webmcp-package-failures"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p21n2u"
                       }
                     ],
-                    "id": "ptn1c"
+                    "id": "p21n2m"
                   },
                   {
                     "kind": "column",
@@ -1180,7 +2364,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "ptn1i"
+                        "id": "p21n2w"
                       },
                       {
                         "kind": "text",
@@ -1203,13 +2387,13 @@
                             "size": 15
                           }
                         },
-                        "id": "ptn1j"
+                        "id": "p21n2x"
                       }
                     ],
-                    "id": "ptn1h"
+                    "id": "p21n2v"
                   }
                 ],
-                "id": "ptn3"
+                "id": "p21n3"
               },
               {
                 "kind": "column",
@@ -1259,7 +2443,7 @@
                         "color": "#ADA897"
                       }
                     },
-                    "id": "ptn1l"
+                    "id": "p21n2z"
                   },
                   {
                     "kind": "text",
@@ -1283,7 +2467,7 @@
                         "size": 30
                       }
                     },
-                    "id": "ptn1m"
+                    "id": "p21n30"
                   },
                   {
                     "kind": "text",
@@ -1411,7 +2595,60 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "ptn1n"
+                    "id": "p21n31"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Since 0.0.1-beta.11 (⁠",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FFF9DF"
+                          }
+                        },
+                        {
+                          "text": "host-15362fb904ced523",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FFF9DF",
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠)",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FFF9DF"
+                          }
+                        },
+                        {
+                          "text": " each region has a canvas of its own, as its last child and behind its content; one worker with one WebGL context draws them in turn. The limiter and its rate are the same, and it counts the pixels of the drawing. That holds on the screen while the drawing is only moved, clipped, scaled, faded or covered, so a region with a filter (other than a blur) on, around or in it, a backdrop filter over it, or a blend that can reach it stays at its background. The script sizes below are those of Stage 4. See "
+                        },
+                        {
+                          "text": "its captures",
+                          "link": {
+                            "url": "https://github.com/Culmjs/core/blob/main/docs/gpu/iris-analysis.md"
+                          }
+                        },
+                        {
+                          "text": "."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p21n32"
                   },
                   {
                     "kind": "text",
@@ -1442,7 +2679,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "ptn1o"
+                    "id": "p21n33"
                   },
                   {
                     "kind": "list",
@@ -1541,10 +2778,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "ptn1r"
+                            "id": "p21n36"
                           }
                         ],
-                        "id": "ptn1q"
+                        "id": "p21n35"
                       },
                       {
                         "kind": "column",
@@ -1764,10 +3001,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "ptn1t"
+                            "id": "p21n38"
                           }
                         ],
-                        "id": "ptn1s"
+                        "id": "p21n37"
                       },
                       {
                         "kind": "column",
@@ -1840,7 +3077,7 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "ptn1v"
+                            "id": "p21n3a"
                           },
                           {
                             "kind": "box",
@@ -1886,10 +3123,10 @@
                                     ]
                                   }
                                 },
-                                "id": "ptn1x"
+                                "id": "p21n3c"
                               }
                             ],
-                            "id": "ptn1w"
+                            "id": "p21n3b"
                           },
                           {
                             "kind": "text",
@@ -1948,7 +3185,7 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "ptn1y"
+                            "id": "p21n3d"
                           },
                           {
                             "kind": "box",
@@ -1994,10 +3231,10 @@
                                     ]
                                   }
                                 },
-                                "id": "ptn20"
+                                "id": "p21n3f"
                               }
                             ],
-                            "id": "ptn1z"
+                            "id": "p21n3e"
                           },
                           {
                             "kind": "text",
@@ -2109,10 +3346,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "ptn21"
+                            "id": "p21n3g"
                           }
                         ],
-                        "id": "ptn1u"
+                        "id": "p21n39"
                       },
                       {
                         "kind": "column",
@@ -2280,10 +3517,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "ptn23"
+                            "id": "p21n3i"
                           }
                         ],
-                        "id": "ptn22"
+                        "id": "p21n3h"
                       },
                       {
                         "kind": "column",
@@ -2385,13 +3622,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "ptn25"
+                            "id": "p21n3k"
                           }
                         ],
-                        "id": "ptn24"
+                        "id": "p21n3j"
                       }
                     ],
-                    "id": "ptn1p"
+                    "id": "p21n34"
                   },
                   {
                     "kind": "text",
@@ -2431,7 +3668,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "ptn26"
+                    "id": "p21n3l"
                   },
                   {
                     "kind": "column",
@@ -2496,10 +3733,10 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn2a"
+                                "id": "p21n3p"
                               }
                             ],
-                            "id": "ptn29"
+                            "id": "p21n3o"
                           },
                           {
                             "kind": "column",
@@ -2532,10 +3769,10 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn2c"
+                                "id": "p21n3r"
                               }
                             ],
-                            "id": "ptn2b"
+                            "id": "p21n3q"
                           },
                           {
                             "kind": "column",
@@ -2568,10 +3805,10 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn2e"
+                                "id": "p21n3t"
                               }
                             ],
-                            "id": "ptn2d"
+                            "id": "p21n3s"
                           },
                           {
                             "kind": "column",
@@ -2604,13 +3841,13 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn2g"
+                                "id": "p21n3v"
                               }
                             ],
-                            "id": "ptn2f"
+                            "id": "p21n3u"
                           }
                         ],
-                        "id": "ptn28"
+                        "id": "p21n3n"
                       },
                       {
                         "kind": "row",
@@ -2671,7 +3908,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn2j"
+                                "id": "p21n3y"
                               },
                               {
                                 "kind": "text",
@@ -2723,10 +3960,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn2k"
+                                "id": "p21n3z"
                               }
                             ],
-                            "id": "ptn2i"
+                            "id": "p21n3x"
                           },
                           {
                             "kind": "column",
@@ -2763,7 +4000,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn2m"
+                                "id": "p21n41"
                               },
                               {
                                 "kind": "text",
@@ -2782,10 +4019,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn2n"
+                                "id": "p21n42"
                               }
                             ],
-                            "id": "ptn2l"
+                            "id": "p21n40"
                           },
                           {
                             "kind": "column",
@@ -2822,7 +4059,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn2p"
+                                "id": "p21n44"
                               },
                               {
                                 "kind": "text",
@@ -2841,10 +4078,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn2q"
+                                "id": "p21n45"
                               }
                             ],
-                            "id": "ptn2o"
+                            "id": "p21n43"
                           },
                           {
                             "kind": "column",
@@ -2881,7 +4118,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn2s"
+                                "id": "p21n47"
                               },
                               {
                                 "kind": "text",
@@ -2900,13 +4137,13 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn2t"
+                                "id": "p21n48"
                               }
                             ],
-                            "id": "ptn2r"
+                            "id": "p21n46"
                           }
                         ],
-                        "id": "ptn2h"
+                        "id": "p21n3w"
                       },
                       {
                         "kind": "row",
@@ -2967,7 +4204,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn2w"
+                                "id": "p21n4b"
                               },
                               {
                                 "kind": "text",
@@ -3007,10 +4244,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn2x"
+                                "id": "p21n4c"
                               }
                             ],
-                            "id": "ptn2v"
+                            "id": "p21n4a"
                           },
                           {
                             "kind": "column",
@@ -3047,7 +4284,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn2z"
+                                "id": "p21n4e"
                               },
                               {
                                 "kind": "text",
@@ -3066,10 +4303,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn30"
+                                "id": "p21n4f"
                               }
                             ],
-                            "id": "ptn2y"
+                            "id": "p21n4d"
                           },
                           {
                             "kind": "column",
@@ -3106,7 +4343,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn32"
+                                "id": "p21n4h"
                               },
                               {
                                 "kind": "text",
@@ -3125,10 +4362,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn33"
+                                "id": "p21n4i"
                               }
                             ],
-                            "id": "ptn31"
+                            "id": "p21n4g"
                           },
                           {
                             "kind": "column",
@@ -3165,7 +4402,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn35"
+                                "id": "p21n4k"
                               },
                               {
                                 "kind": "text",
@@ -3184,13 +4421,13 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn36"
+                                "id": "p21n4l"
                               }
                             ],
-                            "id": "ptn34"
+                            "id": "p21n4j"
                           }
                         ],
-                        "id": "ptn2u"
+                        "id": "p21n49"
                       },
                       {
                         "kind": "row",
@@ -3251,7 +4488,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn39"
+                                "id": "p21n4o"
                               },
                               {
                                 "kind": "text",
@@ -3288,10 +4525,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn3a"
+                                "id": "p21n4p"
                               }
                             ],
-                            "id": "ptn38"
+                            "id": "p21n4n"
                           },
                           {
                             "kind": "column",
@@ -3328,7 +4565,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn3c"
+                                "id": "p21n4r"
                               },
                               {
                                 "kind": "text",
@@ -3347,10 +4584,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn3d"
+                                "id": "p21n4s"
                               }
                             ],
-                            "id": "ptn3b"
+                            "id": "p21n4q"
                           },
                           {
                             "kind": "column",
@@ -3387,7 +4624,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn3f"
+                                "id": "p21n4u"
                               },
                               {
                                 "kind": "text",
@@ -3406,10 +4643,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn3g"
+                                "id": "p21n4v"
                               }
                             ],
-                            "id": "ptn3e"
+                            "id": "p21n4t"
                           },
                           {
                             "kind": "column",
@@ -3446,7 +4683,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn3i"
+                                "id": "p21n4x"
                               },
                               {
                                 "kind": "text",
@@ -3465,13 +4702,13 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn3j"
+                                "id": "p21n4y"
                               }
                             ],
-                            "id": "ptn3h"
+                            "id": "p21n4w"
                           }
                         ],
-                        "id": "ptn37"
+                        "id": "p21n4m"
                       },
                       {
                         "kind": "row",
@@ -3532,7 +4769,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn3m"
+                                "id": "p21n51"
                               },
                               {
                                 "kind": "text",
@@ -3557,10 +4794,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn3n"
+                                "id": "p21n52"
                               }
                             ],
-                            "id": "ptn3l"
+                            "id": "p21n50"
                           },
                           {
                             "kind": "column",
@@ -3597,7 +4834,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn3p"
+                                "id": "p21n54"
                               },
                               {
                                 "kind": "text",
@@ -3616,10 +4853,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn3q"
+                                "id": "p21n55"
                               }
                             ],
-                            "id": "ptn3o"
+                            "id": "p21n53"
                           },
                           {
                             "kind": "column",
@@ -3656,7 +4893,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn3s"
+                                "id": "p21n57"
                               },
                               {
                                 "kind": "text",
@@ -3675,10 +4912,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn3t"
+                                "id": "p21n58"
                               }
                             ],
-                            "id": "ptn3r"
+                            "id": "p21n56"
                           },
                           {
                             "kind": "column",
@@ -3715,7 +4952,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn3v"
+                                "id": "p21n5a"
                               },
                               {
                                 "kind": "text",
@@ -3734,13 +4971,13 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn3w"
+                                "id": "p21n5b"
                               }
                             ],
-                            "id": "ptn3u"
+                            "id": "p21n59"
                           }
                         ],
-                        "id": "ptn3k"
+                        "id": "p21n4z"
                       },
                       {
                         "kind": "row",
@@ -3801,7 +5038,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn3z"
+                                "id": "p21n5e"
                               },
                               {
                                 "kind": "text",
@@ -3820,10 +5057,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn40"
+                                "id": "p21n5f"
                               }
                             ],
-                            "id": "ptn3y"
+                            "id": "p21n5d"
                           },
                           {
                             "kind": "column",
@@ -3860,7 +5097,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn42"
+                                "id": "p21n5h"
                               },
                               {
                                 "kind": "text",
@@ -3879,10 +5116,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn43"
+                                "id": "p21n5i"
                               }
                             ],
-                            "id": "ptn41"
+                            "id": "p21n5g"
                           },
                           {
                             "kind": "column",
@@ -3919,7 +5156,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn45"
+                                "id": "p21n5k"
                               },
                               {
                                 "kind": "text",
@@ -3938,10 +5175,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn46"
+                                "id": "p21n5l"
                               }
                             ],
-                            "id": "ptn44"
+                            "id": "p21n5j"
                           },
                           {
                             "kind": "column",
@@ -3978,7 +5215,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn48"
+                                "id": "p21n5n"
                               },
                               {
                                 "kind": "text",
@@ -3997,13 +5234,13 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn49"
+                                "id": "p21n5o"
                               }
                             ],
-                            "id": "ptn47"
+                            "id": "p21n5m"
                           }
                         ],
-                        "id": "ptn3x"
+                        "id": "p21n5c"
                       },
                       {
                         "kind": "row",
@@ -4064,7 +5301,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn4c"
+                                "id": "p21n5r"
                               },
                               {
                                 "kind": "text",
@@ -4083,10 +5320,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn4d"
+                                "id": "p21n5s"
                               }
                             ],
-                            "id": "ptn4b"
+                            "id": "p21n5q"
                           },
                           {
                             "kind": "column",
@@ -4123,7 +5360,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn4f"
+                                "id": "p21n5u"
                               },
                               {
                                 "kind": "text",
@@ -4142,10 +5379,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn4g"
+                                "id": "p21n5v"
                               }
                             ],
-                            "id": "ptn4e"
+                            "id": "p21n5t"
                           },
                           {
                             "kind": "column",
@@ -4182,7 +5419,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn4i"
+                                "id": "p21n5x"
                               },
                               {
                                 "kind": "text",
@@ -4201,10 +5438,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn4j"
+                                "id": "p21n5y"
                               }
                             ],
-                            "id": "ptn4h"
+                            "id": "p21n5w"
                           },
                           {
                             "kind": "column",
@@ -4241,7 +5478,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "ptn4l"
+                                "id": "p21n60"
                               },
                               {
                                 "kind": "text",
@@ -4260,16 +5497,16 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "ptn4m"
+                                "id": "p21n61"
                               }
                             ],
-                            "id": "ptn4k"
+                            "id": "p21n5z"
                           }
                         ],
-                        "id": "ptn4a"
+                        "id": "p21n5p"
                       }
                     ],
-                    "id": "ptn27"
+                    "id": "p21n3m"
                   },
                   {
                     "kind": "text",
@@ -4300,7 +5537,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "ptn4n"
+                    "id": "p21n62"
                   },
                   {
                     "kind": "text",
@@ -4355,7 +5592,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "ptn4o"
+                    "id": "p21n63"
                   },
                   {
                     "kind": "box",
@@ -4401,10 +5638,10 @@
                             ]
                           }
                         },
-                        "id": "ptn4q"
+                        "id": "p21n65"
                       }
                     ],
-                    "id": "ptn4p"
+                    "id": "p21n64"
                   },
                   {
                     "kind": "text",
@@ -4423,7 +5660,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "ptn4r"
+                    "id": "p21n66"
                   },
                   {
                     "kind": "box",
@@ -4469,10 +5706,10 @@
                             ]
                           }
                         },
-                        "id": "ptn4t"
+                        "id": "p21n68"
                       }
                     ],
-                    "id": "ptn4s"
+                    "id": "p21n67"
                   },
                   {
                     "kind": "text",
@@ -4533,7 +5770,7 @@
                         {
                           "text": "EA IRIS analysis",
                           "link": {
-                            "url": "https://github.com/Culmjs/core/blob/main/docs/gpu/iris-analysis.md#production-host-c3f76b6df86ca585"
+                            "url": "https://github.com/Culmjs/core/blob/main/docs/gpu/iris-analysis.md#earlier-host-c3f76b6df86ca585"
                           }
                         },
                         {
@@ -4572,7 +5809,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "ptn4u"
+                    "id": "p21n69"
                   },
                   {
                     "kind": "box",
@@ -4618,10 +5855,10 @@
                             ]
                           }
                         },
-                        "id": "ptn4w"
+                        "id": "p21n6b"
                       }
                     ],
-                    "id": "ptn4v"
+                    "id": "p21n6a"
                   },
                   {
                     "kind": "text",
@@ -4640,7 +5877,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "ptn4x"
+                    "id": "p21n6c"
                   },
                   {
                     "kind": "box",
@@ -4686,10 +5923,10 @@
                             ]
                           }
                         },
-                        "id": "ptn4z"
+                        "id": "p21n6e"
                       }
                     ],
-                    "id": "ptn4y"
+                    "id": "p21n6d"
                   },
                   {
                     "kind": "text",
@@ -4708,7 +5945,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "ptn50"
+                    "id": "p21n6f"
                   },
                   {
                     "kind": "box",
@@ -4754,10 +5991,10 @@
                             ]
                           }
                         },
-                        "id": "ptn52"
+                        "id": "p21n6h"
                       }
                     ],
-                    "id": "ptn51"
+                    "id": "p21n6g"
                   },
                   {
                     "kind": "text",
@@ -4776,7 +6013,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "ptn53"
+                    "id": "p21n6i"
                   },
                   {
                     "kind": "box",
@@ -4822,10 +6059,10 @@
                             ]
                           }
                         },
-                        "id": "ptn55"
+                        "id": "p21n6k"
                       }
                     ],
-                    "id": "ptn54"
+                    "id": "p21n6j"
                   },
                   {
                     "kind": "text",
@@ -4844,7 +6081,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "ptn56"
+                    "id": "p21n6l"
                   },
                   {
                     "kind": "row",
@@ -4891,7 +6128,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "ptn59"
+                            "id": "p21n6o"
                           },
                           {
                             "kind": "text",
@@ -4899,9 +6136,9 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "MCP Apps view",
+                                  "text": "Not built",
                                   "link": {
-                                    "page": "/generative-ui-mcp-apps-view"
+                                    "page": "/generative-ui-not-built"
                                   },
                                   "style": {
                                     "color": "#FFF9DF",
@@ -4915,10 +6152,10 @@
                                 "size": 17
                               }
                             },
-                            "id": "ptn5a"
+                            "id": "p21n6p"
                           }
                         ],
-                        "id": "ptn58"
+                        "id": "p21n6n"
                       },
                       {
                         "kind": "column",
@@ -4944,7 +6181,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "ptn5c"
+                            "id": "p21n6r"
                           },
                           {
                             "kind": "text",
@@ -4968,13 +6205,13 @@
                                 "size": 17
                               }
                             },
-                            "id": "ptn5d"
+                            "id": "p21n6s"
                           }
                         ],
-                        "id": "ptn5b"
+                        "id": "p21n6q"
                       }
                     ],
-                    "id": "ptn57"
+                    "id": "p21n6m"
                   },
                   {
                     "kind": "text",
@@ -4997,18 +6234,18 @@
                         "size": 13
                       }
                     },
-                    "id": "ptn5e"
+                    "id": "p21n6t"
                   }
                 ],
-                "id": "ptn1k"
+                "id": "p21n2y"
               }
             ],
-            "id": "ptn2"
+            "id": "p21n2"
           }
         ],
-        "id": "ptn1"
+        "id": "p21n1"
       }
     ],
-    "id": "ptn0"
+    "id": "p21n0"
   }
 }

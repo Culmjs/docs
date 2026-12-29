@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, readdirSync, rmSync, mkdirSync } from 'nod
 import { parse } from 'jsonc-parser'
 import { C, SANS, withIds, count, depth } from './lib.mjs'
 import { header, footer } from './chrome.mjs'
-import { docsPages } from './docs.mjs'
+import { docsPages, redirects } from './docs.mjs'
 
 const root = new URL('..', import.meta.url).pathname
 const write = (rel, obj) => writeFileSync(root + rel, JSON.stringify(obj, null, 2) + '\n')
@@ -21,6 +21,7 @@ site.fonts = ['sys:sans', 'sys:mono', 'up:archivo']
 site.header = withIds(header(1200), 'hd')
 site.footer = withIds(footer(1200), 'ft')
 site.pages = pages.map((p) => p.file)
+site.redirects = redirects
 write('site.json', site)
 
 mkdirSync(root + 'pages', { recursive: true })

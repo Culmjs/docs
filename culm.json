@@ -4,5 +4,7 @@
   "plugins": [],
   "out": "dist",
   "features": { "llms": true },
+  // the lists of the overview nest deep
+  "limits": { "depth": 16 },
   "favicon": "assets/favicon.ico"
 }

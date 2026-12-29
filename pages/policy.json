@@ -1,6 +1,6 @@
 {
   "$schema": "../culm.schema.json",
-  "id": "dk",
+  "id": "d1k",
   "title": "The site policy · Culm docs",
   "slug": "/policy",
   "on": true,
@@ -129,7 +129,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pkn5"
+                        "id": "p1kn5"
                       },
                       {
                         "kind": "text",
@@ -153,10 +153,402 @@
                             "size": 15
                           }
                         },
-                        "id": "pkn6"
+                        "id": "p1kn6"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What Culm does and does not",
+                              "link": {
+                                "page": "/not-supported"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn7"
                       }
                     ],
-                    "id": "pkn4"
+                    "id": "p1kn4"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Guides"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p1kn9"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Nodes at a glance",
+                              "link": {
+                                "page": "/nodes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kna"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Text and links",
+                              "link": {
+                                "page": "/nodes-text-and-links"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knb"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Values from a data source",
+                              "link": {
+                                "page": "/nodes-values-from-a-data-source"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knc"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A table whose head stays",
+                              "link": {
+                                "page": "/nodes-a-table-whose-head-stays"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knd"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "States, tabs and dialogs",
+                              "link": {
+                                "page": "/states"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kne"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Forms",
+                              "link": {
+                                "page": "/forms"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knf"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A question that depends on an answer",
+                              "link": {
+                                "page": "/forms-a-question-that-depends-on-an-answer"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kng"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Lists and rows",
+                              "link": {
+                                "page": "/lists"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knh"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Filter by a field",
+                              "link": {
+                                "page": "/lists-filter-by-a-field"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kni"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Motion",
+                              "link": {
+                                "page": "/motion"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knj"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A card whose picture zooms",
+                              "link": {
+                                "page": "/motion-a-card-whose-picture-zooms"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knk"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Charts and shapes",
+                              "link": {
+                                "page": "/shapes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knl"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Every geometry",
+                              "link": {
+                                "page": "/shapes-every-geometry"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knm"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Write a plug-in",
+                              "link": {
+                                "page": "/plug-ins"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knn"
+                      }
+                    ],
+                    "id": "p1kn8"
                   },
                   {
                     "kind": "column",
@@ -185,7 +577,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pkn8"
+                        "id": "p1knp"
                       },
                       {
                         "kind": "text",
@@ -209,7 +601,247 @@
                             "size": 15
                           }
                         },
-                        "id": "pkn9"
+                        "id": "p1knq"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Nodes",
+                              "link": {
+                                "page": "/overview-nodes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knr"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Style layers and values",
+                              "link": {
+                                "page": "/overview-style-layers-and-values"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kns"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Kinds and limits",
+                              "link": {
+                                "page": "/overview-kinds-and-limits"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knt"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Required content and text size",
+                              "link": {
+                                "page": "/overview-required-content-and-text-size"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knu"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Colours and shadows",
+                              "link": {
+                                "page": "/overview-colours-and-shadows"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knv"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Focus, buttons and linked blocks",
+                              "link": {
+                                "page": "/overview-focus-buttons-and-linked-blocks"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knw"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Menus and layers that open on hover",
+                              "link": {
+                                "page": "/overview-menus-and-layers-that-open-on-hover"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knx"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Shapes and placement",
+                              "link": {
+                                "page": "/overview-shapes-and-placement"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kny"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "State and width layers",
+                              "link": {
+                                "page": "/overview-state-and-width-layers"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1knz"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Versions and migration",
+                              "link": {
+                                "page": "/overview-versions-and-migration"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn10"
                       },
                       {
                         "kind": "text",
@@ -233,7 +865,31 @@
                             "size": 15
                           }
                         },
-                        "id": "pkna"
+                        "id": "p1kn11"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Validation",
+                              "link": {
+                                "page": "/overview-validation"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn12"
                       },
                       {
                         "kind": "text",
@@ -257,7 +913,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pknb"
+                        "id": "p1kn13"
                       },
                       {
                         "kind": "text",
@@ -281,7 +937,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pknc"
+                        "id": "p1kn14"
                       },
                       {
                         "kind": "text",
@@ -289,9 +945,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Guarantees and their limits",
+                              "text": "Measure",
                               "link": {
-                                "page": "/overview-guarantees-and-their-limits"
+                                "page": "/overview-measure"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -305,10 +961,34 @@
                             "size": 15
                           }
                         },
-                        "id": "pknd"
+                        "id": "p1kn15"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A new site",
+                              "link": {
+                                "page": "/overview-a-new-site"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn16"
                       }
                     ],
-                    "id": "pkn7"
+                    "id": "p1kno"
                   },
                   {
                     "kind": "column",
@@ -337,7 +1017,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pknf"
+                        "id": "p1kn18"
                       },
                       {
                         "kind": "text",
@@ -361,7 +1041,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pkng"
+                        "id": "p1kn19"
                       },
                       {
                         "kind": "text",
@@ -385,7 +1065,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pknh"
+                        "id": "p1kn1a"
                       },
                       {
                         "kind": "text",
@@ -393,9 +1073,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "What is kept when Culm writes",
+                              "text": "Pick a winner",
                               "link": {
-                                "page": "/folder-what-is-kept-when-culm-writes"
+                                "page": "/folder-pick-a-winner"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -409,7 +1089,55 @@
                             "size": 15
                           }
                         },
-                        "id": "pkni"
+                        "id": "p1kn1b"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Ids",
+                              "link": {
+                                "page": "/folder-ids"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn1c"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Commands",
+                              "link": {
+                                "page": "/folder-commands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn1d"
                       },
                       {
                         "kind": "text",
@@ -433,10 +1161,10 @@
                             "size": 15
                           }
                         },
-                        "id": "pknj"
+                        "id": "p1kn1e"
                       }
                     ],
-                    "id": "pkne"
+                    "id": "p1kn17"
                   },
                   {
                     "kind": "column",
@@ -465,7 +1193,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pknl"
+                        "id": "p1kn1g"
                       },
                       {
                         "kind": "text",
@@ -489,7 +1217,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pknm"
+                        "id": "p1kn1h"
                       },
                       {
                         "kind": "text",
@@ -513,7 +1241,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pknn"
+                        "id": "p1kn1i"
                       },
                       {
                         "kind": "text",
@@ -537,7 +1265,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pkno"
+                        "id": "p1kn1j"
                       },
                       {
                         "kind": "text",
@@ -561,7 +1289,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pknp"
+                        "id": "p1kn1k"
                       },
                       {
                         "kind": "text",
@@ -585,7 +1313,31 @@
                             "size": 15
                           }
                         },
-                        "id": "pknq"
+                        "id": "p1kn1l"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Fonts, icons, borders and aliases",
+                              "link": {
+                                "page": "/mcp-server-fonts-icons-borders-and-aliases"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn1m"
                       },
                       {
                         "kind": "text",
@@ -609,10 +1361,10 @@
                             "size": 15
                           }
                         },
-                        "id": "pknr"
+                        "id": "p1kn1n"
                       }
                     ],
-                    "id": "pknk"
+                    "id": "p1kn1f"
                   },
                   {
                     "kind": "column",
@@ -641,7 +1393,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pknt"
+                        "id": "p1kn1p"
                       },
                       {
                         "kind": "text",
@@ -665,7 +1417,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pknu"
+                        "id": "p1kn1q"
                       },
                       {
                         "kind": "text",
@@ -673,9 +1425,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "What is not prevented",
+                              "text": "What can carry a tool",
                               "link": {
-                                "page": "/actions-what-is-not-prevented"
+                                "page": "/actions-what-can-carry-a-tool"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -689,7 +1441,79 @@
                             "size": 15
                           }
                         },
-                        "id": "pknv"
+                        "id": "p1kn1r"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The input table",
+                              "link": {
+                                "page": "/actions-the-input-table"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn1s"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A waiting form shows the values it sends",
+                              "link": {
+                                "page": "/actions-a-waiting-form-shows-the-values-it-s"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn1t"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Turning tools on",
+                              "link": {
+                                "page": "/actions-turning-tools-on"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn1u"
                       },
                       {
                         "kind": "text",
@@ -713,7 +1537,31 @@
                             "size": 15
                           }
                         },
-                        "id": "pknw"
+                        "id": "p1kn1v"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Framed islands",
+                              "link": {
+                                "page": "/islands-framed-islands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn1w"
                       },
                       {
                         "kind": "text",
@@ -737,7 +1585,55 @@
                             "size": 15
                           }
                         },
-                        "id": "pknx"
+                        "id": "p1kn1x"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Values and their three lifetimes",
+                              "link": {
+                                "page": "/live-data-values-and-their-three-lifetimes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn1y"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Changing pages in place",
+                              "link": {
+                                "page": "/live-data-changing-pages-in-place"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn1z"
                       },
                       {
                         "kind": "text",
@@ -764,7 +1660,55 @@
                             "size": 15
                           }
                         },
-                        "id": "pkny"
+                        "id": "p1kn20"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "When you add a vendor script",
+                              "link": {
+                                "page": "/policy-when-you-add-a-vendor-script"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn21"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Limits",
+                              "link": {
+                                "page": "/policy-limits"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn22"
                       },
                       {
                         "kind": "text",
@@ -788,7 +1732,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pknz"
+                        "id": "p1kn23"
                       },
                       {
                         "kind": "text",
@@ -796,9 +1740,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "What an agent may do",
+                              "text": "Approval",
                               "link": {
-                                "page": "/packages-what-an-agent-may-do"
+                                "page": "/packages-approval"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -812,10 +1756,10 @@
                             "size": 15
                           }
                         },
-                        "id": "pkn10"
+                        "id": "p1kn24"
                       }
                     ],
-                    "id": "pkns"
+                    "id": "p1kn1o"
                   },
                   {
                     "kind": "column",
@@ -844,7 +1788,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pkn12"
+                        "id": "p1kn26"
                       },
                       {
                         "kind": "text",
@@ -868,7 +1812,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pkn13"
+                        "id": "p1kn27"
                       },
                       {
                         "kind": "text",
@@ -892,7 +1836,31 @@
                             "size": 15
                           }
                         },
-                        "id": "pkn14"
+                        "id": "p1kn28"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Operations",
+                              "link": {
+                                "page": "/surfaces-operations"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn29"
                       },
                       {
                         "kind": "text",
@@ -916,7 +1884,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pkn15"
+                        "id": "p1kn2a"
                       },
                       {
                         "kind": "text",
@@ -924,9 +1892,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "The patch",
+                              "text": "Notices",
                               "link": {
-                                "page": "/surfaces-the-patch"
+                                "page": "/surfaces-notices"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -940,7 +1908,103 @@
                             "size": 15
                           }
                         },
-                        "id": "pkn16"
+                        "id": "p1kn2b"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What the page draws itself",
+                              "link": {
+                                "page": "/surfaces-what-the-page-draws-itself"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn2c"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Security",
+                              "link": {
+                                "page": "/surfaces-security"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn2d"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A surface in a page",
+                              "link": {
+                                "page": "/surface-in-a-page"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn2e"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Page tools",
+                              "link": {
+                                "page": "/surface-in-a-page-page-tools"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn2f"
                       },
                       {
                         "kind": "text",
@@ -964,7 +2028,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pkn17"
+                        "id": "p1kn2g"
                       },
                       {
                         "kind": "text",
@@ -972,9 +2036,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "MCP Apps view",
+                              "text": "Replay and restore",
                               "link": {
-                                "page": "/generative-ui-mcp-apps-view"
+                                "page": "/generative-ui-replay-and-restore"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -988,10 +2052,34 @@
                             "size": 15
                           }
                         },
-                        "id": "pkn18"
+                        "id": "p1kn2h"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Not built",
+                              "link": {
+                                "page": "/generative-ui-not-built"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn2i"
                       }
                     ],
-                    "id": "pkn11"
+                    "id": "p1kn25"
                   },
                   {
                     "kind": "column",
@@ -1020,7 +2108,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pkn1a"
+                        "id": "p1kn2k"
                       },
                       {
                         "kind": "text",
@@ -1044,10 +2132,10 @@
                             "size": 15
                           }
                         },
-                        "id": "pkn1b"
+                        "id": "p1kn2l"
                       }
                     ],
-                    "id": "pkn19"
+                    "id": "p1kn2j"
                   },
                   {
                     "kind": "column",
@@ -1076,7 +2164,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pkn1d"
+                        "id": "p1kn2n"
                       },
                       {
                         "kind": "text",
@@ -1100,7 +2188,7 @@
                             "size": 15
                           }
                         },
-                        "id": "pkn1e"
+                        "id": "p1kn2o"
                       },
                       {
                         "kind": "text",
@@ -1124,7 +2212,55 @@
                             "size": 15
                           }
                         },
-                        "id": "pkn1f"
+                        "id": "p1kn2p"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "In the browser",
+                              "link": {
+                                "page": "/surface-package-in-the-browser"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn2q"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Streaming",
+                              "link": {
+                                "page": "/surface-package-streaming"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn2r"
                       },
                       {
                         "kind": "text",
@@ -1148,10 +2284,58 @@
                             "size": 15
                           }
                         },
-                        "id": "pkn1g"
+                        "id": "p1kn2s"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What a call does",
+                              "link": {
+                                "page": "/webmcp-package-what-a-call-does"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn2t"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Failures",
+                              "link": {
+                                "page": "/webmcp-package-failures"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p1kn2u"
                       }
                     ],
-                    "id": "pkn1c"
+                    "id": "p1kn2m"
                   },
                   {
                     "kind": "column",
@@ -1180,7 +2364,7 @@
                             "letterSpacing": 0.06
                           }
                         },
-                        "id": "pkn1i"
+                        "id": "p1kn2w"
                       },
                       {
                         "kind": "text",
@@ -1203,13 +2387,13 @@
                             "size": 15
                           }
                         },
-                        "id": "pkn1j"
+                        "id": "p1kn2x"
                       }
                     ],
-                    "id": "pkn1h"
+                    "id": "p1kn2v"
                   }
                 ],
-                "id": "pkn3"
+                "id": "p1kn3"
               },
               {
                 "kind": "column",
@@ -1259,7 +2443,7 @@
                         "color": "#ADA897"
                       }
                     },
-                    "id": "pkn1l"
+                    "id": "p1kn2z"
                   },
                   {
                     "kind": "text",
@@ -1283,7 +2467,7 @@
                         "size": 30
                       }
                     },
-                    "id": "pkn1m"
+                    "id": "p1kn30"
                   },
                   {
                     "kind": "text",
@@ -1291,7 +2475,16 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "Every built site carries one Content-Security-Policy. This page says what it holds, how it reaches a visitor on each host, and what it does not do. The claim is limited, and the limits below are part of it."
+                          "text": "Every built site carries one Content-Security-Policy. This page says what it holds, how it reaches a visitor on each host, and what it does not do. The claim is limited, and the limits below are part of it. It also stops holding in one case you choose: a site that adds a vendor script (Google Analytics, Tag Manager, Meta Pixel, Fathom, Cloudflare) widens its own policy, and Culm says so each time it builds ("
+                        },
+                        {
+                          "text": "When you add a vendor script",
+                          "link": {
+                            "page": "/policy-when-you-add-a-vendor-script"
+                          }
+                        },
+                        {
+                          "text": ")."
                         }
                       ]
                     },
@@ -1302,7 +2495,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pkn1n"
+                    "id": "p1kn31"
                   },
                   {
                     "kind": "text",
@@ -1352,7 +2545,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pkn1o"
+                    "id": "p1kn32"
                   },
                   {
                     "kind": "text",
@@ -1383,7 +2576,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "pkn1p"
+                    "id": "p1kn33"
                   },
                   {
                     "kind": "text",
@@ -1402,7 +2595,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pkn1q"
+                    "id": "p1kn34"
                   },
                   {
                     "kind": "list",
@@ -1457,10 +2650,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn1t"
+                            "id": "p1kn37"
                           }
                         ],
-                        "id": "pkn1s"
+                        "id": "p1kn36"
                       },
                       {
                         "kind": "column",
@@ -1485,7 +2678,16 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠: only the hashes of the scripts the site runs, and "
+                                  "text": "⁠: only the hashes of the scripts the site runs (until you add a vendor script: see "
+                                },
+                                {
+                                  "text": "When you add a vendor script",
+                                  "link": {
+                                    "page": "/policy-when-you-add-a-vendor-script"
+                                  }
+                                },
+                                {
+                                  "text": "), and "
                                 },
                                 {
                                   "text": "'wasm-unsafe-eval'",
@@ -1581,7 +2783,55 @@
                                   }
                                 },
                                 {
-                                  "text": " that matches. The tool script is one more hashed file; it adds no directive."
+                                  "text": " that matches. The tool script is one more hashed file; it adds no directive. "
+                                },
+                                {
+                                  "text": "_culm/beacon.js",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, the page-view beacon of a site with Plausible or Umami, is one more hashed file of the same kind, and so is "
+                                },
+                                {
+                                  "text": "_culm/vendors.js",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, the loader of a site with a vendor script. A product that compiles pages can add its own scripts (⁠"
+                                },
+                                {
+                                  "text": "hostScripts",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠): they too are listed by hash only, never by origin. Only a vendor script you opt into adds origins to "
+                                },
+                                {
+                                  "text": "script-src",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠."
                                 }
                               ]
                             },
@@ -1592,10 +2842,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn1v"
+                            "id": "p1kn39"
                           }
                         ],
-                        "id": "pkn1u"
+                        "id": "p1kn38"
                       },
                       {
                         "kind": "column",
@@ -1630,10 +2880,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn1x"
+                            "id": "p1kn3b"
                           }
                         ],
-                        "id": "pkn1w"
+                        "id": "p1kn3a"
                       },
                       {
                         "kind": "column",
@@ -1706,7 +2956,19 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠, and the asset origin when a host serves the site's files from elsewhere."
+                                  "text": "⁠, and the asset origin when a host serves the site's files from elsewhere. With "
+                                },
+                                {
+                                  "text": "origins.img",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " declared, a vendor script adds its image origins too."
                                 }
                               ]
                             },
@@ -1717,10 +2979,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn1z"
+                            "id": "p1kn3d"
                           }
                         ],
-                        "id": "pkn1y"
+                        "id": "p1kn3c"
                       },
                       {
                         "kind": "column",
@@ -1780,10 +3042,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn21"
+                            "id": "p1kn3f"
                           }
                         ],
-                        "id": "pkn20"
+                        "id": "p1kn3e"
                       },
                       {
                         "kind": "column",
@@ -1808,7 +3070,55 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠: the embed providers the site uses, otherwise "
+                                  "text": "⁠: the embed providers the site uses and the origins a product declares for its own frames (⁠"
+                                },
+                                {
+                                  "text": "frameOrigins",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠: "
+                                },
+                                {
+                                  "text": "https:",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " origins, or a local "
+                                },
+                                {
+                                  "text": "http://localhost",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " or "
+                                },
+                                {
+                                  "text": "http://<name>.localhost",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " origin for development), otherwise "
                                 },
                                 {
                                   "text": "'none'",
@@ -1831,10 +3141,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn23"
+                            "id": "p1kn3h"
                           }
                         ],
-                        "id": "pkn22"
+                        "id": "p1kn3g"
                       },
                       {
                         "kind": "column",
@@ -1859,7 +3169,19 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠: the declared backends, plus "
+                                  "text": "⁠: the declared backends (⁠"
+                                },
+                                {
+                                  "text": "'self'",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " for one on a path of the site), plus "
                                 },
                                 {
                                   "text": "'self'",
@@ -1883,7 +3205,37 @@
                                   }
                                 },
                                 {
-                                  "text": " (the pages fetch each other); otherwise "
+                                  "text": " (the pages fetch each other) or when any page draws an in-page island with "
+                                },
+                                {
+                                  "text": "fetch: \"self\"",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " (it reads the site's own files, "
+                                },
+                                {
+                                  "text": "islands.md",
+                                  "link": {
+                                    "page": "/islands"
+                                  }
+                                },
+                                {
+                                  "text": ") or a "
+                                },
+                                {
+                                  "text": "search list",
+                                  "link": {
+                                    "page": "/folder-the-files"
+                                  }
+                                },
+                                {
+                                  "text": "; otherwise "
                                 },
                                 {
                                   "text": "'none'",
@@ -1895,7 +3247,151 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠."
+                                  "text": "⁠. Like "
+                                },
+                                {
+                                  "text": "worker-src",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, it is one text for the whole site, so one such island or list opens "
+                                },
+                                {
+                                  "text": "'self'",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " on every page. A site that counts page views with Plausible or Umami (⁠"
+                                },
+                                {
+                                  "text": "analytics",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " in "
+                                },
+                                {
+                                  "text": "culm.json",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠) adds the one origin of each provider (⁠"
+                                },
+                                {
+                                  "text": "https://plausible.io",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, "
+                                },
+                                {
+                                  "text": "https://gateway.umami.is",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, or the self-hosted "
+                                },
+                                {
+                                  "text": "api",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " origin). It is a separate input to the policy (⁠"
+                                },
+                                {
+                                  "text": "connect",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠) and not a backend: a backend also opens "
+                                },
+                                {
+                                  "text": "form-action",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, and this opens nothing else. "
+                                },
+                                {
+                                  "text": "script-src",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " gains only the hash of "
+                                },
+                                {
+                                  "text": "_culm/beacon.js",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠. A vendor script adds its own "
+                                },
+                                {
+                                  "text": "connect-src",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " origins as well (see \"When you add a vendor script\")."
                                 }
                               ]
                             },
@@ -1906,10 +3402,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn25"
+                            "id": "p1kn3j"
                           }
                         ],
-                        "id": "pkn24"
+                        "id": "p1kn3i"
                       },
                       {
                         "kind": "column",
@@ -1957,10 +3453,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn27"
+                            "id": "p1kn3l"
                           }
                         ],
-                        "id": "pkn26"
+                        "id": "p1kn3k"
                       },
                       {
                         "kind": "column",
@@ -2020,10 +3516,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn29"
+                            "id": "p1kn3n"
                           }
                         ],
-                        "id": "pkn28"
+                        "id": "p1kn3m"
                       },
                       {
                         "kind": "column",
@@ -2071,13 +3567,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn2b"
+                            "id": "p1kn3p"
                           }
                         ],
-                        "id": "pkn2a"
+                        "id": "p1kn3o"
                       }
                     ],
-                    "id": "pkn1r"
+                    "id": "p1kn35"
                   },
                   {
                     "kind": "text",
@@ -2108,7 +3604,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pkn2c"
+                    "id": "p1kn3q"
                   },
                   {
                     "kind": "box",
@@ -2154,10 +3650,10 @@
                             ]
                           }
                         },
-                        "id": "pkn2e"
+                        "id": "p1kn3s"
                       }
                     ],
-                    "id": "pkn2d"
+                    "id": "p1kn3r"
                   },
                   {
                     "kind": "text",
@@ -2200,7 +3696,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pkn2f"
+                    "id": "p1kn3t"
                   },
                   {
                     "kind": "text",
@@ -2267,7 +3763,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pkn2g"
+                    "id": "p1kn3u"
                   },
                   {
                     "kind": "text",
@@ -2298,7 +3794,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "pkn2h"
+                    "id": "p1kn3v"
                   },
                   {
                     "kind": "text",
@@ -2437,7 +3933,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pkn2i"
+                    "id": "p1kn3w"
                   },
                   {
                     "kind": "list",
@@ -2506,10 +4002,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn2l"
+                            "id": "p1kn3z"
                           }
                         ],
-                        "id": "pkn2k"
+                        "id": "p1kn3y"
                       },
                       {
                         "kind": "column",
@@ -2574,7 +4070,19 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠, each with the same header for every path."
+                                  "text": "⁠, each with the same header for every path. All three files also hold the pages' "
+                                },
+                                {
+                                  "text": "cache",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " (below)."
                                 }
                               ]
                             },
@@ -2585,10 +4093,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn2n"
+                            "id": "p1kn41"
                           }
                         ],
-                        "id": "pkn2m"
+                        "id": "p1kn40"
                       },
                       {
                         "kind": "column",
@@ -2675,7 +4183,43 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠, so on that host nothing stops another site framing yours and no violation reports are sent."
+                                  "text": "⁠, so on that host nothing stops another site framing yours and no violation reports are sent. Its build also writes an empty "
+                                },
+                                {
+                                  "text": ".nojekyll",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠: without it a site deployed from a branch loses "
+                                },
+                                {
+                                  "text": "_culm/",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " and "
+                                },
+                                {
+                                  "text": "_fonts/",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, because GitHub Pages runs Jekyll, which leaves out names that start with an underscore."
                                 }
                               ]
                             },
@@ -2686,10 +4230,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn2p"
+                            "id": "p1kn43"
                           }
                         ],
-                        "id": "pkn2o"
+                        "id": "p1kn42"
                       },
                       {
                         "kind": "column",
@@ -2776,13 +4320,80 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn2r"
+                            "id": "p1kn45"
                           }
                         ],
-                        "id": "pkn2q"
+                        "id": "p1kn44"
                       }
                     ],
-                    "id": "pkn2j"
+                    "id": "p1kn3x"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Every address the build writes starts at the root (⁠"
+                        },
+                        {
+                          "text": "/about",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "/assets/…",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "/_fonts/…",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠), and there is no base-path setting. The site must be served at the root of its origin: a GitHub Pages user site or a custom domain works, a project site at "
+                        },
+                        {
+                          "text": "user.github.io/repo/",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " does not."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p1kn46"
                   },
                   {
                     "kind": "text",
@@ -2810,7 +4421,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pkn2s"
+                    "id": "p1kn47"
                   },
                   {
                     "kind": "text",
@@ -2818,7 +4429,7 @@
                       "level": "h2",
                       "runs": [
                         {
-                          "text": "Limits"
+                          "text": "How long a browser keeps a page"
                         }
                       ]
                     },
@@ -2841,7 +4452,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "pkn2t"
+                    "id": "p1kn48"
                   },
                   {
                     "kind": "text",
@@ -2849,54 +4460,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "These are stated, not tested away."
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "pkn2u"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "h3",
-                      "runs": [
-                        {
-                          "text": "Navigation is not restricted"
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 20,
-                        "weight": 700,
-                        "lineHeight": 1.3,
-                        "padding": [
-                          10,
-                          0,
-                          0,
-                          0
-                        ]
-                      }
-                    },
-                    "id": "pkn2v"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "No policy browsers support can stop a link, a redirect or "
-                        },
-                        {
-                          "text": "location.href = …",
+                          "text": "cache",
                           "style": {
                             "font": "sys:mono",
                             "size": 14,
@@ -2905,143 +4469,7 @@
                           }
                         },
                         {
-                          "text": "⁠. A script that can run can send the visitor, and what it knows, elsewhere by navigating (a URL can carry data). The policy limits what the page loads and sends in the background; it does not limit where the visitor can be sent. Treat any code you let run on a page as able to do this."
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "pkn2w"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "h3",
-                      "runs": [
-                        {
-                          "text": "Styles: "
-                        },
-                        {
-                          "text": "'unsafe-inline'",
-                          "style": {
-                            "font": "sys:mono"
-                          }
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 20,
-                        "weight": 700,
-                        "lineHeight": 1.3,
-                        "padding": [
-                          10,
-                          0,
-                          0,
-                          0
-                        ]
-                      }
-                    },
-                    "id": "pkn2x"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "style-src",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " allows inline styles because the compiler writes "
-                        },
-                        {
-                          "text": "style",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " attributes itself (the background of a hero, the margin of an icon, the paint of every shape). A policy with no inline style would break the pages Culm writes. Scripts stay hash-only. An injected style is therefore not stopped by this policy; an injected script is. This was a plan decision, recorded with its evidence in "
-                        },
-                        {
-                          "text": "limits.md",
-                          "link": {
-                            "url": "https://github.com/Culmjs/core/blob/main/docs/app/limits.md"
-                          }
-                        },
-                        {
-                          "text": ", not an owner ruling."
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "pkn2y"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "h3",
-                      "runs": [
-                        {
-                          "text": "Images stay open until you declare them"
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 20,
-                        "weight": 700,
-                        "lineHeight": 1.3,
-                        "padding": [
-                          10,
-                          0,
-                          0,
-                          0
-                        ]
-                      }
-                    },
-                    "id": "pkn2z"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "With no "
-                        },
-                        {
-                          "text": "origins",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " key in "
+                          "text": " in "
                         },
                         {
                           "text": "site.json",
@@ -3053,10 +4481,10 @@
                           }
                         },
                         {
-                          "text": "⁠, "
+                          "text": " is for every page, and "
                         },
                         {
-                          "text": "img-src",
+                          "text": "cache",
                           "style": {
                             "font": "sys:mono",
                             "size": 14,
@@ -3065,88 +4493,7 @@
                           }
                         },
                         {
-                          "text": " keeps "
-                        },
-                        {
-                          "text": "https:",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": "⁠: a remote image keeps working, and so does a script that makes an image request to any "
-                        },
-                        {
-                          "text": "https",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " address (an image request is a way to send a short message out). Once "
-                        },
-                        {
-                          "text": "origins.img",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " is declared, only those origins are listed (and the poster origin of each embed provider the site uses), and the build refuses a remote image outside them with a "
-                        },
-                        {
-                          "text": "POLICY_VIOLATION",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": "⁠. Declare "
-                        },
-                        {
-                          "text": "origins.img",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " for any site that holds sign-in. An agent cannot declare it: "
-                        },
-                        {
-                          "text": "setOrigins",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " is refused by the default guard (see "
-                        },
-                        {
-                          "text": "mcp.md",
-                          "link": {
-                            "page": "/mcp-server"
-                          }
-                        },
-                        {
-                          "text": ")."
+                          "text": " in a page's file is for that page and wins. With neither, the build writes nothing and the host's own default holds."
                         }
                       ]
                     },
@@ -3157,32 +4504,800 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pkn30"
+                    "id": "p1kn49"
                   },
                   {
-                    "kind": "text",
-                    "props": {
-                      "level": "h3",
-                      "runs": [
-                        {
-                          "text": "The policy is per build"
-                        }
-                      ]
-                    },
+                    "kind": "column",
                     "style": {
                       "base": {
-                        "size": 20,
-                        "weight": 700,
-                        "lineHeight": 1.3,
-                        "padding": [
-                          10,
-                          0,
-                          0,
-                          0
-                        ]
+                        "width": "fill",
+                        "border": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
                       }
                     },
-                    "id": "pkn31"
+                    "children": [
+                      {
+                        "kind": "row",
+                        "hide": {
+                          "phone": true
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 16,
+                            "padding": [
+                              12,
+                              14,
+                              12,
+                              14
+                            ],
+                            "width": "fill",
+                            "align": "start",
+                            "bg": "#1D1D1C"
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 14,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "cache"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 13,
+                                    "weight": 600,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p1kn4d"
+                              }
+                            ],
+                            "id": "p1kn4c"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 45,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "What is sent"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 13,
+                                    "weight": 600,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p1kn4f"
+                              }
+                            ],
+                            "id": "p1kn4e"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 41,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "What it does"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 13,
+                                    "weight": 600,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p1kn4h"
+                              }
+                            ],
+                            "id": "p1kn4g"
+                          }
+                        ],
+                        "id": "p1kn4b"
+                      },
+                      {
+                        "kind": "row",
+                        "style": {
+                          "base": {
+                            "gap": 16,
+                            "padding": [
+                              12,
+                              14,
+                              12,
+                              14
+                            ],
+                            "width": "fill",
+                            "align": "start",
+                            "borderTop": {
+                              "width": 1,
+                              "color": "#3F3E39"
+                            }
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "gap": 10
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 14,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "cache"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p1kn4k"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "false",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "p1kn4l"
+                              }
+                            ],
+                            "id": "p1kn4j"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 45,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "What is sent"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p1kn4n"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Cache-Control: no-store",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "p1kn4o"
+                              }
+                            ],
+                            "id": "p1kn4m"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 41,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "What it does"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p1kn4q"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Nobody keeps a copy; every visit downloads the page"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "p1kn4r"
+                              }
+                            ],
+                            "id": "p1kn4p"
+                          }
+                        ],
+                        "id": "p1kn4i"
+                      },
+                      {
+                        "kind": "row",
+                        "style": {
+                          "base": {
+                            "gap": 16,
+                            "padding": [
+                              12,
+                              14,
+                              12,
+                              14
+                            ],
+                            "width": "fill",
+                            "align": "start",
+                            "borderTop": {
+                              "width": 1,
+                              "color": "#3F3E39"
+                            }
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "gap": 10
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 14,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "cache"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p1kn4u"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "true",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "p1kn4v"
+                              }
+                            ],
+                            "id": "p1kn4t"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 45,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "What is sent"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p1kn4x"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Cache-Control: public, max-age=0, must-revalidate",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E"
+                                      }
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "p1kn4y"
+                              }
+                            ],
+                            "id": "p1kn4w"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 41,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "What it does"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p1kn50"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "A copy is kept and checked with the host before each use"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "p1kn51"
+                              }
+                            ],
+                            "id": "p1kn4z"
+                          }
+                        ],
+                        "id": "p1kn4s"
+                      },
+                      {
+                        "kind": "row",
+                        "style": {
+                          "base": {
+                            "gap": 16,
+                            "padding": [
+                              12,
+                              14,
+                              12,
+                              14
+                            ],
+                            "width": "fill",
+                            "align": "start",
+                            "borderTop": {
+                              "width": 1,
+                              "color": "#3F3E39"
+                            }
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "gap": 10
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 14,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "cache"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p1kn54"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "a number, 1 to 31536000"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "p1kn55"
+                              }
+                            ],
+                            "id": "p1kn53"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 45,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "What is sent"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p1kn57"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Cache-Control: public, max-age=<n>",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E"
+                                      }
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "p1kn58"
+                              }
+                            ],
+                            "id": "p1kn56"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 41,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "What it does"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p1kn5a"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "A copy is used for that many seconds without asking. "
+                                    },
+                                    {
+                                      "text": "After a deploy a visitor can see the old page for as long as that",
+                                      "style": {
+                                        "weight": 700,
+                                        "color": "#FFF9DF"
+                                      }
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "p1kn5b"
+                              }
+                            ],
+                            "id": "p1kn59"
+                          }
+                        ],
+                        "id": "p1kn52"
+                      }
+                    ],
+                    "id": "p1kn4a"
                   },
                   {
                     "kind": "text",
@@ -3190,7 +5305,160 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "The hashes are the build's. A page from another build has hashes this document's policy does not list. So when you redeploy while a visitor has a tab open, the in-place navigation script compares the policy of the page it fetched with the one it holds, finds them different, and does a full page load instead of a swap. Nothing breaks; the visitor gets an ordinary page load. The same rule means a swap can never add a script the current policy does not allow."
+                          "text": "0",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " is refused: write "
+                        },
+                        {
+                          "text": "true",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠. The build writes one rule for each page whose value is set, at the address the page is served at, in "
+                        },
+                        {
+                          "text": "_headers",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " and in "
+                        },
+                        {
+                          "text": "vercel.json",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " or "
+                        },
+                        {
+                          "text": "firebase.json",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠. The rule of the policy stays first and unchanged, and no two rules that set "
+                        },
+                        {
+                          "text": "Cache-Control",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " match one address, because Cloudflare Pages joins their values. The rule is for the page and nothing else: images, fonts, "
+                        },
+                        {
+                          "text": "_culm/",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " files, "
+                        },
+                        {
+                          "text": "llms.txt",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " and the Markdown twins keep the host's default. It covers the page's own address, such as "
+                        },
+                        {
+                          "text": "/menu/",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, not the file's (⁠"
+                        },
+                        {
+                          "text": "/menu/index.html",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠), which no link of the site uses. A page changed in place (⁠"
+                        },
+                        {
+                          "text": "navigation: \"swap\"",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠) is fetched through the same browser cache, so its header holds there too. "
+                        },
+                        {
+                          "text": "culm dev",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " always answers "
+                        },
+                        {
+                          "text": "no-cache",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠."
                         }
                       ]
                     },
@@ -3201,32 +5469,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pkn32"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "h3",
-                      "runs": [
-                        {
-                          "text": "What is checked in a browser, and where"
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 20,
-                        "weight": 700,
-                        "lineHeight": 1.3,
-                        "padding": [
-                          10,
-                          0,
-                          0,
-                          0
-                        ]
-                      }
-                    },
-                    "id": "pkn33"
+                    "id": "p1kn5c"
                   },
                   {
                     "kind": "text",
@@ -3234,64 +5477,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "Every claim above that depends on browser behaviour was measured in Chromium only (a driver on the repository's own DevTools code, with no playwright). Safari and Firefox have not been run on the hash-only "
-                        },
-                        {
-                          "text": "script-src",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " with "
-                        },
-                        {
-                          "text": "integrity",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": "⁠, on "
-                        },
-                        {
-                          "text": "import()",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " against that policy, or on policy inheritance by "
-                        },
-                        {
-                          "text": "srcdoc",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": " frames. Until someone does, treat those as Chromium results. This is an open item for the owner and is also listed in "
-                        },
-                        {
-                          "text": "limits.md",
-                          "link": {
-                            "url": "https://github.com/Culmjs/core/blob/main/docs/app/limits.md"
-                          }
-                        },
-                        {
-                          "text": "."
+                          "text": "What it does not reach:"
                         }
                       ]
                     },
@@ -3302,32 +5488,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "pkn34"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "h3",
-                      "runs": [
-                        {
-                          "text": "What the policy does not cover"
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 20,
-                        "weight": 700,
-                        "lineHeight": 1.3,
-                        "padding": [
-                          10,
-                          0,
-                          0,
-                          0
-                        ]
-                      }
-                    },
-                    "id": "pkn35"
+                    "id": "p1kn5d"
                   },
                   {
                     "kind": "list",
@@ -3362,16 +5523,23 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "It does not stop a script that is allowed to run from doing what scripts do within the page: reading the page, its storage and its form fields, and sending what it reads to a declared origin. That is why an island from a package runs in a sandboxed frame by default (see "
-                                },
-                                {
-                                  "text": "islands.md",
-                                  "link": {
-                                    "page": "/islands"
+                                  "text": "The host's own network may still hold a copy. ",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF"
                                   }
                                 },
                                 {
-                                  "text": ")."
+                                  "text": "cache",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " speaks to browsers. Netlify keeps static files on its own network until the next deploy, and Vercel does not let a static file bypass its cache, whatever the header says."
                                 }
                               ]
                             },
@@ -3382,10 +5550,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn38"
+                            "id": "p1kn5g"
                           }
                         ],
-                        "id": "pkn37"
+                        "id": "p1kn5f"
                       },
                       {
                         "kind": "column",
@@ -3401,25 +5569,14 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "It does not stop WebRTC, which has no directive. It is open from a framed island: measured in Chromium with the test driver's two flags dropped, and not run in Safari or Firefox. The test driver launches Chromium with two flags that hide it (see "
-                                },
-                                {
-                                  "text": "islands.md",
-                                  "link": {
-                                    "page": "/islands"
+                                  "text": "A Cloudflare Cache Rule can override the header.",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF"
                                   }
                                 },
                                 {
-                                  "text": " and "
-                                },
-                                {
-                                  "text": "limits.md",
-                                  "link": {
-                                    "url": "https://github.com/Culmjs/core/blob/main/docs/app/limits.md"
-                                  }
-                                },
-                                {
-                                  "text": ")."
+                                  "text": " Look at the response header of a deployed page."
                                 }
                               ]
                             },
@@ -3430,10 +5587,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn3a"
+                            "id": "p1kn5i"
                           }
                         ],
-                        "id": "pkn39"
+                        "id": "p1kn5h"
                       },
                       {
                         "kind": "column",
@@ -3449,16 +5606,73 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "It is not a replacement for a backend that checks the key. The page is public; see "
-                                },
-                                {
-                                  "text": "live-data.md",
-                                  "link": {
-                                    "page": "/live-data"
+                                  "text": "Cloudflare Pages reads at most 100 rules of ",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF"
                                   }
                                 },
                                 {
-                                  "text": "."
+                                  "text": "_headers",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF",
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, and the policy is one. With "
+                                },
+                                {
+                                  "text": "\"host\": \"cloudflare\"",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " a build with more than 99 pages whose "
+                                },
+                                {
+                                  "text": "cache",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " is set is refused; with "
+                                },
+                                {
+                                  "text": "\"host\": \"other\"",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, or no "
+                                },
+                                {
+                                  "text": "host",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, it prints a notice."
                                 }
                               ]
                             },
@@ -3469,13 +5683,74 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn3c"
+                            "id": "p1kn5k"
                           }
                         ],
-                        "id": "pkn3b"
+                        "id": "p1kn5j"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "GitHub Pages sends its own header.",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF"
+                                  }
+                                },
+                                {
+                                  "text": " With "
+                                },
+                                {
+                                  "text": "\"host\": \"github-pages\"",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " a "
+                                },
+                                {
+                                  "text": "cache",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " is refused where it is written."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p1kn5m"
+                          }
+                        ],
+                        "id": "p1kn5l"
                       }
                     ],
-                    "id": "pkn36"
+                    "id": "p1kn5e"
                   },
                   {
                     "kind": "text",
@@ -3483,7 +5758,7 @@
                       "level": "h2",
                       "runs": [
                         {
-                          "text": "What a person does"
+                          "text": "Looking up linked hosts early"
                         }
                       ]
                     },
@@ -3506,7 +5781,62 @@
                         "width": "fill"
                       }
                     },
-                    "id": "pkn3d"
+                    "id": "p1kn5n"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Before a browser follows a link to another site it has to look up that site's address. "
+                        },
+                        {
+                          "text": "dnsPrefetch",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " in "
+                        },
+                        {
+                          "text": "site.json",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " is for every page, and in a page's file for that page, where it wins. With neither, nothing is written and the browser decides; on an "
+                        },
+                        {
+                          "text": "https:",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " page browsers do not look up link hosts by themselves."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p1kn5o"
                   },
                   {
                     "kind": "list",
@@ -3541,11 +5871,10 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Set "
-                                },
-                                {
-                                  "text": "host",
+                                  "text": "true",
                                   "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF",
                                     "font": "sys:mono",
                                     "size": 14,
                                     "bg": "#33322E",
@@ -3553,19 +5882,7 @@
                                   }
                                 },
                                 {
-                                  "text": " in "
-                                },
-                                {
-                                  "text": "culm.json",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠."
+                                  "text": " writes "
                                 }
                               ]
                             },
@@ -3576,83 +5893,67 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn3g"
-                          }
-                        ],
-                        "id": "pkn3f"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
+                            "id": "p1kn5r"
+                          },
                           {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Declare "
-                                },
-                                {
-                                  "text": "origins.img",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " once the site has sign-in."
-                                }
-                              ]
-                            },
+                            "kind": "box",
                             "style": {
                               "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
+                                "bg": "#1D1D1C",
+                                "border": {
+                                  "width": 1,
+                                  "color": "#3F3E39"
+                                },
+                                "padding": [
+                                  18,
+                                  20,
+                                  18,
+                                  20
+                                ],
+                                "overflow": "scroll-x",
+                                "width": "fill"
                               }
                             },
-                            "id": "pkn3i"
-                          }
-                        ],
-                        "id": "pkn3h"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "code",
+                                  "runs": [
+                                    {
+                                      "text": "<link rel=\"dns-prefetch\" href=\"https://<host>\">"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "font": "sys:mono",
+                                    "size": 13.5,
+                                    "lineHeight": 1.7,
+                                    "nowrap": true,
+                                    "margin": [
+                                      0,
+                                      0,
+                                      0,
+                                      0
+                                    ]
+                                  }
+                                },
+                                "id": "p1kn5t"
+                              }
+                            ],
+                            "id": "p1kn5s"
+                          },
                           {
                             "kind": "text",
                             "props": {
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Deploy "
+                                  "text": "for each different outside "
                                 },
                                 {
-                                  "text": "_headers",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " (and "
-                                },
-                                {
-                                  "text": "vercel.json",
+                                  "text": "http",
                                   "style": {
                                     "font": "sys:mono",
                                     "size": 14,
@@ -3664,7 +5965,7 @@
                                   "text": " or "
                                 },
                                 {
-                                  "text": "firebase.json",
+                                  "text": "https",
                                   "style": {
                                     "font": "sys:mono",
                                     "size": 14,
@@ -3673,10 +5974,10 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠) with the site, and look at the response header of a deployed page. A "
+                                  "text": " host the page's links point to, in document order, 8 at most. An IP address or "
                                 },
                                 {
-                                  "text": "<meta>",
+                                  "text": "localhost",
                                   "style": {
                                     "font": "sys:mono",
                                     "size": 14,
@@ -3685,7 +5986,31 @@
                                   }
                                 },
                                 {
-                                  "text": " in the page is not proof that the header is sent."
+                                  "text": " needs no lookup and has none. Email links and links between your pages write none, and neither does a link the page does not draw or one a live list fills in later. Culm knows your own host only when the caller gives it (an absolute "
+                                },
+                                {
+                                  "text": "Links.page",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, a "
+                                },
+                                {
+                                  "text": "canonical",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " tag or the page's alternate), so in a folder site write links to your own pages as page links, not full addresses."
                                 }
                               ]
                             },
@@ -3696,10 +6021,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn3k"
+                            "id": "p1kn5u"
                           }
                         ],
-                        "id": "pkn3j"
+                        "id": "p1kn5q"
                       },
                       {
                         "kind": "column",
@@ -3715,7 +6040,29 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Redeploy knowing that open tabs will load in full once."
+                                  "text": "false",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF",
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " writes "
+                                },
+                                {
+                                  "text": "<meta http-equiv=\"x-dns-prefetch-control\" content=\"off\">",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E"
+                                  }
+                                },
+                                {
+                                  "text": "⁠, which tells a browser that knows it to look none up."
                                 }
                               ]
                             },
@@ -3726,13 +6073,176 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "pkn3m"
+                            "id": "p1kn5w"
                           }
                         ],
-                        "id": "pkn3l"
+                        "id": "p1kn5v"
                       }
                     ],
-                    "id": "pkn3e"
+                    "id": "p1kn5p"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "What ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FFF9DF"
+                          }
+                        },
+                        {
+                          "text": "true",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FFF9DF",
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " tells others.",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FFF9DF"
+                          }
+                        },
+                        {
+                          "text": " The visitor's DNS resolver (their provider, employer or a public service) is asked for those hosts as soon as the page opens, so it can learn which sites the page links to, and from that which page was read, before any click and without one. Leave it off, or set "
+                        },
+                        {
+                          "text": "false",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, on a page whose links say something about the reader."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p1kn5x"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Only live pages have the tags: the editor and a measured page have none. The policy does not change. "
+                        },
+                        {
+                          "text": "On a site with ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FFF9DF"
+                          }
+                        },
+                        {
+                          "text": "navigation: \"swap\"",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FFF9DF",
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " a page changed in place keeps the tags of the page the visitor first loaded",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FFF9DF"
+                          }
+                        },
+                        {
+                          "text": ", because a swap does not replace the head: a "
+                        },
+                        {
+                          "text": "false",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " there stays in force on every page they go on to, and a page with "
+                        },
+                        {
+                          "text": "false",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " that is reached by a swap from a page with "
+                        },
+                        {
+                          "text": "true",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " does not get its own. If a page must have "
+                        },
+                        {
+                          "text": "false",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " however it is reached, set "
+                        },
+                        {
+                          "text": "false",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " for the whole site."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p1kn5y"
                   },
                   {
                     "kind": "row",
@@ -3779,7 +6289,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "pkn3p"
+                            "id": "p1kn61"
                           },
                           {
                             "kind": "text",
@@ -3787,9 +6297,9 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Live data",
+                                  "text": "Changing pages in place",
                                   "link": {
-                                    "page": "/live-data"
+                                    "page": "/live-data-changing-pages-in-place"
                                   },
                                   "style": {
                                     "color": "#FFF9DF",
@@ -3803,10 +6313,10 @@
                                 "size": 17
                               }
                             },
-                            "id": "pkn3q"
+                            "id": "p1kn62"
                           }
                         ],
-                        "id": "pkn3o"
+                        "id": "p1kn60"
                       },
                       {
                         "kind": "column",
@@ -3832,7 +6342,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "pkn3s"
+                            "id": "p1kn64"
                           },
                           {
                             "kind": "text",
@@ -3840,9 +6350,9 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Packages",
+                                  "text": "When you add a vendor script",
                                   "link": {
-                                    "page": "/packages"
+                                    "page": "/policy-when-you-add-a-vendor-script"
                                   },
                                   "style": {
                                     "color": "#FFF9DF",
@@ -3856,13 +6366,13 @@
                                 "size": 17
                               }
                             },
-                            "id": "pkn3t"
+                            "id": "p1kn65"
                           }
                         ],
-                        "id": "pkn3r"
+                        "id": "p1kn63"
                       }
                     ],
-                    "id": "pkn3n"
+                    "id": "p1kn5z"
                   },
                   {
                     "kind": "text",
@@ -3885,18 +6395,18 @@
                         "size": 13
                       }
                     },
-                    "id": "pkn3u"
+                    "id": "p1kn66"
                   }
                 ],
-                "id": "pkn1k"
+                "id": "p1kn2y"
               }
             ],
-            "id": "pkn2"
+            "id": "p1kn2"
           }
         ],
-        "id": "pkn1"
+        "id": "p1kn1"
       }
     ],
-    "id": "pkn0"
+    "id": "p1kn0"
   }
 }
