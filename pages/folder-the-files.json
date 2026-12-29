@@ -1500,9 +1500,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Turning tools on",
+                              "text": "What validation refuses",
                               "link": {
-                                "page": "/actions-turning-tools-on"
+                                "page": "/actions-what-validation-refuses"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -3860,19 +3860,7 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠: writes "
-                                },
-                                {
-                                  "text": "llms.txt",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " at the site root and a Markdown twin of each page (⁠"
+                                  "text": "⁠: writes a Markdown twin of each page (⁠"
                                 },
                                 {
                                   "text": "index.html.md",
@@ -3896,7 +3884,31 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠). New projects (⁠"
+                                  "text": "⁠), which the page names in its head, and at the site root "
+                                },
+                                {
+                                  "text": "llms.txt",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, a list of them, and "
+                                },
+                                {
+                                  "text": "llms-full.txt",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, all of them in one file. New projects (⁠"
                                 },
                                 {
                                   "text": "culm init",
@@ -15525,7 +15537,31 @@
                           }
                         },
                         {
-                          "text": " with every page that is on. A tag of the same name in "
+                          "text": " with every page that is on, and with the page in each language (⁠"
+                        },
+                        {
+                          "text": "hreflang",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠) for those that translate each other. It holds no "
+                        },
+                        {
+                          "text": "lastmod",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠: nothing in the folder says when a page's words last changed, and a file's own date changes with each checkout. A tag of the same name in "
                         },
                         {
                           "text": "head",
@@ -15792,7 +15828,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "A page that is on and whose first slug segment is "
+                          "text": "A page that is on and whose first slug segment is a path a build writes (⁠"
                         },
                         {
                           "text": "assets",
@@ -15816,6 +15852,114 @@
                           }
                         },
                         {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "_culm",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "_headers",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "_redirects",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "sitemap.xml",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "feed.xml",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "404.html",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "vercel.json",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "firebase.json",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": ".nojekyll",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
                           "text": " or "
                         },
                         {
@@ -15828,7 +15972,7 @@
                           }
                         },
                         {
-                          "text": " would collide with what a build writes, and is refused with the file and line of the slug."
+                          "text": "⁠) is refused with the file and line of the slug."
                         }
                       ]
                     },
@@ -18456,7 +18600,31 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠."
+                                  "text": "⁠: an "
+                                },
+                                {
+                                  "text": "href",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " or "
+                                },
+                                {
+                                  "text": "src",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " from another field is left out of a hit."
                                 }
                               ]
                             },
@@ -18528,7 +18696,31 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Every word has to match, and a hit in a title comes first. Capitals, accents, and the Arabic and Persian forms of yeh and kaf make no difference."
+                                  "text": "Every word has to match, and a hit in a title comes first. Capitals, accents, the Arabic and Persian forms of yeh and kaf, and the digits of either (⁠"
+                                },
+                                {
+                                  "text": "۱۲",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " is "
+                                },
+                                {
+                                  "text": "12",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠) make no difference."
                                 }
                               ]
                             },

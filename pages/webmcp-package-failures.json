@@ -1497,9 +1497,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Turning tools on",
+                              "text": "What validation refuses",
                               "link": {
-                                "page": "/actions-turning-tools-on"
+                                "page": "/actions-what-validation-refuses"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -3308,7 +3308,7 @@
                                       }
                                     },
                                     {
-                                      "text": "⁠, or an earlier call on the same node had no answer yet: the call set no field and pressed nothing. With "
+                                      "text": "⁠, the visitor's press on a form that waited was on its way, or an earlier call on the same node had no answer yet: the call set no field and pressed nothing. With "
                                     },
                                     {
                                       "text": "tool",
@@ -3622,7 +3622,19 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "The element is no longer visible or is "
+                                      "text": "The element is no longer visible or is switched off (⁠"
+                                    },
+                                    {
+                                      "text": "disabled",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    },
+                                    {
+                                      "text": " or "
                                     },
                                     {
                                       "text": "aria-disabled=\"true\"",
@@ -3634,7 +3646,7 @@
                                       }
                                     },
                                     {
-                                      "text": "⁠, an island did not acknowledge the act, or every submit button of the form is switched off"
+                                      "text": "⁠), an island did not acknowledge the act, or every submit button of the form is switched off"
                                     }
                                   ]
                                 },
@@ -4331,7 +4343,31 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "After the visitor has put a waiting form away, as with Escape, no other form can wait until the first is sent or its page goes: its call is "
+                                  "text": "When another button of the page sends a waiting form (⁠"
+                                },
+                                {
+                                  "text": "do: { load }",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠), the call does not hear of it: it can end with "
+                                },
+                                {
+                                  "text": "{ \"pending\": \"visitor\" }",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " though the form was sent, and the other tools that act stay "
                                 },
                                 {
                                   "text": "busy",
@@ -4343,7 +4379,7 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠. The visitor can still send that form by hand."
+                                  "text": "⁠, so give such a form no second button, and ask the visitor before you call again."
                                 }
                               ]
                             },
@@ -4358,6 +4394,60 @@
                           }
                         ],
                         "id": "p28n4x"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "After the visitor has put away, as with Escape, a waiting form that holds words they could not see, no other form can wait until the first is sent or its page goes: its call is "
+                                },
+                                {
+                                  "text": "busy",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠. The visitor can still send that form by hand. One with every word seen gives its place to the next, and an open call on it ends with "
+                                },
+                                {
+                                  "text": "{ \"pending\": \"visitor\" }",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p28n50"
+                          }
+                        ],
+                        "id": "p28n4z"
                       },
                       {
                         "kind": "column",
@@ -4396,10 +4486,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p28n50"
+                            "id": "p28n52"
                           }
                         ],
-                        "id": "p28n4z"
+                        "id": "p28n51"
                       },
                       {
                         "kind": "column",
@@ -4462,10 +4552,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p28n52"
+                            "id": "p28n54"
                           }
                         ],
-                        "id": "p28n51"
+                        "id": "p28n53"
                       },
                       {
                         "kind": "column",
@@ -4516,10 +4606,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p28n54"
+                            "id": "p28n56"
                           }
                         ],
-                        "id": "p28n53"
+                        "id": "p28n55"
                       },
                       {
                         "kind": "column",
@@ -4606,10 +4696,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p28n56"
+                            "id": "p28n58"
                           }
                         ],
-                        "id": "p28n55"
+                        "id": "p28n57"
                       },
                       {
                         "kind": "column",
@@ -4657,10 +4747,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p28n58"
+                            "id": "p28n5a"
                           }
                         ],
-                        "id": "p28n57"
+                        "id": "p28n59"
                       },
                       {
                         "kind": "column",
@@ -4687,10 +4777,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p28n5a"
+                            "id": "p28n5c"
                           }
                         ],
-                        "id": "p28n59"
+                        "id": "p28n5b"
                       },
                       {
                         "kind": "column",
@@ -4729,10 +4819,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p28n5c"
+                            "id": "p28n5e"
                           }
                         ],
-                        "id": "p28n5b"
+                        "id": "p28n5d"
                       },
                       {
                         "kind": "column",
@@ -4831,10 +4921,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p28n5e"
+                            "id": "p28n5g"
                           }
                         ],
-                        "id": "p28n5d"
+                        "id": "p28n5f"
                       },
                       {
                         "kind": "column",
@@ -4861,10 +4951,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p28n5g"
+                            "id": "p28n5i"
                           }
                         ],
-                        "id": "p28n5f"
+                        "id": "p28n5h"
                       },
                       {
                         "kind": "column",
@@ -4903,10 +4993,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p28n5i"
+                            "id": "p28n5k"
                           }
                         ],
-                        "id": "p28n5h"
+                        "id": "p28n5j"
                       },
                       {
                         "kind": "column",
@@ -4981,10 +5071,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p28n5k"
+                            "id": "p28n5m"
                           }
                         ],
-                        "id": "p28n5j"
+                        "id": "p28n5l"
                       },
                       {
                         "kind": "column",
@@ -5011,10 +5101,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p28n5m"
+                            "id": "p28n5o"
                           }
                         ],
-                        "id": "p28n5l"
+                        "id": "p28n5n"
                       }
                     ],
                     "id": "p28n4o"
@@ -5064,7 +5154,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p28n5p"
+                            "id": "p28n5r"
                           },
                           {
                             "kind": "text",
@@ -5088,18 +5178,18 @@
                                 "size": 17
                               }
                             },
-                            "id": "p28n5q"
+                            "id": "p28n5s"
                           }
                         ],
-                        "id": "p28n5o"
+                        "id": "p28n5q"
                       },
                       {
                         "kind": "box",
                         "children": [],
-                        "id": "p28n5r"
+                        "id": "p28n5t"
                       }
                     ],
-                    "id": "p28n5n"
+                    "id": "p28n5p"
                   },
                   {
                     "kind": "text",
@@ -5122,7 +5212,7 @@
                         "size": 13
                       }
                     },
-                    "id": "p28n5s"
+                    "id": "p28n5u"
                   }
                 ],
                 "id": "p28n2y"

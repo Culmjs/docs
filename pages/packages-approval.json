@@ -1497,9 +1497,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Turning tools on",
+                              "text": "What validation refuses",
                               "link": {
-                                "page": "/actions-turning-tools-on"
+                                "page": "/actions-what-validation-refuses"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -4866,7 +4866,29 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠) reach git; and an https address may be any host, including localhost and internal addresses."
+                                  "text": "⁠) reach git. "
+                                },
+                                {
+                                  "text": "Git goes only to a host with a public address:",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF"
+                                  }
+                                },
+                                {
+                                  "text": " localhost, a private network, a link-local address and a name that leads to one are refused, and the connection goes to the address that was checked (git 2.37 or later; an older one, or one behind a proxy, looks the name up again). A host whose name only a proxy can look up is refused too, and a person adds it. When git or npm fails, the agent is told that it failed and not what the program wrote. A person who runs "
+                                },
+                                {
+                                  "text": "culm add",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " may name any host and reads the whole reason."
                                 }
                               ]
                             },

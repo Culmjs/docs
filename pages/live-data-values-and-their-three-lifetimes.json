@@ -1497,9 +1497,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Turning tools on",
+                              "text": "What validation refuses",
                               "link": {
-                                "page": "/actions-turning-tools-on"
+                                "page": "/actions-what-validation-refuses"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -3320,7 +3320,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "A slow "
+                          "text": "A "
                         },
                         {
                           "text": "pattern",
@@ -3332,10 +3332,10 @@
                           }
                         },
                         {
-                          "text": " holds the page up: "
+                          "text": " that can hold the page up is refused: "
                         },
                         {
-                          "text": "(a+)+$",
+                          "text": "(a+)+",
                           "style": {
                             "font": "sys:mono",
                             "size": 14,
@@ -3344,7 +3344,43 @@
                           }
                         },
                         {
-                          "text": " can take a minute on a text of 28 letters that does not match, and a link can bring that text. Do not repeat a group that itself repeats."
+                          "text": " can take a minute on a text of 28 letters that does not match, and a link can bring that text. A group that itself repeats is fine where each round starts or ends with a character of its own, as in "
+                        },
+                        {
+                          "text": "[a-z]+(-[a-z]+)*",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠. A pattern may read a group again (⁠"
+                        },
+                        {
+                          "text": "\\1",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "\\k<name>",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠) once and in no repeat. One that the check cannot follow is refused too."
                         }
                       ]
                     },
@@ -4128,19 +4164,7 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠, and "
-                                },
-                                {
-                                  "text": "else",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " may still store a reason. So where one press both sends a sign-in and clears the key, put "
+                                  "text": "⁠. A refusal stores nothing either, unless the press that cleared the key also sent the request: a sign-out that was refused may say why, unless another key has been set by then. So where one press both sends a sign-in and clears the key, put "
                                 },
                                 {
                                   "text": "clear",

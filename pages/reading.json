@@ -1497,9 +1497,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Turning tools on",
+                              "text": "What validation refuses",
                               "link": {
-                                "page": "/actions-turning-tools-on"
+                                "page": "/actions-what-validation-refuses"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -2487,7 +2487,7 @@
                           }
                         },
                         {
-                          "text": " setting. It makes the build write, beside each page, a plain Markdown file of that page's text, and one "
+                          "text": " setting. It makes the build write, beside each page, a plain Markdown file of that page's text, and at the site root "
                         },
                         {
                           "text": "llms.txt",
@@ -2499,7 +2499,19 @@
                           }
                         },
                         {
-                          "text": " at the site root that lists them. A reader that does not run a browser (a program fetching the page, a model given the page as text) can read the twin and not the HTML."
+                          "text": "⁠, which lists them, and "
+                        },
+                        {
+                          "text": "llms-full.txt",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, which holds them all. A reader that does not run a browser (a program fetching the page, a model given the page as text) can read the twin and not the HTML."
                         }
                       ]
                     },
@@ -2952,19 +2964,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "With it on, the build adds files and changes none: "
-                                },
-                                {
-                                  "text": "culm-manifest.json",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " and every other file are byte-equal to the off build (same test file, \"llms on\")."
+                                  "text": "With it on, the build adds files, and each page with a twin has one tag more in its head, "
                                 }
                               ]
                             },
@@ -2976,6 +2976,86 @@
                               }
                             },
                             "id": "p1pn3i"
+                          },
+                          {
+                            "kind": "box",
+                            "style": {
+                              "base": {
+                                "bg": "#1D1D1C",
+                                "border": {
+                                  "width": 1,
+                                  "color": "#3F3E39"
+                                },
+                                "padding": [
+                                  18,
+                                  20,
+                                  18,
+                                  20
+                                ],
+                                "overflow": "scroll-x",
+                                "width": "fill"
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "code",
+                                  "runs": [
+                                    {
+                                      "text": "<link rel=\"alternate\" type=\"text/markdown\" href=\"/about/index.html.md\">"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "font": "sys:mono",
+                                    "size": 13.5,
+                                    "lineHeight": 1.7,
+                                    "nowrap": true,
+                                    "margin": [
+                                      0,
+                                      0,
+                                      0,
+                                      0
+                                    ]
+                                  }
+                                },
+                                "id": "p1pn3k"
+                              }
+                            ],
+                            "id": "p1pn3j"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": ". "
+                                },
+                                {
+                                  "text": "culm-manifest.json",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " and all else are byte-equal to the off build (same test file, \"llms on\")."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p1pn3l"
                           }
                         ],
                         "id": "p1pn3h"
@@ -3003,7 +3083,7 @@
                                   }
                                 },
                                 {
-                                  "text": " and "
+                                  "text": " serves them. "
                                 },
                                 {
                                   "text": "culm check",
@@ -3015,7 +3095,7 @@
                                   }
                                 },
                                 {
-                                  "text": " do not write them (⁠"
+                                  "text": " measures the pages without them (⁠"
                                 },
                                 {
                                   "text": "measure/run.ts",
@@ -3027,7 +3107,7 @@
                                   }
                                 },
                                 {
-                                  "text": " compiles the site without them). This is a known gap."
+                                  "text": "⁠)."
                                 }
                               ]
                             },
@@ -3038,10 +3118,61 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1pn3k"
+                            "id": "p1pn3n"
                           }
                         ],
-                        "id": "p1pn3j"
+                        "id": "p1pn3m"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A "
+                                },
+                                {
+                                  "text": "redirect",
+                                  "link": {
+                                    "page": "/folder"
+                                  }
+                                },
+                                {
+                                  "text": " may not start at "
+                                },
+                                {
+                                  "text": "/llms-full.txt",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " while it is on."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p1pn3p"
+                          }
+                        ],
+                        "id": "p1pn3o"
                       }
                     ],
                     "id": "p1pn35"
@@ -3075,7 +3206,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "p1pn3l"
+                    "id": "p1pn3q"
                   },
                   {
                     "kind": "text",
@@ -3106,7 +3237,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1pn3m"
+                    "id": "p1pn3r"
                   },
                   {
                     "kind": "column",
@@ -3171,10 +3302,10 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p1pn3q"
+                                "id": "p1pn3v"
                               }
                             ],
-                            "id": "p1pn3p"
+                            "id": "p1pn3u"
                           },
                           {
                             "kind": "column",
@@ -3207,167 +3338,10 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p1pn3s"
+                                "id": "p1pn3x"
                               }
                             ],
-                            "id": "p1pn3r"
-                          }
-                        ],
-                        "id": "p1pn3o"
-                      },
-                      {
-                        "kind": "row",
-                        "style": {
-                          "base": {
-                            "gap": 16,
-                            "padding": [
-                              12,
-                              14,
-                              12,
-                              14
-                            ],
-                            "width": "fill",
-                            "align": "start",
-                            "borderTop": {
-                              "width": 1,
-                              "color": "#3F3E39"
-                            }
-                          },
-                          "phone": {
-                            "direction": "column",
-                            "gap": 10
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "column",
-                            "slot": {
-                              "basis": {
-                                "n": 45,
-                                "unit": "%"
-                              }
-                            },
-                            "style": {
-                              "base": {
-                                "gap": 6
-                              }
-                            },
-                            "children": [
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "html file"
-                                    }
-                                  ]
-                                },
-                                "hide": {
-                                  "desktop": true,
-                                  "tablet": true
-                                },
-                                "style": {
-                                  "base": {
-                                    "size": 12,
-                                    "weight": 700,
-                                    "color": "#ADA897"
-                                  }
-                                },
-                                "id": "p1pn3v"
-                              },
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "index.html",
-                                      "style": {
-                                        "font": "sys:mono",
-                                        "size": 14,
-                                        "bg": "#33322E",
-                                        "nowrap": true
-                                      }
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "size": 15,
-                                    "lineHeight": 1.5,
-                                    "color": "#E9E3CB"
-                                  }
-                                },
-                                "id": "p1pn3w"
-                              }
-                            ],
-                            "id": "p1pn3u"
-                          },
-                          {
-                            "kind": "column",
-                            "slot": {
-                              "basis": {
-                                "n": 55,
-                                "unit": "%"
-                              }
-                            },
-                            "style": {
-                              "base": {
-                                "gap": 6
-                              }
-                            },
-                            "children": [
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "twin"
-                                    }
-                                  ]
-                                },
-                                "hide": {
-                                  "desktop": true,
-                                  "tablet": true
-                                },
-                                "style": {
-                                  "base": {
-                                    "size": 12,
-                                    "weight": 700,
-                                    "color": "#ADA897"
-                                  }
-                                },
-                                "id": "p1pn3y"
-                              },
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "index.html.md",
-                                      "style": {
-                                        "font": "sys:mono",
-                                        "size": 14,
-                                        "bg": "#33322E",
-                                        "nowrap": true
-                                      }
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "size": 15,
-                                    "lineHeight": 1.5,
-                                    "color": "#E9E3CB"
-                                  }
-                                },
-                                "id": "p1pn3z"
-                              }
-                            ],
-                            "id": "p1pn3x"
+                            "id": "p1pn3w"
                           }
                         ],
                         "id": "p1pn3t"
@@ -3431,7 +3405,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p1pn42"
+                                "id": "p1pn40"
                               },
                               {
                                 "kind": "text",
@@ -3439,7 +3413,7 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "about/index.html",
+                                      "text": "index.html",
                                       "style": {
                                         "font": "sys:mono",
                                         "size": 14,
@@ -3456,10 +3430,10 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "p1pn43"
+                                "id": "p1pn41"
                               }
                             ],
-                            "id": "p1pn41"
+                            "id": "p1pn3z"
                           },
                           {
                             "kind": "column",
@@ -3496,7 +3470,164 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p1pn45"
+                                "id": "p1pn43"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "index.html.md",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "p1pn44"
+                              }
+                            ],
+                            "id": "p1pn42"
+                          }
+                        ],
+                        "id": "p1pn3y"
+                      },
+                      {
+                        "kind": "row",
+                        "style": {
+                          "base": {
+                            "gap": 16,
+                            "padding": [
+                              12,
+                              14,
+                              12,
+                              14
+                            ],
+                            "width": "fill",
+                            "align": "start",
+                            "borderTop": {
+                              "width": 1,
+                              "color": "#3F3E39"
+                            }
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "gap": 10
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 45,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "html file"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p1pn47"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "about/index.html",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E",
+                                        "nowrap": true
+                                      }
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#E9E3CB"
+                                  }
+                                },
+                                "id": "p1pn48"
+                              }
+                            ],
+                            "id": "p1pn46"
+                          },
+                          {
+                            "kind": "column",
+                            "slot": {
+                              "basis": {
+                                "n": 55,
+                                "unit": "%"
+                              }
+                            },
+                            "style": {
+                              "base": {
+                                "gap": 6
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "twin"
+                                    }
+                                  ]
+                                },
+                                "hide": {
+                                  "desktop": true,
+                                  "tablet": true
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 12,
+                                    "weight": 700,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p1pn4a"
                               },
                               {
                                 "kind": "text",
@@ -3521,16 +3652,16 @@
                                     "color": "#E9E3CB"
                                   }
                                 },
-                                "id": "p1pn46"
+                                "id": "p1pn4b"
                               }
                             ],
-                            "id": "p1pn44"
+                            "id": "p1pn49"
                           }
                         ],
-                        "id": "p1pn40"
+                        "id": "p1pn45"
                       }
                     ],
-                    "id": "p1pn3n"
+                    "id": "p1pn3s"
                   },
                   {
                     "kind": "text",
@@ -3547,7 +3678,19 @@
                           }
                         },
                         {
-                          "text": " is at the site root. It is an H1 with the site's name, a "
+                          "text": " is at the site root. It is an H1 with the site's name, the "
+                        },
+                        {
+                          "text": "description",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " of the home page as a quote, a "
                         },
                         {
                           "text": "## Pages",
@@ -3559,7 +3702,19 @@
                           }
                         },
                         {
-                          "text": " heading, and one list item per page, in page order, each a link to the page's twin by a root-relative path:"
+                          "text": " heading, and one list item per page, in page order: a link to the page's twin, and the page's "
+                        },
+                        {
+                          "text": "description",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " after it:"
                         }
                       ]
                     },
@@ -3570,7 +3725,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1pn47"
+                    "id": "p1pn4c"
                   },
                   {
                     "kind": "box",
@@ -3607,6 +3762,15 @@
                               "br": true
                             },
                             {
+                              "text": "> A small bakery in Leeds."
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "br": true
+                            },
+                            {
                               "br": true
                             },
                             {
@@ -3619,13 +3783,13 @@
                               "br": true
                             },
                             {
-                              "text": "- [Home](/index.html.md)"
+                              "text": "- [Home](https://example.org/index.html.md): A small bakery in Leeds."
                             },
                             {
                               "br": true
                             },
                             {
-                              "text": "- [About](/about/index.html.md)"
+                              "text": "- [About](https://example.org/about/index.html.md)"
                             }
                           ]
                         },
@@ -3643,10 +3807,10 @@
                             ]
                           }
                         },
-                        "id": "p1pn49"
+                        "id": "p1pn4e"
                       }
                     ],
-                    "id": "p1pn48"
+                    "id": "p1pn4d"
                   },
                   {
                     "kind": "text",
@@ -3654,7 +3818,43 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "Links are root-relative because no setting names the site's address. Characters that would end a link target (whitespace, parentheses, "
+                          "text": "A page with no "
+                        },
+                        {
+                          "text": "description",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " has none in the list, and with none on the home page there is no quote. Links are full addresses when "
+                        },
+                        {
+                          "text": "site.json",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " has a "
+                        },
+                        {
+                          "text": "url",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, else root-relative paths; so is the one in a page's head. Characters that would end a link target (whitespace, parentheses, "
                         },
                         {
                           "text": "<",
@@ -3678,7 +3878,7 @@
                           }
                         },
                         {
-                          "text": "⁠, backslash) are percent-encoded. There is no summary line. A page that fails to compile has no twin and no line in "
+                          "text": "⁠, backslash) are percent-encoded. A page that fails to compile has no twin and no line in "
                         },
                         {
                           "text": "llms.txt",
@@ -3701,7 +3901,213 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1pn4a"
+                    "id": "p1pn4f"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "llms-full.txt",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " starts with the same name and quote. Then comes each twin as it is, in page order, under a comment with its address: "
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p1pn4g"
+                  },
+                  {
+                    "kind": "box",
+                    "style": {
+                      "base": {
+                        "bg": "#1D1D1C",
+                        "border": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "padding": [
+                          18,
+                          20,
+                          18,
+                          20
+                        ],
+                        "overflow": "scroll-x",
+                        "width": "fill"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "code",
+                          "runs": [
+                            {
+                              "text": "<!-- https://example.org/about/index.html.md -->"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "font": "sys:mono",
+                            "size": 13.5,
+                            "lineHeight": 1.7,
+                            "nowrap": true,
+                            "margin": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "id": "p1pn4i"
+                      }
+                    ],
+                    "id": "p1pn4h"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": ". Past 1,000,000 bytes a build says so in a notice."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p1pn4j"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "A host that calls "
+                        },
+                        {
+                          "text": "compileSite",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " with its own "
+                        },
+                        {
+                          "text": "links.page",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " gets each twin named beside the address that gives its page: "
+                        },
+                        {
+                          "text": "/docs/about",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " has "
+                        },
+                        {
+                          "text": "/docs/about/index.html.md",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p1pn4k"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Culm writes no "
+                        },
+                        {
+                          "text": "robots.txt",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠: a folder site has no place for one of its own that would win over it, and without the file every crawler may read everything. Add yours to the output folder after "
+                        },
+                        {
+                          "text": "culm build",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p1pn4l"
                   },
                   {
                     "kind": "text",
@@ -3763,7 +4169,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1pn4b"
+                    "id": "p1pn4m"
                   },
                   {
                     "kind": "text",
@@ -3794,7 +4200,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "p1pn4c"
+                    "id": "p1pn4n"
                   },
                   {
                     "kind": "text",
@@ -3849,7 +4255,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1pn4d"
+                    "id": "p1pn4o"
                   },
                   {
                     "kind": "list",
@@ -3914,10 +4320,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1pn4g"
+                            "id": "p1pn4r"
                           }
                         ],
-                        "id": "p1pn4f"
+                        "id": "p1pn4q"
                       },
                       {
                         "kind": "column",
@@ -3951,10 +4357,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1pn4i"
+                            "id": "p1pn4t"
                           }
                         ],
-                        "id": "p1pn4h"
+                        "id": "p1pn4s"
                       },
                       {
                         "kind": "column",
@@ -3970,17 +4376,17 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Nodes the style hides on every layout in the default state.",
+                                  "text": "Nodes the style hides at every width as the page loads.",
                                   "style": {
                                     "weight": 700,
                                     "color": "#FFF9DF"
                                   }
                                 },
                                 {
-                                  "text": " A node whose "
+                                  "text": " The last "
                                 },
                                 {
-                                  "text": "style.hidden",
+                                  "text": "when",
                                   "style": {
                                     "font": "sys:mono",
                                     "size": 14,
@@ -3989,7 +4395,19 @@
                                   }
                                 },
                                 {
-                                  "text": " hides it on desktop, tablet and phone (⁠"
+                                  "text": " entry with "
+                                },
+                                {
+                                  "text": "hidden",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " that holds in the state the page starts in decides: the first value of a state, of a site value, or the row's own field. Where none holds, a node with "
                                 },
                                 {
                                   "text": "base.hidden",
@@ -4001,7 +4419,7 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠, with no "
+                                  "text": " is left out unless "
                                 },
                                 {
                                   "text": "tablet",
@@ -4040,13 +4458,16 @@
                                   "text": " or "
                                 },
                                 {
-                                  "text": "phone ",
+                                  "text": "phone",
                                   "style": {
                                     "font": "sys:mono",
                                     "size": 14,
                                     "bg": "#33322E",
                                     "nowrap": true
                                   }
+                                },
+                                {
+                                  "text": " has "
                                 },
                                 {
                                   "text": "hidden: false",
@@ -4058,19 +4479,7 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠) is left out even when a "
-                                },
-                                {
-                                  "text": "when",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " state would show it (the twin is the page as it loads) or an "
+                                  "text": "⁠. So the open panel of a set of tabs is in the twin and in the search index, and the closed ones are not. A node only an "
                                 },
                                 {
                                   "text": "atWidth",
@@ -4082,43 +4491,7 @@
                                   }
                                 },
                                 {
-                                  "text": " entry would (the twin has no width to ask). A node hidden in the base and shown on the tablet or the phone (a phone is inside "
-                                },
-                                {
-                                  "text": "sm",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " and "
-                                },
-                                {
-                                  "text": "md",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, so a "
-                                },
-                                {
-                                  "text": "hidden: false",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " in either shows it there) is still in the twin. The page marks a left-out node "
+                                  "text": " entry would show is left out (the twin has no width to ask). The page marks a left-out node "
                                 },
                                 {
                                   "text": "data-tw-hidden",
@@ -4141,10 +4514,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1pn4k"
+                            "id": "p1pn4v"
                           }
                         ],
-                        "id": "p1pn4j"
+                        "id": "p1pn4u"
                       },
                       {
                         "kind": "column",
@@ -4202,10 +4575,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1pn4m"
+                            "id": "p1pn4x"
                           }
                         ],
-                        "id": "p1pn4l"
+                        "id": "p1pn4w"
                       },
                       {
                         "kind": "column",
@@ -4239,10 +4612,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1pn4o"
+                            "id": "p1pn4z"
                           }
                         ],
-                        "id": "p1pn4n"
+                        "id": "p1pn4y"
                       },
                       {
                         "kind": "column",
@@ -4276,10 +4649,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1pn4q"
+                            "id": "p1pn51"
                           }
                         ],
-                        "id": "p1pn4p"
+                        "id": "p1pn50"
                       },
                       {
                         "kind": "column",
@@ -4361,10 +4734,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1pn4s"
+                            "id": "p1pn53"
                           }
                         ],
-                        "id": "p1pn4r"
+                        "id": "p1pn52"
                       },
                       {
                         "kind": "column",
@@ -4410,10 +4783,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1pn4u"
+                            "id": "p1pn55"
                           }
                         ],
-                        "id": "p1pn4t"
+                        "id": "p1pn54"
                       },
                       {
                         "kind": "column",
@@ -4464,13 +4837,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1pn4w"
+                            "id": "p1pn57"
                           }
                         ],
-                        "id": "p1pn4v"
+                        "id": "p1pn56"
                       }
                     ],
-                    "id": "p1pn4e"
+                    "id": "p1pn4p"
                   },
                   {
                     "kind": "text",
@@ -4568,7 +4941,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1pn4x"
+                    "id": "p1pn58"
                   },
                   {
                     "kind": "text",
@@ -4611,7 +4984,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1pn4y"
+                    "id": "p1pn59"
                   },
                   {
                     "kind": "text",
@@ -4642,7 +5015,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "p1pn4z"
+                    "id": "p1pn5a"
                   },
                   {
                     "kind": "text",
@@ -4673,7 +5046,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1pn50"
+                    "id": "p1pn5b"
                   },
                   {
                     "kind": "list",
@@ -4839,10 +5212,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1pn53"
+                            "id": "p1pn5e"
                           }
                         ],
-                        "id": "p1pn52"
+                        "id": "p1pn5d"
                       },
                       {
                         "kind": "column",
@@ -4893,10 +5266,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1pn55"
+                            "id": "p1pn5g"
                           }
                         ],
-                        "id": "p1pn54"
+                        "id": "p1pn5f"
                       },
                       {
                         "kind": "column",
@@ -4959,10 +5332,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1pn57"
+                            "id": "p1pn5i"
                           }
                         ],
-                        "id": "p1pn56"
+                        "id": "p1pn5h"
                       },
                       {
                         "kind": "column",
@@ -4989,13 +5362,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1pn59"
+                            "id": "p1pn5k"
                           }
                         ],
-                        "id": "p1pn58"
+                        "id": "p1pn5j"
                       }
                     ],
-                    "id": "p1pn51"
+                    "id": "p1pn5c"
                   },
                   {
                     "kind": "text",
@@ -5037,7 +5410,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1pn5a"
+                    "id": "p1pn5l"
                   },
                   {
                     "kind": "text",
@@ -5105,7 +5478,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1pn5b"
+                    "id": "p1pn5m"
                   },
                   {
                     "kind": "text",
@@ -5208,7 +5581,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1pn5c"
+                    "id": "p1pn5n"
                   },
                   {
                     "kind": "text",
@@ -5246,7 +5619,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1pn5d"
+                    "id": "p1pn5o"
                   },
                   {
                     "kind": "text",
@@ -5277,7 +5650,7 @@
                         "width": "fill"
                       }
                     },
-                    "id": "p1pn5e"
+                    "id": "p1pn5p"
                   },
                   {
                     "kind": "text",
@@ -5329,7 +5702,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1pn5f"
+                    "id": "p1pn5q"
                   },
                   {
                     "kind": "text",
@@ -5337,17 +5710,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "Whether a model answers questions as well from a twin as from the HTML was "
-                        },
-                        {
-                          "text": "not run",
-                          "style": {
-                            "weight": 700,
-                            "color": "#FFF9DF"
-                          }
-                        },
-                        {
-                          "text": "; see "
+                          "text": "Whether a model answers questions as well from a twin as from the HTML was run on 2026-12-05, after "
                         },
                         {
                           "text": "the stage 10a exit record",
@@ -5356,7 +5719,16 @@
                           }
                         },
                         {
-                          "text": "."
+                          "text": " was written: on those seven pages two models answered 350 of 350 correctly from each. See "
+                        },
+                        {
+                          "text": "the run",
+                          "link": {
+                            "url": "https://culm.dev/compare"
+                          }
+                        },
+                        {
+                          "text": ", with what it holds for."
                         }
                       ]
                     },
@@ -5367,7 +5739,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1pn5g"
+                    "id": "p1pn5r"
                   },
                   {
                     "kind": "row",
@@ -5414,7 +5786,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1pn5j"
+                            "id": "p1pn5u"
                           },
                           {
                             "kind": "text",
@@ -5438,10 +5810,10 @@
                                 "size": 17
                               }
                             },
-                            "id": "p1pn5k"
+                            "id": "p1pn5v"
                           }
                         ],
-                        "id": "p1pn5i"
+                        "id": "p1pn5t"
                       },
                       {
                         "kind": "column",
@@ -5467,7 +5839,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1pn5m"
+                            "id": "p1pn5x"
                           },
                           {
                             "kind": "text",
@@ -5491,13 +5863,13 @@
                                 "size": 17
                               }
                             },
-                            "id": "p1pn5n"
+                            "id": "p1pn5y"
                           }
                         ],
-                        "id": "p1pn5l"
+                        "id": "p1pn5w"
                       }
                     ],
-                    "id": "p1pn5h"
+                    "id": "p1pn5s"
                   },
                   {
                     "kind": "text",
@@ -5520,7 +5892,7 @@
                         "size": 13
                       }
                     },
-                    "id": "p1pn5o"
+                    "id": "p1pn5z"
                   }
                 ],
                 "id": "p1pn2y"

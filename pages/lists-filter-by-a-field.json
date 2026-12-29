@@ -1500,9 +1500,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Turning tools on",
+                              "text": "What validation refuses",
                               "link": {
-                                "page": "/actions-turning-tools-on"
+                                "page": "/actions-what-validation-refuses"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -4275,7 +4275,19 @@
                           }
                         },
                         {
-                          "text": " while it holds. In a header cell of the table such a button gives the cell its "
+                          "text": " while it holds, so it takes no "
+                        },
+                        {
+                          "text": "pressed",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " of its own. In a header cell of the table such a button gives the cell its "
                         },
                         {
                           "text": "aria-sort",
@@ -4384,7 +4396,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "Numbers sort as numbers and the rest by the page's language. A row without the field is last both ways, and equal rows keep the built order. (⁠"
+                          "text": "Numbers sort as numbers and the rest by the page's language. A row without the field is last both ways, and equal rows keep the built order. The build reads no language data, so that the same rows give the same page on every computer; its "
                         },
                         {
                           "text": "repeat.sort",
@@ -4396,7 +4408,16 @@
                           }
                         },
                         {
-                          "text": " orders texts by their characters when the page is built, so \"N10\" stands before \"N2\" until a visitor sorts.) The rows move in the page itself, so reading and Tab order follow."
+                          "text": " comes near that order: capitals and accents make no difference, \"N2\" stands before \"N10\", and the letters at the end of the Swedish, Finnish, Danish, Norwegian, Faroese, Icelandic, Estonian and Persian alphabets stand there. The Cyrillic letters stand in their order, and the parts of a version (\"1.10.0\") go by their size. A letter with a mark that has a place of its own inside the alphabet, such as ñ in Spanish, ö in Turkish, ł in Polish, á in Icelandic or ž in Estonian, is built beside the letter it is made from, and the first press on a sort button moves it to its place. A "
+                        },
+                        {
+                          "text": "surface",
+                          "link": {
+                            "page": "/surfaces"
+                          }
+                        },
+                        {
+                          "text": " sorts texts by their characters. The rows move in the page itself, so reading and Tab order follow."
                         }
                       ]
                     },

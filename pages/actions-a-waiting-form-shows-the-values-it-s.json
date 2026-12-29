@@ -1500,9 +1500,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Turning tools on",
+                              "text": "What validation refuses",
                               "link": {
-                                "page": "/actions-turning-tools-on"
+                                "page": "/actions-what-validation-refuses"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -2741,7 +2741,19 @@
                                   }
                                 },
                                 {
-                                  "text": " not hidden in a width, in the dark or by a state, not in a layer, a "
+                                  "text": " not hidden in a width, in the dark or by a state, not "
+                                },
+                                {
+                                  "text": "visuallyHidden",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, not in a layer, a "
                                 },
                                 {
                                   "text": "details",
@@ -3006,18 +3018,6 @@
                                 },
                                 {
                                   "text": " with an "
-                                },
-                                {
-                                  "text": "inset",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " at both "
                                 }
                               ]
                             },
@@ -3035,6 +3035,18 @@
                             "props": {
                               "level": "p",
                               "runs": [
+                                {
+                                  "text": "inset",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " at both "
+                                },
                                 {
                                   "text": "top",
                                   "style": {
@@ -3383,6 +3395,18 @@
                                           }
                                         },
                                         {
+                                          "text": "⁠, "
+                                        },
+                                        {
+                                          "text": "filter.contrast",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
                                           "text": "⁠, and the alpha of "
                                         },
                                         {
@@ -3395,7 +3419,7 @@
                                           }
                                         },
                                         {
-                                          "text": " and "
+                                          "text": "⁠, "
                                         },
                                         {
                                           "text": "textFill",
@@ -3407,7 +3431,55 @@
                                           }
                                         },
                                         {
-                                          "text": " from 0.5;"
+                                          "text": " and, for a value that is a link, "
+                                        },
+                                        {
+                                          "text": "links.color",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": " from 0.5, also where they name a site colour (its "
+                                        },
+                                        {
+                                          "text": "value",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": " and its "
+                                        },
+                                        {
+                                          "text": "darkValue",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": "⁠), a mix of two or a "
+                                        },
+                                        {
+                                          "text": "textStyle",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": "⁠;"
                                         }
                                       ]
                                     },
@@ -4037,6 +4109,79 @@
                               "level": "p",
                               "runs": [
                                 {
+                                  "text": "A block that is in sight whatever the form holds is not refused.",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF"
+                                  }
+                                },
+                                {
+                                  "text": " The page scrolls to a form that waits, and the visitor scrolls too. If such a block has "
+                                },
+                                {
+                                  "text": "load: \"enter-view\"",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " and sends a "
+                                },
+                                {
+                                  "text": "POST",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, or an "
+                                },
+                                {
+                                  "text": "enter-view",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " trigger that clears a secret value, that happens before the press. It is refused only where it would send what was filled into the form. Nor is a block followed that comes into sight only because others grow or shrink, as when an answer or a filter changes how many rows stand above it."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p1dn43"
+                          }
+                        ],
+                        "id": "p1dn42"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
                                   "text": "Not checked:",
                                   "style": {
                                     "weight": 700,
@@ -4056,7 +4201,31 @@
                                   }
                                 },
                                 {
-                                  "text": " or a stroke; one that moves with the pointer (⁠"
+                                  "text": "⁠, a "
+                                },
+                                {
+                                  "text": "blend",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " or a stroke; a value in a text with "
+                                },
+                                {
+                                  "text": "fitWidth",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, which is sized for the words the page is built with, so a longer value runs out of the window; one that moves with the pointer (⁠"
                                 },
                                 {
                                   "text": "follow",
@@ -4163,10 +4332,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn43"
+                            "id": "p1dn45"
                           }
                         ],
-                        "id": "p1dn42"
+                        "id": "p1dn44"
                       },
                       {
                         "kind": "column",
@@ -4230,10 +4399,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn45"
+                            "id": "p1dn47"
                           }
                         ],
-                        "id": "p1dn44"
+                        "id": "p1dn46"
                       },
                       {
                         "kind": "column",
@@ -4264,10 +4433,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn47"
+                            "id": "p1dn49"
                           }
                         ],
-                        "id": "p1dn46"
+                        "id": "p1dn48"
                       }
                     ],
                     "id": "p1dn34"
@@ -4294,7 +4463,7 @@
                         "size": 30
                       }
                     },
-                    "id": "p1dn48"
+                    "id": "p1dn4a"
                   },
                   {
                     "kind": "text",
@@ -4349,7 +4518,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1dn49"
+                    "id": "p1dn4b"
                   },
                   {
                     "kind": "box",
@@ -4536,7 +4705,7 @@
                             ]
                           }
                         },
-                        "id": "p1dn4b"
+                        "id": "p1dn4d"
                       },
                       {
                         "kind": "text",
@@ -4592,10 +4761,10 @@
                             ]
                           }
                         },
-                        "id": "p1dn4c"
+                        "id": "p1dn4e"
                       }
                     ],
-                    "id": "p1dn4a"
+                    "id": "p1dn4c"
                   },
                   {
                     "kind": "list",
@@ -4831,7 +5000,55 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠."
+                                  "text": "⁠. "
+                                },
+                                {
+                                  "text": "min",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " and "
+                                },
+                                {
+                                  "text": "max",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " of a "
+                                },
+                                {
+                                  "text": "date",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " are days: "
+                                },
+                                {
+                                  "text": "\"today\"",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " is refused, as only a field on the page knows the visitor's day."
                                 }
                               ]
                             },
@@ -4842,10 +5059,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn4f"
+                            "id": "p1dn4h"
                           }
                         ],
-                        "id": "p1dn4e"
+                        "id": "p1dn4g"
                       },
                       {
                         "kind": "column",
@@ -4908,10 +5125,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn4h"
+                            "id": "p1dn4j"
                           }
                         ],
-                        "id": "p1dn4g"
+                        "id": "p1dn4i"
                       },
                       {
                         "kind": "column",
@@ -4938,10 +5155,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn4j"
+                            "id": "p1dn4l"
                           }
                         ],
-                        "id": "p1dn4i"
+                        "id": "p1dn4k"
                       },
                       {
                         "kind": "column",
@@ -4969,7 +5186,43 @@
                                   }
                                 },
                                 {
-                                  "text": " with the name of the question, and nothing is sent."
+                                  "text": " with the name of the question, and nothing is sent. A "
+                                },
+                                {
+                                  "text": "text",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " or an "
+                                },
+                                {
+                                  "text": "email",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " takes at most 1,000 characters, as "
+                                },
+                                {
+                                  "text": "maxLength",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " in the schema says: the answer goes in an address."
                                 }
                               ]
                             },
@@ -4980,10 +5233,52 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn4l"
+                            "id": "p1dn4n"
                           }
                         ],
-                        "id": "p1dn4k"
+                        "id": "p1dn4m"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Of two calls at once, the second is "
+                                },
+                                {
+                                  "text": "busy",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, and its answers go nowhere."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p1dn4p"
+                          }
+                        ],
+                        "id": "p1dn4o"
                       },
                       {
                         "kind": "column",
@@ -5046,10 +5341,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn4n"
+                            "id": "p1dn4r"
                           }
                         ],
-                        "id": "p1dn4m"
+                        "id": "p1dn4q"
                       },
                       {
                         "kind": "column",
@@ -5088,13 +5383,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn4p"
+                            "id": "p1dn4t"
                           }
                         ],
-                        "id": "p1dn4o"
+                        "id": "p1dn4s"
                       }
                     ],
-                    "id": "p1dn4d"
+                    "id": "p1dn4f"
                   },
                   {
                     "kind": "text",
@@ -5121,7 +5416,7 @@
                         "size": 30
                       }
                     },
-                    "id": "p1dn4q"
+                    "id": "p1dn4u"
                   },
                   {
                     "kind": "box",
@@ -5251,10 +5546,10 @@
                             ]
                           }
                         },
-                        "id": "p1dn4s"
+                        "id": "p1dn4w"
                       }
                     ],
-                    "id": "p1dn4r"
+                    "id": "p1dn4v"
                   },
                   {
                     "kind": "text",
@@ -5285,7 +5580,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1dn4t"
+                    "id": "p1dn4x"
                   },
                   {
                     "kind": "box",
@@ -5331,10 +5626,10 @@
                             ]
                           }
                         },
-                        "id": "p1dn4v"
+                        "id": "p1dn4z"
                       }
                     ],
-                    "id": "p1dn4u"
+                    "id": "p1dn4y"
                   },
                   {
                     "kind": "text",
@@ -5405,1208 +5700,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1dn4w"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "h1",
-                      "runs": [
-                        {
-                          "text": "What validation refuses"
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 46,
-                        "weight": 800,
-                        "lineHeight": 1.04,
-                        "letterSpacing": -0.03,
-                        "balance": true
-                      },
-                      "phone": {
-                        "size": 30
-                      }
-                    },
-                    "id": "p1dn4x"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "With "
-                        },
-                        {
-                          "text": "INVALID_NODE",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": "⁠:"
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "p1dn4y"
-                  },
-                  {
-                    "kind": "list",
-                    "props": {
-                      "marker": "disc"
-                    },
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          0,
-                          0,
-                          0,
-                          22
-                        ],
-                        "color": "#E9E3CB",
-                        "width": "fill"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a "
-                                },
-                                {
-                                  "text": "tool",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " on a node with no origin, or with more than one;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn51"
-                          }
-                        ],
-                        "id": "p1dn50"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a click that does something else than the table says, or a node that also does more: a second click trigger, a link, or a "
-                                },
-                                {
-                                  "text": "command",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " of its own;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn53"
-                          }
-                        ],
-                        "id": "p1dn52"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a live form with a "
-                                },
-                                {
-                                  "text": "submit",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " trigger;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn55"
-                          }
-                        ],
-                        "id": "p1dn54"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a static form that a script intercepts (it has a "
-                                },
-                                {
-                                  "text": "submit",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " trigger, or a live node at or inside it);"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn57"
-                          }
-                        ],
-                        "id": "p1dn56"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a trigger-loaded node with no firing node or more than one;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn59"
-                          }
-                        ],
-                        "id": "p1dn58"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a firing node that does more than load: a second trigger on that event, a link, a command, or its own live load on "
-                                },
-                                {
-                                  "text": "submit",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn5b"
-                          }
-                        ],
-                        "id": "p1dn5a"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a firing node inside a repeating node, or hidden on every layout (by itself or by something around it; a component part is judged where its use puts it);"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn5d"
-                          }
-                        ],
-                        "id": "p1dn5c"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "two visible fields of a static form that post under one name;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn5f"
-                          }
-                        ],
-                        "id": "p1dn5e"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "two parameters of a live form or trigger-loaded tool that "
-                                },
-                                {
-                                  "text": "send",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " from one field;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn5h"
-                          }
-                        ],
-                        "id": "p1dn5g"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a parameter with no description, label or placeholder;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn5j"
-                          }
-                        ],
-                        "id": "p1dn5i"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a form with "
-                                },
-                                {
-                                  "text": "confirm: \"visitor\"",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " that a trigger other than a click loads (⁠"
-                                },
-                                {
-                                  "text": "enter-view",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, "
-                                },
-                                {
-                                  "text": "change",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " and so on), as a call could set that off without the visitor's press;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn5l"
-                          }
-                        ],
-                        "id": "p1dn5k"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a form with "
-                                },
-                                {
-                                  "text": "confirm: \"visitor\"",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " with a field whose "
-                                },
-                                {
-                                  "text": "change",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " trigger makes another block send a "
-                                },
-                                {
-                                  "text": "POST",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠: it loads that block, or changes a value on which that block, or one that asks before it, sends by itself. The call that fills the field would send with no press;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn5n"
-                          }
-                        ],
-                        "id": "p1dn5m"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a form with "
-                                },
-                                {
-                                  "text": "confirm: \"visitor\"",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " whose "
-                                },
-                                {
-                                  "text": "send",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " names a site value that no text in the form always shows (below);"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn5p"
-                          }
-                        ],
-                        "id": "p1dn5o"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a row's button that loads a block with another "
-                                },
-                                {
-                                  "text": "live.load",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " than "
-                                },
-                                {
-                                  "text": "\"trigger\"",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, or with a field in its form;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn5r"
-                          }
-                        ],
-                        "id": "p1dn5q"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a form with a required checkbox or switch whose tool has no "
-                                },
-                                {
-                                  "text": "confirm: \"visitor\"",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠; a trigger-loaded tool on, inside or submitted by such a form, which cannot wait;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn5t"
-                          }
-                        ],
-                        "id": "p1dn5s"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a live form or trigger-loaded tool with a required radio that is no parameter and has no starting value, unless the form has "
-                                },
-                                {
-                                  "text": "confirm: \"visitor\"",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn5v"
-                          }
-                        ],
-                        "id": "p1dn5u"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a declaration inside a repeating node (but for a row's button that sets a site value from its row), inside a component used more than once on the page, on a component use itself, or on a node hidden on every layout;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn5x"
-                          }
-                        ],
-                        "id": "p1dn5w"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a "
-                                },
-                                {
-                                  "text": "tool",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " with a key other than "
-                                },
-                                {
-                                  "text": "name",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, "
-                                },
-                                {
-                                  "text": "description",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, "
-                                },
-                                {
-                                  "text": "confirm",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, "
-                                },
-                                {
-                                  "text": "returns",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " and "
-                                },
-                                {
-                                  "text": "fields",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠; a name outside the grammar above; a description that is empty or not plain text; "
-                                },
-                                {
-                                  "text": "confirm",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " on anything but a form's tool; "
-                                },
-                                {
-                                  "text": "returns",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " on anything but a live form or a trigger-loaded node, in another shape, or naming a value that its replies do not store, or a secret;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn5z"
-                          }
-                        ],
-                        "id": "p1dn5y"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "two tools or acts of one name on a page;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn61"
-                          }
-                        ],
-                        "id": "p1dn60"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "an entry of "
-                                },
-                                {
-                                  "text": "acts",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " that is neither a name nor "
-                                },
-                                {
-                                  "text": "{ act, name, description, when }",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E"
-                                  }
-                                },
-                                {
-                                  "text": "⁠, or whose name or description breaks the rules of a tool;"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn63"
-                          }
-                        ],
-                        "id": "p1dn62"
-                      },
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "acts",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " on a node that is not an in-page island, beside a "
-                                },
-                                {
-                                  "text": "tool",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠, empty, or naming an act the island does not declare; a "
-                                },
-                                {
-                                  "text": "when",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " on an act with "
-                                },
-                                {
-                                  "text": "changes: true",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": "⁠; a "
-                                },
-                                {
-                                  "text": "when",
-                                  "style": {
-                                    "font": "sys:mono",
-                                    "size": 14,
-                                    "bg": "#33322E",
-                                    "nowrap": true
-                                  }
-                                },
-                                {
-                                  "text": " of an act that names a state not held around the island, a value the site has not declared, or a value that one does not have."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn65"
-                          }
-                        ],
-                        "id": "p1dn64"
-                      }
-                    ],
-                    "id": "p1dn4z"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "With "
-                        },
-                        {
-                          "text": "POLICY_VIOLATION",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
-                        },
-                        {
-                          "text": "⁠:"
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "p1dn66"
-                  },
-                  {
-                    "kind": "list",
-                    "props": {
-                      "marker": "disc"
-                    },
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          0,
-                          0,
-                          0,
-                          22
-                        ],
-                        "color": "#E9E3CB",
-                        "width": "fill"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "column",
-                        "style": {
-                          "base": {
-                            "gap": 12
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "a tool on or inside a form that holds a password field, or run through a firing node on or inside such a form."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 16,
-                                "lineHeight": 1.7,
-                                "color": "#E9E3CB"
-                              }
-                            },
-                            "id": "p1dn69"
-                          }
-                        ],
-                        "id": "p1dn68"
-                      }
-                    ],
-                    "id": "p1dn67"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "A key this version does not know is refused as everywhere else."
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "p1dn6a"
+                    "id": "p1dn50"
                   },
                   {
                     "kind": "row",
@@ -6653,7 +5747,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1dn6d"
+                            "id": "p1dn53"
                           },
                           {
                             "kind": "text",
@@ -6677,10 +5771,10 @@
                                 "size": 17
                               }
                             },
-                            "id": "p1dn6e"
+                            "id": "p1dn54"
                           }
                         ],
-                        "id": "p1dn6c"
+                        "id": "p1dn52"
                       },
                       {
                         "kind": "column",
@@ -6706,7 +5800,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1dn6g"
+                            "id": "p1dn56"
                           },
                           {
                             "kind": "text",
@@ -6714,9 +5808,9 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Turning tools on",
+                                  "text": "What validation refuses",
                                   "link": {
-                                    "page": "/actions-turning-tools-on"
+                                    "page": "/actions-what-validation-refuses"
                                   },
                                   "style": {
                                     "color": "#FFF9DF",
@@ -6730,13 +5824,13 @@
                                 "size": 17
                               }
                             },
-                            "id": "p1dn6h"
+                            "id": "p1dn57"
                           }
                         ],
-                        "id": "p1dn6f"
+                        "id": "p1dn55"
                       }
                     ],
-                    "id": "p1dn6b"
+                    "id": "p1dn51"
                   },
                   {
                     "kind": "text",
@@ -6759,7 +5853,7 @@
                         "size": 13
                       }
                     },
-                    "id": "p1dn6i"
+                    "id": "p1dn58"
                   }
                 ],
                 "id": "p1dn2y"

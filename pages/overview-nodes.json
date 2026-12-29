@@ -1500,9 +1500,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Turning tools on",
+                              "text": "What validation refuses",
                               "link": {
-                                "page": "/actions-turning-tools-on"
+                                "page": "/actions-what-validation-refuses"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -15091,7 +15091,31 @@
                                                   }
                                                 },
                                                 {
-                                                  "text": " (a close button outside a modal does not count: the page behind it is inert): "
+                                                  "text": " (a close button outside a modal does not count: the page behind it is inert; one that a "
+                                                },
+                                                {
+                                                  "text": "when",
+                                                  "style": {
+                                                    "font": "sys:mono",
+                                                    "size": 14,
+                                                    "bg": "#33322E",
+                                                    "nowrap": true
+                                                  }
+                                                },
+                                                {
+                                                  "text": " disables only while the form is "
+                                                },
+                                                {
+                                                  "text": "sending",
+                                                  "style": {
+                                                    "font": "sys:mono",
+                                                    "size": 14,
+                                                    "bg": "#33322E",
+                                                    "nowrap": true
+                                                  }
+                                                },
+                                                {
+                                                  "text": " counts, since it comes back): "
                                                 },
                                                 {
                                                   "text": "A dialog with closedBy none cannot be closed by a visitor, since Escape does nothing: give the dialog a button that closes it and is never hidden or disabled (a button whose command is close, pointing at the dialog), or use closerequest.",
@@ -15314,7 +15338,62 @@
                                                       "level": "p",
                                                       "runs": [
                                                         {
-                                                          "text": "The rule does not read opacity 0, a zero size or a button covered by another block."
+                                                          "text": "Never disabled",
+                                                          "style": {
+                                                            "weight": 700,
+                                                            "color": "#FFF9DF"
+                                                          }
+                                                        },
+                                                        {
+                                                          "text": " means no "
+                                                        },
+                                                        {
+                                                          "text": "disabled",
+                                                          "style": {
+                                                            "font": "sys:mono",
+                                                            "size": 14,
+                                                            "bg": "#33322E",
+                                                            "nowrap": true
+                                                          }
+                                                        },
+                                                        {
+                                                          "text": "⁠, no "
+                                                        },
+                                                        {
+                                                          "text": "bind",
+                                                          "style": {
+                                                            "font": "sys:mono",
+                                                            "size": 14,
+                                                            "bg": "#33322E",
+                                                            "nowrap": true
+                                                          }
+                                                        },
+                                                        {
+                                                          "text": " of it, no "
+                                                        },
+                                                        {
+                                                          "text": "when",
+                                                          "style": {
+                                                            "font": "sys:mono",
+                                                            "size": 14,
+                                                            "bg": "#33322E",
+                                                            "nowrap": true
+                                                          }
+                                                        },
+                                                        {
+                                                          "text": " entry that sets it, and no click that sends a field of the row (⁠"
+                                                        },
+                                                        {
+                                                          "text": "to: { from: \"item\" }",
+                                                          "style": {
+                                                            "font": "sys:mono",
+                                                            "size": 14,
+                                                            "bg": "#33322E",
+                                                            "nowrap": true
+                                                          }
+                                                        },
+                                                        {
+                                                          "text": "⁠), which switches the button off for a row without one."
                                                         }
                                                       ]
                                                     },
@@ -15329,6 +15408,36 @@
                                                   }
                                                 ],
                                                 "id": "phnao"
+                                              },
+                                              {
+                                                "kind": "column",
+                                                "style": {
+                                                  "base": {
+                                                    "gap": 12
+                                                  }
+                                                },
+                                                "children": [
+                                                  {
+                                                    "kind": "text",
+                                                    "props": {
+                                                      "level": "p",
+                                                      "runs": [
+                                                        {
+                                                          "text": "The rule does not read opacity 0, a zero size or a button covered by another block."
+                                                        }
+                                                      ]
+                                                    },
+                                                    "style": {
+                                                      "base": {
+                                                        "size": 16,
+                                                        "lineHeight": 1.7,
+                                                        "color": "#E9E3CB"
+                                                      }
+                                                    },
+                                                    "id": "phnar"
+                                                  }
+                                                ],
+                                                "id": "phnaq"
                                               },
                                               {
                                                 "kind": "column",
@@ -15362,10 +15471,10 @@
                                                         "color": "#E9E3CB"
                                                       }
                                                     },
-                                                    "id": "phnar"
+                                                    "id": "phnat"
                                                   }
                                                 ],
-                                                "id": "phnaq"
+                                                "id": "phnas"
                                               }
                                             ],
                                             "id": "phnal"
@@ -15410,10 +15519,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnat"
+                                            "id": "phnav"
                                           }
                                         ],
-                                        "id": "phnas"
+                                        "id": "phnau"
                                       }
                                     ],
                                     "id": "phnai"
@@ -15461,10 +15570,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "phnav"
+                            "id": "phnax"
                           }
                         ],
-                        "id": "phnau"
+                        "id": "phnaw"
                       },
                       {
                         "kind": "column",
@@ -15497,10 +15606,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "phnax"
+                            "id": "phnaz"
                           }
                         ],
-                        "id": "phnaw"
+                        "id": "phnay"
                       },
                       {
                         "kind": "column",
@@ -15551,7 +15660,7 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "phnaz"
+                            "id": "phnb1"
                           },
                           {
                             "kind": "list",
@@ -15681,10 +15790,10 @@
                                         "color": "#E9E3CB"
                                       }
                                     },
-                                    "id": "phnb2"
+                                    "id": "phnb4"
                                   }
                                 ],
-                                "id": "phnb1"
+                                "id": "phnb3"
                               },
                               {
                                 "kind": "column",
@@ -15855,10 +15964,10 @@
                                         "color": "#E9E3CB"
                                       }
                                     },
-                                    "id": "phnb4"
+                                    "id": "phnb6"
                                   }
                                 ],
-                                "id": "phnb3"
+                                "id": "phnb5"
                               },
                               {
                                 "kind": "column",
@@ -16077,7 +16186,7 @@
                                         "color": "#E9E3CB"
                                       }
                                     },
-                                    "id": "phnb6"
+                                    "id": "phnb8"
                                   },
                                   {
                                     "kind": "list",
@@ -16143,10 +16252,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnb9"
+                                            "id": "phnbb"
                                           }
                                         ],
-                                        "id": "phnb8"
+                                        "id": "phnba"
                                       },
                                       {
                                         "kind": "column",
@@ -16205,10 +16314,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnbb"
+                                            "id": "phnbd"
                                           }
                                         ],
-                                        "id": "phnba"
+                                        "id": "phnbc"
                                       },
                                       {
                                         "kind": "column",
@@ -16304,7 +16413,7 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnbd"
+                                            "id": "phnbf"
                                           },
                                           {
                                             "kind": "list",
@@ -16381,10 +16490,10 @@
                                                         "color": "#E9E3CB"
                                                       }
                                                     },
-                                                    "id": "phnbg"
+                                                    "id": "phnbi"
                                                   }
                                                 ],
-                                                "id": "phnbf"
+                                                "id": "phnbh"
                                               },
                                               {
                                                 "kind": "column",
@@ -16455,31 +16564,7 @@
                                                           }
                                                         },
                                                         {
-                                                          "text": " is the one that changes. A "
-                                                        },
-                                                        {
-                                                          "text": "filter",
-                                                          "style": {
-                                                            "font": "sys:mono",
-                                                            "size": 14,
-                                                            "bg": "#33322E",
-                                                            "nowrap": true
-                                                          }
-                                                        },
-                                                        {
-                                                          "text": " or "
-                                                        },
-                                                        {
-                                                          "text": "scheme",
-                                                          "style": {
-                                                            "font": "sys:mono",
-                                                            "size": 14,
-                                                            "bg": "#33322E",
-                                                            "nowrap": true
-                                                          }
-                                                        },
-                                                        {
-                                                          "text": " button's "
+                                                          "text": " is the one that changes. The "
                                                         },
                                                         {
                                                           "text": "current",
@@ -16491,7 +16576,19 @@
                                                           }
                                                         },
                                                         {
-                                                          "text": " layer shows while it is pressed, as well as for "
+                                                          "text": " layer of a button that says "
+                                                        },
+                                                        {
+                                                          "text": "aria-pressed",
+                                                          "style": {
+                                                            "font": "sys:mono",
+                                                            "size": 14,
+                                                            "bg": "#33322E",
+                                                            "nowrap": true
+                                                          }
+                                                        },
+                                                        {
+                                                          "text": " shows while it is pressed, as well as for "
                                                         },
                                                         {
                                                           "text": "aria-current=\"page\"",
@@ -16538,10 +16635,10 @@
                                                         "color": "#E9E3CB"
                                                       }
                                                     },
-                                                    "id": "phnbi"
+                                                    "id": "phnbk"
                                                   }
                                                 ],
-                                                "id": "phnbh"
+                                                "id": "phnbj"
                                               },
                                               {
                                                 "kind": "column",
@@ -16647,16 +16744,16 @@
                                                         "color": "#E9E3CB"
                                                       }
                                                     },
-                                                    "id": "phnbk"
+                                                    "id": "phnbm"
                                                   }
                                                 ],
-                                                "id": "phnbj"
+                                                "id": "phnbl"
                                               }
                                             ],
-                                            "id": "phnbe"
+                                            "id": "phnbg"
                                           }
                                         ],
-                                        "id": "phnbc"
+                                        "id": "phnbe"
                                       },
                                       {
                                         "kind": "column",
@@ -16882,10 +16979,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnbm"
+                                            "id": "phnbo"
                                           }
                                         ],
-                                        "id": "phnbl"
+                                        "id": "phnbn"
                                       },
                                       {
                                         "kind": "column",
@@ -17040,10 +17137,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnbo"
+                                            "id": "phnbq"
                                           }
                                         ],
-                                        "id": "phnbn"
+                                        "id": "phnbp"
                                       },
                                       {
                                         "kind": "column",
@@ -17078,7 +17175,7 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnbq"
+                                            "id": "phnbs"
                                           },
                                           {
                                             "kind": "list",
@@ -17215,10 +17312,10 @@
                                                         "color": "#E9E3CB"
                                                       }
                                                     },
-                                                    "id": "phnbt"
+                                                    "id": "phnbv"
                                                   }
                                                 ],
-                                                "id": "phnbs"
+                                                "id": "phnbu"
                                               },
                                               {
                                                 "kind": "column",
@@ -17312,10 +17409,10 @@
                                                         "color": "#E9E3CB"
                                                       }
                                                     },
-                                                    "id": "phnbv"
+                                                    "id": "phnbx"
                                                   }
                                                 ],
-                                                "id": "phnbu"
+                                                "id": "phnbw"
                                               },
                                               {
                                                 "kind": "column",
@@ -17445,10 +17542,10 @@
                                                         "color": "#E9E3CB"
                                                       }
                                                     },
-                                                    "id": "phnbx"
+                                                    "id": "phnbz"
                                                   }
                                                 ],
-                                                "id": "phnbw"
+                                                "id": "phnby"
                                               },
                                               {
                                                 "kind": "column",
@@ -17482,10 +17579,10 @@
                                                         "color": "#E9E3CB"
                                                       }
                                                     },
-                                                    "id": "phnbz"
+                                                    "id": "phnc1"
                                                   }
                                                 ],
-                                                "id": "phnby"
+                                                "id": "phnc0"
                                               },
                                               {
                                                 "kind": "column",
@@ -17555,16 +17652,16 @@
                                                         "color": "#E9E3CB"
                                                       }
                                                     },
-                                                    "id": "phnc1"
+                                                    "id": "phnc3"
                                                   }
                                                 ],
-                                                "id": "phnc0"
+                                                "id": "phnc2"
                                               }
                                             ],
-                                            "id": "phnbr"
+                                            "id": "phnbt"
                                           }
                                         ],
-                                        "id": "phnbp"
+                                        "id": "phnbr"
                                       },
                                       {
                                         "kind": "column",
@@ -17604,7 +17701,19 @@
                                                   }
                                                 },
                                                 {
-                                                  "text": "⁠). A lone button, the steps of a wizard, buttons that the state itself hides, and buttons that each open a panel when none is open at first say nothing; give one "
+                                                  "text": "⁠), and its "
+                                                },
+                                                {
+                                                  "text": "current",
+                                                  "style": {
+                                                    "font": "sys:mono",
+                                                    "size": 14,
+                                                    "bg": "#33322E",
+                                                    "nowrap": true
+                                                  }
+                                                },
+                                                {
+                                                  "text": " layer shows while it is. A lone button, the steps of a wizard, buttons that the state itself hides, and buttons that each open a panel when none is open at first say nothing; give one "
                                                 },
                                                 {
                                                   "text": "pressed",
@@ -17627,10 +17736,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnc3"
+                                            "id": "phnc5"
                                           }
                                         ],
-                                        "id": "phnc2"
+                                        "id": "phnc4"
                                       },
                                       {
                                         "kind": "column",
@@ -17726,7 +17835,7 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnc5"
+                                            "id": "phnc7"
                                           },
                                           {
                                             "kind": "list",
@@ -17911,10 +18020,10 @@
                                                         "color": "#E9E3CB"
                                                       }
                                                     },
-                                                    "id": "phnc8"
+                                                    "id": "phnca"
                                                   }
                                                 ],
-                                                "id": "phnc7"
+                                                "id": "phnc9"
                                               },
                                               {
                                                 "kind": "column",
@@ -17969,10 +18078,10 @@
                                                         "color": "#E9E3CB"
                                                       }
                                                     },
-                                                    "id": "phnca"
+                                                    "id": "phncc"
                                                   }
                                                 ],
-                                                "id": "phnc9"
+                                                "id": "phncb"
                                               },
                                               {
                                                 "kind": "column",
@@ -18011,10 +18120,10 @@
                                                         "color": "#E9E3CB"
                                                       }
                                                     },
-                                                    "id": "phncc"
+                                                    "id": "phnce"
                                                   }
                                                 ],
-                                                "id": "phncb"
+                                                "id": "phncd"
                                               },
                                               {
                                                 "kind": "column",
@@ -18065,28 +18174,28 @@
                                                         "color": "#E9E3CB"
                                                       }
                                                     },
-                                                    "id": "phnce"
+                                                    "id": "phncg"
                                                   }
                                                 ],
-                                                "id": "phncd"
+                                                "id": "phncf"
                                               }
                                             ],
-                                            "id": "phnc6"
+                                            "id": "phnc8"
                                           }
                                         ],
-                                        "id": "phnc4"
+                                        "id": "phnc6"
                                       }
                                     ],
-                                    "id": "phnb7"
+                                    "id": "phnb9"
                                   }
                                 ],
-                                "id": "phnb5"
+                                "id": "phnb7"
                               }
                             ],
-                            "id": "phnb0"
+                            "id": "phnb2"
                           }
                         ],
-                        "id": "phnay"
+                        "id": "phnb0"
                       },
                       {
                         "kind": "column",
@@ -18176,7 +18285,7 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "phncg"
+                            "id": "phnci"
                           },
                           {
                             "kind": "list",
@@ -18294,10 +18403,10 @@
                                         "color": "#E9E3CB"
                                       }
                                     },
-                                    "id": "phncj"
+                                    "id": "phncl"
                                   }
                                 ],
-                                "id": "phnci"
+                                "id": "phnck"
                               },
                               {
                                 "kind": "column",
@@ -18380,10 +18489,10 @@
                                         "color": "#E9E3CB"
                                       }
                                     },
-                                    "id": "phncl"
+                                    "id": "phncn"
                                   }
                                 ],
-                                "id": "phnck"
+                                "id": "phncm"
                               },
                               {
                                 "kind": "column",
@@ -18502,10 +18611,10 @@
                                         "color": "#E9E3CB"
                                       }
                                     },
-                                    "id": "phncn"
+                                    "id": "phncp"
                                   }
                                 ],
-                                "id": "phncm"
+                                "id": "phnco"
                               },
                               {
                                 "kind": "column",
@@ -18639,10 +18748,10 @@
                                         "color": "#E9E3CB"
                                       }
                                     },
-                                    "id": "phncp"
+                                    "id": "phncr"
                                   }
                                 ],
-                                "id": "phnco"
+                                "id": "phncq"
                               },
                               {
                                 "kind": "column",
@@ -18729,7 +18838,7 @@
                                         "color": "#E9E3CB"
                                       }
                                     },
-                                    "id": "phncr"
+                                    "id": "phnct"
                                   },
                                   {
                                     "kind": "list",
@@ -18854,10 +18963,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phncu"
+                                            "id": "phncw"
                                           }
                                         ],
-                                        "id": "phnct"
+                                        "id": "phncv"
                                       },
                                       {
                                         "kind": "column",
@@ -18903,16 +19012,16 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phncw"
+                                            "id": "phncy"
                                           }
                                         ],
-                                        "id": "phncv"
+                                        "id": "phncx"
                                       }
                                     ],
-                                    "id": "phncs"
+                                    "id": "phncu"
                                   }
                                 ],
-                                "id": "phncq"
+                                "id": "phncs"
                               },
                               {
                                 "kind": "column",
@@ -19059,10 +19168,10 @@
                                         "color": "#E9E3CB"
                                       }
                                     },
-                                    "id": "phncy"
+                                    "id": "phnd0"
                                   }
                                 ],
-                                "id": "phncx"
+                                "id": "phncz"
                               },
                               {
                                 "kind": "column",
@@ -19172,7 +19281,7 @@
                                         "color": "#E9E3CB"
                                       }
                                     },
-                                    "id": "phnd0"
+                                    "id": "phnd2"
                                   },
                                   {
                                     "kind": "list",
@@ -19249,10 +19358,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnd3"
+                                            "id": "phnd5"
                                           }
                                         ],
-                                        "id": "phnd2"
+                                        "id": "phnd4"
                                       },
                                       {
                                         "kind": "column",
@@ -19291,10 +19400,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnd5"
+                                            "id": "phnd7"
                                           }
                                         ],
-                                        "id": "phnd4"
+                                        "id": "phnd6"
                                       },
                                       {
                                         "kind": "column",
@@ -19340,10 +19449,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnd7"
+                                            "id": "phnd9"
                                           }
                                         ],
-                                        "id": "phnd6"
+                                        "id": "phnd8"
                                       },
                                       {
                                         "kind": "column",
@@ -19382,22 +19491,22 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnd9"
+                                            "id": "phndb"
                                           }
                                         ],
-                                        "id": "phnd8"
+                                        "id": "phnda"
                                       }
                                     ],
-                                    "id": "phnd1"
+                                    "id": "phnd3"
                                   }
                                 ],
-                                "id": "phncz"
+                                "id": "phnd1"
                               }
                             ],
-                            "id": "phnch"
+                            "id": "phncj"
                           }
                         ],
-                        "id": "phncf"
+                        "id": "phnch"
                       },
                       {
                         "kind": "column",
@@ -19460,10 +19569,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "phndb"
+                            "id": "phndd"
                           }
                         ],
-                        "id": "phnda"
+                        "id": "phndc"
                       },
                       {
                         "kind": "column",
@@ -19523,10 +19632,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "phndd"
+                            "id": "phndf"
                           }
                         ],
-                        "id": "phndc"
+                        "id": "phnde"
                       },
                       {
                         "kind": "column",
@@ -19577,10 +19686,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "phndf"
+                            "id": "phndh"
                           }
                         ],
-                        "id": "phnde"
+                        "id": "phndg"
                       }
                     ],
                     "id": "phn32"
@@ -19630,7 +19739,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "phndi"
+                            "id": "phndk"
                           },
                           {
                             "kind": "text",
@@ -19654,10 +19763,10 @@
                                 "size": 17
                               }
                             },
-                            "id": "phndj"
+                            "id": "phndl"
                           }
                         ],
-                        "id": "phndh"
+                        "id": "phndj"
                       },
                       {
                         "kind": "column",
@@ -19683,7 +19792,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "phndl"
+                            "id": "phndn"
                           },
                           {
                             "kind": "text",
@@ -19707,13 +19816,13 @@
                                 "size": 17
                               }
                             },
-                            "id": "phndm"
+                            "id": "phndo"
                           }
                         ],
-                        "id": "phndk"
+                        "id": "phndm"
                       }
                     ],
-                    "id": "phndg"
+                    "id": "phndi"
                   },
                   {
                     "kind": "text",
@@ -19736,7 +19845,7 @@
                         "size": 13
                       }
                     },
-                    "id": "phndn"
+                    "id": "phndp"
                   }
                 ],
                 "id": "phn2y"

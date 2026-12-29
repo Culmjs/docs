@@ -1500,9 +1500,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Turning tools on",
+                              "text": "What validation refuses",
                               "link": {
-                                "page": "/actions-turning-tools-on"
+                                "page": "/actions-what-validation-refuses"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -2594,67 +2594,79 @@
                               "br": true
                             },
                             {
-                              "text": "| Markdown                                                                           | Becomes                                                                                                                                           |"
+                              "text": "| Markdown                                                                           | Becomes                                                                                                                                                                                                                                                                                                                                                                                                                                |"
                             },
                             {
                               "br": true
                             },
                             {
-                              "text": "| ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |"
+                              "text": "| ---------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |"
                             },
                             {
                               "br": true
                             },
                             {
-                              "text": "| `## Heading`                                                                       | A heading with an `anchor` from its words: `Pick a winner` is `#pick-a-winner`. A second one gets `-2`. Words with no Latin letter give `section` |"
+                              "text": "| `## Heading`                                                                       | A heading with an `anchor` from its words: `Pick a winner` is `#pick-a-winner`. A second one gets `-2`. Letters and digits of any script stay: `شروع سریع` is `#شروع-سریع`. What one writer types and another leaves out (vowel points, joiners) is not in it, and a link may be typed with or without. A Latin heading has plain letters: `Işık Straße` is `#isik-strasse`. Words with no letter or digit give `section`, `section-2` |"
                             },
                             {
                               "br": true
                             },
                             {
-                              "text": "| Paragraph, `**bold**`, `*italic*`, `~~struck~~`, `` `code` ``                      | A `text` with runs                                                                                                                                |"
+                              "text": "| `## Heading {#install}`                                                            | The same with the address it gives itself, `#install`, so a link lasts when the words change. No other heading takes it, and theirs stay as they are. `\\{#install}` is words                                                                                                                                                                                                                                                           |"
                             },
                             {
                               "br": true
                             },
                             {
-                              "text": "| `[words](../api/storage.md#limits)`                                                | A link to the page of that file. A file of `assets/`, an address such as `/about`, `#part`, `https:`, `http:` and `mailto:` work too              |"
+                              "text": "| Paragraph, `**bold**`, `*italic*`, `~~struck~~`, `` `code` ``                      | A `text` with runs                                                                                                                                                                                                                                                                                                                                                                                                                     |"
                             },
                             {
                               "br": true
                             },
                             {
-                              "text": "| Lists, numbered lists, `- [x]` tasks, tables, `>` quotes, `---`                    | `list`, `table`, a `blockquote` and a `divider`                                                                                                   |"
+                              "text": "| `[words](../api/storage.md#limits)`                                                | A link to the page of that file. A file of `assets/`, an address such as `/about`, `#part` (also percent-encoded, as a browser copies it), `https:`, `http:` and `mailto:` work too                                                                                                                                                                                                                                                    |"
                             },
                             {
                               "br": true
                             },
                             {
-                              "text": "| A fence with a language and `title=\"...\"`                                          | A code text in the colours of its language, under its title                                                                                       |"
+                              "text": "| Lists, numbered lists, `- [x]` tasks, tables, `>` quotes, `---`                    | `list`, `table`, a `blockquote` and a `divider`                                                                                                                                                                                                                                                                                                                                                                                        |"
                             },
                             {
                               "br": true
                             },
                             {
-                              "text": "| `> [!NOTE] Title`, or `TIP`, `IMPORTANT`, `WARNING`, `CAUTION`                     | A callout. With no title and no piece of your own its title is the English word                                                                   |"
+                              "text": "| A fence with a language and `title=\"...\"`                                          | A code text in the colours of its language, under its title                                                                                                                                                                                                                                                                                                                                                                            |"
                             },
                             {
                               "br": true
                             },
                             {
-                              "text": "| `:::tabs`, then fences whose first line ends with a label (` ```bash npm `), `:::` | A set of tabs. Leave an empty line after the last `:::`                                                                                           |"
+                              "text": "| `> [!NOTE] Title`, or `TIP`, `IMPORTANT`, `WARNING`, `CAUTION`                     | A callout. With no title and no piece of your own its title is the English word                                                                                                                                                                                                                                                                                                                                                        |"
                             },
                             {
                               "br": true
                             },
                             {
-                              "text": "| `![words](../assets/plan.png)` in a paragraph of its own                           | An `image` with those words as its `alt`                                                                                                          |"
+                              "text": "| `:::tabs`, then fences whose first line ends with a label (` ```bash npm `), `:::` | A set of tabs. Leave an empty line after the last `:::`                                                                                                                                                                                                                                                                                                                                                                                |"
                             },
                             {
                               "br": true
                             },
                             {
-                              "text": "| A fence with the language `culm`                                                   | The JSON node or piece use in it: an island, a chart, a picture from elsewhere                                                                    |"
+                              "text": "| `![words](../assets/plan.png)` in a paragraph of its own                           | An `image` with those words as its `alt`                                                                                                                                                                                                                                                                                                                                                                                               |"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "| `<!-- words -->`                                                                   | Nothing: a comment is left out, of the page, its twin and the search. One that starts inside a line goes to its `-->` too, over empty lines, and the words after it are then a paragraph of their own. In code it is text, and `\\<!--` is words                                                                                                                                                                                        |"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "| A fence with the language `culm`                                                   | The JSON node or piece use in it: an island, a chart, a picture from elsewhere                                                                                                                                                                                                                                                                                                                                                         |"
                             },
                             {
                               "br": true
@@ -2712,18 +2724,6 @@
                             },
                             {
                               "br": true
-                            },
-                            {
-                              "text": "    \"text\": { \"h2\": \"section\", \"p\": \"body\" }"
-                            },
-                            {
-                              "br": true
-                            },
-                            {
-                              "text": "  }"
-                            },
-                            {
-                              "br": true
                             }
                           ]
                         },
@@ -2748,6 +2748,18 @@
                         "props": {
                           "level": "code",
                           "runs": [
+                            {
+                              "text": "    \"text\": { \"h2\": \"section\", \"p\": \"body\" }"
+                            },
+                            {
+                              "br": true
+                            },
+                            {
+                              "text": "  }"
+                            },
+                            {
+                              "br": true
+                            },
                             {
                               "text": "}"
                             }
@@ -2844,7 +2856,7 @@
                             "kind": "column",
                             "slot": {
                               "basis": {
-                                "n": 61,
+                                "n": 62,
                                 "unit": "%"
                               }
                             },
@@ -2880,7 +2892,7 @@
                             "kind": "column",
                             "slot": {
                               "basis": {
-                                "n": 26,
+                                "n": 25,
                                 "unit": "%"
                               }
                             },
@@ -3008,7 +3020,7 @@
                             "kind": "column",
                             "slot": {
                               "basis": {
-                                "n": 61,
+                                "n": 62,
                                 "unit": "%"
                               }
                             },
@@ -3079,7 +3091,7 @@
                             "kind": "column",
                             "slot": {
                               "basis": {
-                                "n": 26,
+                                "n": 25,
                                 "unit": "%"
                               }
                             },
@@ -3239,7 +3251,7 @@
                             "kind": "column",
                             "slot": {
                               "basis": {
-                                "n": 61,
+                                "n": 62,
                                 "unit": "%"
                               }
                             },
@@ -3290,7 +3302,18 @@
                                       }
                                     },
                                     {
-                                      "text": " gets the title of the fence"
+                                      "text": " gets the title of the fence. A button in it with "
+                                    },
+                                    {
+                                      "text": "{ \"copy\": \"<id of the box with the slot>\" }",
+                                      "style": {
+                                        "font": "sys:mono",
+                                        "size": 14,
+                                        "bg": "#33322E"
+                                      }
+                                    },
+                                    {
+                                      "text": " copies the code"
                                     }
                                   ]
                                 },
@@ -3310,7 +3333,7 @@
                             "kind": "column",
                             "slot": {
                               "basis": {
-                                "n": 26,
+                                "n": 25,
                                 "unit": "%"
                               }
                             },
@@ -3461,7 +3484,7 @@
                             "kind": "column",
                             "slot": {
                               "basis": {
-                                "n": 61,
+                                "n": 62,
                                 "unit": "%"
                               }
                             },
@@ -3604,7 +3627,7 @@
                             "kind": "column",
                             "slot": {
                               "basis": {
-                                "n": 26,
+                                "n": 25,
                                 "unit": "%"
                               }
                             },
@@ -3755,7 +3778,7 @@
                             "kind": "column",
                             "slot": {
                               "basis": {
-                                "n": 61,
+                                "n": 62,
                                 "unit": "%"
                               }
                             },
@@ -3838,7 +3861,7 @@
                             "kind": "column",
                             "slot": {
                               "basis": {
-                                "n": 26,
+                                "n": 25,
                                 "unit": "%"
                               }
                             },
@@ -3989,7 +4012,7 @@
                             "kind": "column",
                             "slot": {
                               "basis": {
-                                "n": 61,
+                                "n": 62,
                                 "unit": "%"
                               }
                             },
@@ -4120,7 +4143,7 @@
                             "kind": "column",
                             "slot": {
                               "basis": {
-                                "n": 26,
+                                "n": 25,
                                 "unit": "%"
                               }
                             },
@@ -4282,7 +4305,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "Refused, with the file and the line: HTML, comments included (⁠"
+                          "text": "Refused, with the file and the line: HTML (⁠"
                         },
                         {
                           "text": "HTML is not read in a Markdown page: \"<details>\". Use a culm block for it.",
@@ -4293,7 +4316,43 @@
                           }
                         },
                         {
-                          "text": "⁠), a link to a "
+                          "text": "⁠), a comment with no end, words on the line where a comment of its own ends, a "
+                        },
+                        {
+                          "text": "{#Address}",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " or "
+                        },
+                        {
+                          "text": "{#two words}",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " at the end of a heading that no heading can have (⁠"
+                        },
+                        {
+                          "text": "\\{#two words}",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " is words), a link to a "
                         },
                         {
                           "text": ".md",
@@ -10792,7 +10851,55 @@
                           }
                         },
                         {
-                          "text": " in the output. Of "
+                          "text": " in the output, but for a file or folder whose name starts with a dot (⁠"
+                        },
+                        {
+                          "text": ".DS_Store",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": ".env",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠) and "
+                        },
+                        {
+                          "text": "assets/gen/<name>.json",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, which holds the prompt of a generated picture; "
+                        },
+                        {
+                          "text": "culm dev",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " does not serve these either. Of "
                         },
                         {
                           "text": "fonts/",
@@ -11009,7 +11116,23 @@
                         },
                         {
                           "text": "⁠, "
-                        },
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pzn9n"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
                         {
                           "text": "culm check",
                           "style": {
@@ -11057,23 +11180,7 @@
                         },
                         {
                           "text": " hashes the same files as "
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "pzn9n"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
+                        },
                         {
                           "text": "culm build",
                           "style": {
@@ -11313,7 +11420,23 @@
                         },
                         {
                           "text": "⁠). A name with no such file is a problem at the node on every file system (⁠"
-                        },
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pzn9o"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
                         {
                           "text": "INVALID_NODE",
                           "style": {
@@ -11361,23 +11484,7 @@
                         },
                         {
                           "text": " finding in "
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "pzn9o"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
+                        },
                         {
                           "text": "culm check",
                           "style": {
@@ -11616,7 +11723,23 @@
                         },
                         {
                           "text": " and "
-                        },
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pzn9p"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
                         {
                           "text": "thai",
                           "style": {
@@ -11664,23 +11787,7 @@
                         },
                         {
                           "text": " carries the stylesheet's "
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "pzn9p"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
+                        },
                         {
                           "text": "unicode-range",
                           "style": {
@@ -11919,7 +12026,23 @@
                         },
                         {
                           "text": "⁠) is dropped (a write holds "
-                        },
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pzn9q"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
                         {
                           "text": "fonts/.lock-<slug>",
                           "style": {
@@ -11967,23 +12090,7 @@
                         },
                         {
                           "text": "⁠, which the page now serves alone). The fetch runs before the commit, so a write refused after it can leave the files it added: faces the family really has, which the next build serves when the site already uses that family. A subset the family lacks is not an error: if the "
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "pzn9q"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
+                        },
                         {
                           "text": "fonts",
                           "style": {
@@ -12223,7 +12330,23 @@
                         },
                         {
                           "text": "⁠) is not fetched: you put its file (⁠"
-                        },
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "pzn9r"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
                         {
                           "text": "fonts/inter.woff2",
                           "style": {
@@ -12271,23 +12394,7 @@
                         },
                         {
                           "text": " and "
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 16,
-                        "lineHeight": 1.7,
-                        "color": "#E9E3CB"
-                      }
-                    },
-                    "id": "pzn9r"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
+                        },
                         {
                           "text": "culm dev",
                           "style": {

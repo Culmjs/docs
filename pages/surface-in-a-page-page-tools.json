@@ -1497,9 +1497,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Turning tools on",
+                              "text": "What validation refuses",
                               "link": {
-                                "page": "/actions-turning-tools-on"
+                                "page": "/actions-what-validation-refuses"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -3959,7 +3959,7 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠, 3,984 bytes, with a ceiling of its own of 4,000, only on a page that offers the act. It counts in "
+                                  "text": "⁠, 3,994 bytes, with a ceiling of its own of 4,000, only on a page that offers the act. It counts in "
                                 },
                                 {
                                   "text": "scriptBytes.tool",
@@ -3983,7 +3983,19 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠. Every browser runs it, as the page does not know which has an agent: on a surface of 134 elements with 60 buttons in rows it took 4.5 ms at each change."
+                                  "text": "⁠. In a browser without "
+                                },
+                                {
+                                  "text": "document.modelContext",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " it does nothing. In one that has it, on a surface of 134 elements with 60 buttons in rows it took 4.5 ms at each change."
                                 }
                               ]
                             },
@@ -4032,7 +4044,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "The module is 29,482 bytes (11,828 with Brotli). It counts as "
+                          "text": "The module is 29,991 bytes (12,065 with Brotli). It counts as "
                         },
                         {
                           "text": "scriptBytes.surface",

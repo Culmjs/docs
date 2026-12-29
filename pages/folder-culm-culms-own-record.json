@@ -1500,9 +1500,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Turning tools on",
+                              "text": "What validation refuses",
                               "link": {
-                                "page": "/actions-turning-tools-on"
+                                "page": "/actions-what-validation-refuses"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -2513,7 +2513,7 @@
                               "br": true
                             },
                             {
-                              "text": "  replaced/           copies of data and drawings an agent wrote over: <path>.<sha256>"
+                              "text": "  replaced/           copies of files an agent or a render wrote over: <path>.<sha256>; <path>.drawn is the hash of the last render"
                             },
                             {
                               "br": true
@@ -2772,7 +2772,16 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠; copy it back to restore it. These copies are not pruned, git ignores them with the rest of "
+                                  "text": "⁠; copy it back to restore it. So it is when a "
+                                },
+                                {
+                                  "text": "render",
+                                  "link": {
+                                    "page": "/mcp-server-full-editing-api-full"
+                                  }
+                                },
+                                {
+                                  "text": " replaces a file. These copies are not pruned, git ignores them with the rest of "
                                 },
                                 {
                                   "text": ".culm/",
@@ -3071,7 +3080,55 @@
                                   }
                                 },
                                 {
-                                  "text": " is deleted, and each file in a journal is restored from the head revision's blobs while it still holds what the batch wrote; a file saved since is kept, unless the save holds exactly the bytes the batch planned for it, which recovery cannot tell from the batch's own write. A journal that is not JSON or does not list a "
+                                  "text": " is deleted, and each file in a journal is restored from the head revision's blobs while it still holds what the batch wrote; a file saved since is kept, unless the save holds exactly the bytes the batch planned for it, which recovery cannot tell from the batch's own write. "
+                                },
+                                {
+                                  "text": "culm.json",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " is put back only when it differs from the revision in nothing but "
+                                },
+                                {
+                                  "text": "limits.css",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " and "
+                                },
+                                {
+                                  "text": "favicon",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, the two settings a write changes; recovery never brings back a plug-in, a trusted package or what agents may do, since "
+                                },
+                                {
+                                  "text": ".culm/",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " may have come with the folder. A journal that is not JSON or does not list a "
                                 },
                                 {
                                   "text": "paths",
@@ -5157,7 +5214,19 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "A change to a plug-in's own code is not picked up by "
+                          "text": "A change to the code of an installed plug-in, one that "
+                        },
+                        {
+                          "text": "culm.json",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " names, is not picked up by "
                         },
                         {
                           "text": "culm dev",
@@ -5169,7 +5238,22 @@
                           }
                         },
                         {
-                          "text": "⁠: Node caches an imported module, so restart the server."
+                          "text": "⁠: Node caches an imported module, so restart the server. A plug-in given with "
+                        },
+                        {
+                          "text": "--plugin",
+                          "link": {
+                            "page": "/folder-commands"
+                          },
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " is loaded again on each save."
                         }
                       ]
                     },

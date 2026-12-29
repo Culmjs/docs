@@ -1497,9 +1497,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Turning tools on",
+                              "text": "What validation refuses",
                               "link": {
-                                "page": "/actions-turning-tools-on"
+                                "page": "/actions-what-validation-refuses"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -5245,7 +5245,43 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "A patch must come from the product's own code, over its own transport."
+                          "text": "A patch must come from the product's own code, over its own transport. A model never writes one: it writes operations, and the compiler writes the CSS, the fonts and the settings of a patch. The mount still refuses a tag, an attribute, an address or a font rule the compiler does not write, and a style rule for the element of the surface (⁠"
+                        },
+                        {
+                          "text": ":host",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, or any "
+                        },
+                        {
+                          "text": "@scope",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠), so that a wrong patch stays in its box. It does not judge the rest: such a patch can load a picture or a font from any "
+                        },
+                        {
+                          "text": "https",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " address the page's policy allows, name a font as one of the page's own, and give an island the page draws any settings."
                         }
                       ]
                     },

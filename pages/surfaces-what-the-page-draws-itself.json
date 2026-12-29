@@ -1497,9 +1497,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Turning tools on",
+                              "text": "What validation refuses",
                               "link": {
-                                "page": "/actions-turning-tools-on"
+                                "page": "/actions-what-validation-refuses"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -3028,7 +3028,19 @@
                           }
                         },
                         {
-                          "text": "⁠, and a page of a site cannot hold it."
+                          "text": "⁠, and a page of a site cannot hold it. No text of "
+                        },
+                        {
+                          "text": "describeSurface",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " names the islands: give the model the example of yours in your own prompt."
                         }
                       ]
                     },
@@ -3080,10 +3092,34 @@
                           }
                         },
                         {
-                          "text": " listener, or, without one, the function runs again after its clean-up. The clean-up also runs when the island goes and on "
+                          "text": " listener, or, without one, the function runs again after its clean-up. The clean-up also runs when the island goes, before another surface is drawn in the same view, whose island is a new one, and on "
                         },
                         {
                           "text": "destroy",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠. A patch sent from a clean-up is not drawn: "
+                        },
+                        {
+                          "text": "view.patch",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " returns "
+                        },
+                        {
+                          "text": "false",
                           "style": {
                             "font": "sys:mono",
                             "size": 14,

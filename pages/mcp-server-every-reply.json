@@ -1500,9 +1500,9 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Turning tools on",
+                              "text": "What validation refuses",
                               "link": {
-                                "page": "/actions-turning-tools-on"
+                                "page": "/actions-what-validation-refuses"
                               },
                               "style": {
                                 "color": "#ADA897",
@@ -5695,7 +5695,7 @@
                           }
                         },
                         {
-                          "text": " sets the site name (listed in the compact "
+                          "text": " sets the site name (in the compact "
                         },
                         {
                           "text": "write",
@@ -5707,7 +5707,19 @@
                           }
                         },
                         {
-                          "text": " only). "
+                          "text": " and in "
+                        },
+                        {
+                          "text": "--sections",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠). "
                         },
                         {
                           "text": "limits {css}",
@@ -5738,18 +5750,6 @@
                             "bg": "#33322E",
                             "nowrap": true
                           }
-                        },
-                        {
-                          "text": " (listed in the compact "
-                        },
-                        {
-                          "text": "write",
-                          "style": {
-                            "font": "sys:mono",
-                            "size": 14,
-                            "bg": "#33322E",
-                            "nowrap": true
-                          }
                         }
                       ]
                     },
@@ -5768,7 +5768,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": " of a folder server only; see The "
+                          "text": " (on a folder server; see The "
                         },
                         {
                           "text": "limits",
@@ -5931,7 +5931,91 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "One write edits one page: a "
+                          "text": "One write edits one page: "
+                        },
+                        {
+                          "text": "page",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, or "
+                        },
+                        {
+                          "text": "home",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " when the write names none. "
+                        },
+                        {
+                          "text": "addPage",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " does not choose it, so an "
+                        },
+                        {
+                          "text": "insert",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " after an "
+                        },
+                        {
+                          "text": "addPage",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " in a write with no "
+                        },
+                        {
+                          "text": "page",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " goes to the home page, and a "
+                        },
+                        {
+                          "text": "warning",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " says so. A "
                         },
                         {
                           "text": "header.*",

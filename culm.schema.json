@@ -988,6 +988,11 @@
           },
           {
             "required": [
+              "forms"
+            ]
+          },
+          {
+            "required": [
               "analytics"
             ]
           },
@@ -1351,6 +1356,11 @@
         {
           "required": [
             "favicon"
+          ]
+        },
+        {
+          "required": [
+            "forms"
           ]
         },
         {
@@ -1724,6 +1734,9 @@
     "island": {
       "type": "object",
       "properties": {
+        "$schema": {
+          "type": "string"
+        },
         "module": {
           "description": "A surface in the page, in place of a module in islands/<name>.js; it takes one source and no budget.",
           "const": "@culmjs/surface/page"
@@ -31257,10 +31270,12 @@
                 "javascript",
                 "typescript",
                 "json",
+                "jsonc",
                 "html",
                 "xml",
                 "svg",
                 "css",
+                "scss",
                 "sh",
                 "bash",
                 "shell",
@@ -31271,9 +31286,23 @@
                 "rust",
                 "rs",
                 "java",
+                "kotlin",
+                "swift",
+                "c",
+                "cpp",
+                "csharp",
+                "php",
+                "ruby",
                 "sql",
+                "graphql",
                 "yaml",
                 "yml",
+                "toml",
+                "hcl",
+                "dockerfile",
+                "http",
+                "md",
+                "markdown",
                 "diff"
               ]
             },
@@ -31820,10 +31849,12 @@
             "javascript",
             "typescript",
             "json",
+            "jsonc",
             "html",
             "xml",
             "svg",
             "css",
+            "scss",
             "sh",
             "bash",
             "shell",
@@ -31834,9 +31865,23 @@
             "rust",
             "rs",
             "java",
+            "kotlin",
+            "swift",
+            "c",
+            "cpp",
+            "csharp",
+            "php",
+            "ruby",
             "sql",
+            "graphql",
             "yaml",
             "yml",
+            "toml",
+            "hcl",
+            "dockerfile",
+            "http",
+            "md",
+            "markdown",
             "diff"
           ]
         },
