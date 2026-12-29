@@ -3386,7 +3386,7 @@
                                           "text": "⁠, "
                                         },
                                         {
-                                          "text": "filter.brightness",
+                                          "text": "filter.contrast",
                                           "style": {
                                             "font": "sys:mono",
                                             "size": 14,
@@ -3398,7 +3398,7 @@
                                           "text": "⁠, "
                                         },
                                         {
-                                          "text": "filter.contrast",
+                                          "text": "filter.brightness",
                                           "style": {
                                             "font": "sys:mono",
                                             "size": 14,
@@ -3407,7 +3407,7 @@
                                           }
                                         },
                                         {
-                                          "text": "⁠, and the alpha of "
+                                          "text": " (up to 1.5), and the alpha of "
                                         },
                                         {
                                           "text": "color",
@@ -3431,7 +3431,19 @@
                                           }
                                         },
                                         {
-                                          "text": " and, for a value that is a link, "
+                                          "text": "⁠, the "
+                                        },
+                                        {
+                                          "text": "textStroke",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": " of hollow letters and, for a value that is a link, "
                                         },
                                         {
                                           "text": "links.color",
@@ -3533,7 +3545,43 @@
                                           }
                                         },
                                         {
-                                          "text": "⁠."
+                                          "text": "⁠, no "
+                                        },
+                                        {
+                                          "text": "blend",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": " (black words with "
+                                        },
+                                        {
+                                          "text": "screen",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": " on white are gone) and no "
+                                        },
+                                        {
+                                          "text": "animate: \"spin\"",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": "⁠;"
                                         }
                                       ]
                                     },
@@ -3548,6 +3596,199 @@
                                   }
                                 ],
                                 "id": "p1dn3l"
+                              },
+                              {
+                                "kind": "column",
+                                "style": {
+                                  "base": {
+                                    "gap": 12
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "Room of 80 px or more",
+                                          "style": {
+                                            "weight": 700,
+                                            "color": "#FFF9DF"
+                                          }
+                                        },
+                                        {
+                                          "text": " for the text, in the page (which cuts what stands out at its side) and in each block around the text with "
+                                        },
+                                        {
+                                          "text": "overflow: \"clip\"",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": "⁠. It is worked out from the page down to the text: every "
+                                        },
+                                        {
+                                          "text": "width",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": "⁠, "
+                                        },
+                                        {
+                                          "text": "maxWidth",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": "⁠, side "
+                                        },
+                                        {
+                                          "text": "margin",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": " and side "
+                                        },
+                                        {
+                                          "text": "padding",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": " on the way, percentages of percentages too, and the "
+                                        },
+                                        {
+                                          "text": "columns",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": " of a grid. It has to hold in the narrowest window of each width layer; for "
+                                        },
+                                        {
+                                          "text": "phone",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": " that is 360 px. An "
+                                        },
+                                        {
+                                          "text": "atWidth",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": " counts from a window as wide as its "
+                                        },
+                                        {
+                                          "text": "min",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": "⁠. So two blocks inside each other with 200 px of "
+                                        },
+                                        {
+                                          "text": "padding",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": " at the left are refused, unless "
+                                        },
+                                        {
+                                          "text": "phone",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": " takes less. In a row, and in a grid column of "
+                                        },
+                                        {
+                                          "text": "fr",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": " or "
+                                        },
+                                        {
+                                          "text": "fit",
+                                          "style": {
+                                            "font": "sys:mono",
+                                            "size": 14,
+                                            "bg": "#33322E",
+                                            "nowrap": true
+                                          }
+                                        },
+                                        {
+                                          "text": "⁠, the text counts as having all the room there is. A form, or a side bar round it, that shuts to a width of 0 is fine, as that hides the button too; a bar that shuts to 64 px is not, as its button can still be pressed. The problem names the block and the style that take the most room."
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 16,
+                                        "lineHeight": 1.7,
+                                        "color": "#E9E3CB"
+                                      }
+                                    },
+                                    "id": "p1dn3o"
+                                  }
+                                ],
+                                "id": "p1dn3n"
                               }
                             ],
                             "id": "p1dn3e"
@@ -3593,7 +3834,7 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn3n"
+                            "id": "p1dn3p"
                           },
                           {
                             "kind": "text",
@@ -3612,7 +3853,7 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn3o"
+                            "id": "p1dn3q"
                           },
                           {
                             "kind": "text",
@@ -3655,7 +3896,7 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn3p"
+                            "id": "p1dn3r"
                           }
                         ],
                         "id": "p1dn3c"
@@ -3752,10 +3993,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn3r"
+                            "id": "p1dn3t"
                           }
                         ],
-                        "id": "p1dn3q"
+                        "id": "p1dn3s"
                       },
                       {
                         "kind": "column",
@@ -3840,10 +4081,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn3t"
+                            "id": "p1dn3v"
                           }
                         ],
-                        "id": "p1dn3s"
+                        "id": "p1dn3u"
                       },
                       {
                         "kind": "column",
@@ -3890,7 +4131,55 @@
                                   }
                                 },
                                 {
-                                  "text": " of its own is fine in a card that clips, as the control holds its words; not on a checkbox, a switch or a radio, whose words run out of the box. In a step, also the first, it is not: the value can change while the visitor is at another step. Then put the field outside the steps, or add a text with the value there. So an edit form in steps that is filled from a loaded record shows the values in texts."
+                                  "text": " of its own is fine in a card that clips, as the control holds its words, but the field and its own "
+                                },
+                                {
+                                  "text": "input.width",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " need room as well: 64 px for a field that is typed in, such as a quantity or a short code, and 80 px for a "
+                                },
+                                {
+                                  "text": "select",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " or a "
+                                },
+                                {
+                                  "text": "date",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠. Side "
+                                },
+                                {
+                                  "text": "padding",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " of its own counts from 32 px on, left and right together. A low height is not fine on a checkbox, a switch or a radio, whose words run out of the box. In a step, also the first, it is not: the value can change while the visitor is at another step. Then put the field outside the steps, or add a text with the value there. So an edit form in steps that is filled from a loaded record shows the values in texts."
                                 }
                               ]
                             },
@@ -3901,10 +4190,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn3v"
+                            "id": "p1dn3x"
                           }
                         ],
-                        "id": "p1dn3u"
+                        "id": "p1dn3w"
                       },
                       {
                         "kind": "column",
@@ -3938,10 +4227,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn3x"
+                            "id": "p1dn3z"
                           }
                         ],
-                        "id": "p1dn3w"
+                        "id": "p1dn3y"
                       },
                       {
                         "kind": "column",
@@ -3975,10 +4264,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn3z"
+                            "id": "p1dn41"
                           }
                         ],
-                        "id": "p1dn3y"
+                        "id": "p1dn40"
                       },
                       {
                         "kind": "column",
@@ -4090,10 +4379,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn41"
+                            "id": "p1dn43"
                           }
                         ],
-                        "id": "p1dn40"
+                        "id": "p1dn42"
                       },
                       {
                         "kind": "column",
@@ -4163,10 +4452,107 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn43"
+                            "id": "p1dn45"
                           }
                         ],
-                        "id": "p1dn42"
+                        "id": "p1dn44"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Refused, though it may show:",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF"
+                                  }
+                                },
+                                {
+                                  "text": " a value of one or two digits in a badge or a column with "
+                                },
+                                {
+                                  "text": "overflow: \"clip\"",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " below 80 px; a large side "
+                                },
+                                {
+                                  "text": "padding",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " or "
+                                },
+                                {
+                                  "text": "margin",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " in a state that "
+                                },
+                                {
+                                  "text": "phone",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " takes back, on a form that is "
+                                },
+                                {
+                                  "text": "hidden",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " in narrow windows, or inside a block that scrolls sideways. Give the text its room, or show the value in a second text."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p1dn47"
+                          }
+                        ],
+                        "id": "p1dn46"
                       },
                       {
                         "kind": "column",
@@ -4189,10 +4575,10 @@
                                   }
                                 },
                                 {
-                                  "text": " a text scrolled out of a dialog, or tiny; one that is hard to read by a colour from the form or above it, by low contrast, a strong "
+                                  "text": " a value too long for the room above, such as a long word in a "
                                 },
                                 {
-                                  "text": "brightness",
+                                  "text": "select",
                                   "style": {
                                     "font": "sys:mono",
                                     "size": 14,
@@ -4201,10 +4587,10 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠, a "
+                                  "text": " or a whole date in a field of 80 px; side room in percent on a block with a "
                                 },
                                 {
-                                  "text": "blend",
+                                  "text": "maxWidth",
                                   "style": {
                                     "font": "sys:mono",
                                     "size": 14,
@@ -4213,7 +4599,7 @@
                                   }
                                 },
                                 {
-                                  "text": " or a stroke; a value in a text with "
+                                  "text": "⁠, which grows with the window while the block does not, so a very wide window can leave the value no room (give it in px); a text scrolled out of a dialog, or tiny; one that is hard to read by a colour from the form or above it, by low contrast, or by a stroke in the colour behind it; a value in a text with "
                                 },
                                 {
                                   "text": "fitWidth",
@@ -4309,10 +4695,10 @@
                                   }
                                 },
                                 {
-                                  "text": " or a large "
+                                  "text": "⁠, or that has no room because of a "
                                 },
                                 {
-                                  "text": "margin",
+                                  "text": "slot",
                                   "style": {
                                     "font": "sys:mono",
                                     "size": 14,
@@ -4321,7 +4707,43 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠; one motion that fades both a block and the words in it; an entrance with a long delay, which hides the text for that time while the button may show, so keep it short; an empty value, which shows as nothing (put a word before it, such as \"Train: \"); and a value that changes just before the press."
+                                  "text": "⁠, its neighbours in a row, or a column whose place in the grid the build cannot tell (⁠"
+                                },
+                                {
+                                  "text": "areas",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, or a block before it that spans rows or may be left out); a "
+                                },
+                                {
+                                  "text": "width",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " or "
+                                },
+                                {
+                                  "text": "minWidth",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " wider than the window, with the words at its end; one motion that fades both a block and the words in it; an entrance with a long delay, which hides the text for that time while the button may show, so keep it short; an empty value, which shows as nothing (put a word before it, such as \"Train: \"); and a value that changes just before the press."
                                 }
                               ]
                             },
@@ -4332,10 +4754,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn45"
+                            "id": "p1dn49"
                           }
                         ],
-                        "id": "p1dn44"
+                        "id": "p1dn48"
                       },
                       {
                         "kind": "column",
@@ -4399,10 +4821,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn47"
+                            "id": "p1dn4b"
                           }
                         ],
-                        "id": "p1dn46"
+                        "id": "p1dn4a"
                       },
                       {
                         "kind": "column",
@@ -4433,10 +4855,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn49"
+                            "id": "p1dn4d"
                           }
                         ],
-                        "id": "p1dn48"
+                        "id": "p1dn4c"
                       }
                     ],
                     "id": "p1dn34"
@@ -4463,7 +4885,7 @@
                         "size": 30
                       }
                     },
-                    "id": "p1dn4a"
+                    "id": "p1dn4e"
                   },
                   {
                     "kind": "text",
@@ -4518,7 +4940,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1dn4b"
+                    "id": "p1dn4f"
                   },
                   {
                     "kind": "box",
@@ -4705,7 +5127,7 @@
                             ]
                           }
                         },
-                        "id": "p1dn4d"
+                        "id": "p1dn4h"
                       },
                       {
                         "kind": "text",
@@ -4761,10 +5183,10 @@
                             ]
                           }
                         },
-                        "id": "p1dn4e"
+                        "id": "p1dn4i"
                       }
                     ],
-                    "id": "p1dn4c"
+                    "id": "p1dn4g"
                   },
                   {
                     "kind": "list",
@@ -5059,10 +5481,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn4h"
+                            "id": "p1dn4l"
                           }
                         ],
-                        "id": "p1dn4g"
+                        "id": "p1dn4k"
                       },
                       {
                         "kind": "column",
@@ -5125,10 +5547,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn4j"
+                            "id": "p1dn4n"
                           }
                         ],
-                        "id": "p1dn4i"
+                        "id": "p1dn4m"
                       },
                       {
                         "kind": "column",
@@ -5155,10 +5577,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn4l"
+                            "id": "p1dn4p"
                           }
                         ],
-                        "id": "p1dn4k"
+                        "id": "p1dn4o"
                       },
                       {
                         "kind": "column",
@@ -5233,10 +5655,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn4n"
+                            "id": "p1dn4r"
                           }
                         ],
-                        "id": "p1dn4m"
+                        "id": "p1dn4q"
                       },
                       {
                         "kind": "column",
@@ -5275,10 +5697,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn4p"
+                            "id": "p1dn4t"
                           }
                         ],
-                        "id": "p1dn4o"
+                        "id": "p1dn4s"
                       },
                       {
                         "kind": "column",
@@ -5341,10 +5763,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn4r"
+                            "id": "p1dn4v"
                           }
                         ],
-                        "id": "p1dn4q"
+                        "id": "p1dn4u"
                       },
                       {
                         "kind": "column",
@@ -5383,13 +5805,13 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "p1dn4t"
+                            "id": "p1dn4x"
                           }
                         ],
-                        "id": "p1dn4s"
+                        "id": "p1dn4w"
                       }
                     ],
-                    "id": "p1dn4f"
+                    "id": "p1dn4j"
                   },
                   {
                     "kind": "text",
@@ -5416,7 +5838,7 @@
                         "size": 30
                       }
                     },
-                    "id": "p1dn4u"
+                    "id": "p1dn4y"
                   },
                   {
                     "kind": "box",
@@ -5546,10 +5968,10 @@
                             ]
                           }
                         },
-                        "id": "p1dn4w"
+                        "id": "p1dn50"
                       }
                     ],
-                    "id": "p1dn4v"
+                    "id": "p1dn4z"
                   },
                   {
                     "kind": "text",
@@ -5580,7 +6002,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1dn4x"
+                    "id": "p1dn51"
                   },
                   {
                     "kind": "box",
@@ -5626,10 +6048,10 @@
                             ]
                           }
                         },
-                        "id": "p1dn4z"
+                        "id": "p1dn53"
                       }
                     ],
-                    "id": "p1dn4y"
+                    "id": "p1dn52"
                   },
                   {
                     "kind": "text",
@@ -5700,7 +6122,7 @@
                         "color": "#E9E3CB"
                       }
                     },
-                    "id": "p1dn50"
+                    "id": "p1dn54"
                   },
                   {
                     "kind": "row",
@@ -5747,7 +6169,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1dn53"
+                            "id": "p1dn57"
                           },
                           {
                             "kind": "text",
@@ -5771,10 +6193,10 @@
                                 "size": 17
                               }
                             },
-                            "id": "p1dn54"
+                            "id": "p1dn58"
                           }
                         ],
-                        "id": "p1dn52"
+                        "id": "p1dn56"
                       },
                       {
                         "kind": "column",
@@ -5800,7 +6222,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1dn56"
+                            "id": "p1dn5a"
                           },
                           {
                             "kind": "text",
@@ -5824,13 +6246,13 @@
                                 "size": 17
                               }
                             },
-                            "id": "p1dn57"
+                            "id": "p1dn5b"
                           }
                         ],
-                        "id": "p1dn55"
+                        "id": "p1dn59"
                       }
                     ],
-                    "id": "p1dn51"
+                    "id": "p1dn55"
                   },
                   {
                     "kind": "text",
@@ -5853,7 +6275,7 @@
                         "size": 13
                       }
                     },
-                    "id": "p1dn58"
+                    "id": "p1dn5c"
                   }
                 ],
                 "id": "p1dn2y"

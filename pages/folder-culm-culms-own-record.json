@@ -2525,7 +2525,7 @@
                               "br": true
                             },
                             {
-                              "text": "  journal.json        present while a batch is being written, and left when its file is damaged"
+                              "text": "  journal.json        present while a batch is being written, and left when it is damaged or not of your account"
                             },
                             {
                               "br": true
@@ -3164,10 +3164,20 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠) is kept as damaged and reported so the person can inspect the files. A journal written by 0.0.1-beta.3 holds no such record, so recovery from it still puts back every file it names but "
+                                  "text": "⁠) is kept as damaged and reported so the person can inspect the files. "
                                 },
                                 {
-                                  "text": "culm.json",
+                                  "text": "Only a journal of your own account is acted on",
+                                  "style": {
+                                    "weight": 700,
+                                    "color": "#FFF9DF"
+                                  }
+                                },
+                                {
+                                  "text": ": it is signed with the key in "
+                                },
+                                {
+                                  "text": "~/.cache/culm/pages.key",
                                   "style": {
                                     "font": "sys:mono",
                                     "size": 14,
@@ -3176,7 +3186,91 @@
                                   }
                                 },
                                 {
-                                  "text": "⁠, a save since included. The other way round, 0.0.1-beta.3 never puts "
+                                  "text": "⁠, outside the project. One with no such signature (it came with the folder, is of an older Culm, or was written where that file cannot be) changes nothing: while files differ from what it would put back, every read of the history and every write is refused with their names, until you have looked at them and deleted "
+                                },
+                                {
+                                  "text": ".culm/journal.json",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠. So it is when a path in a journal is no plain file now. If the write was yours, a "
+                                },
+                                {
+                                  "text": "restore",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " of the revision the message names then brings back what was there before it. When the half-written files do not load, "
+                                },
+                                {
+                                  "text": "restore",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " is refused too: "
+                                },
+                                {
+                                  "text": ".culm/revisions/<n>.json",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " gives each file the name of its text in "
+                                },
+                                {
+                                  "text": ".culm/blobs/",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠; copy it back by hand. The signature is not bound to a folder or a revision, so recovery from an old journal of yours, put back later, can return a file to what it held then, but only one that holds exactly the bytes that write gave it. "
+                                },
+                                {
+                                  "text": "culm build",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " and "
+                                },
+                                {
+                                  "text": "culm check",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " read the files as they are. The other way round, 0.0.1-beta.3 never puts "
                                 },
                                 {
                                   "text": "culm.json",

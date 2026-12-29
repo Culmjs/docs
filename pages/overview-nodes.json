@@ -18989,7 +18989,7 @@
                                                   }
                                                 },
                                                 {
-                                                  "text": " A words or letters split (more often under "
+                                                  "text": " A words or letters split may be refused when a punctuation mark after a word would end a line; it depends on the width. A text with "
                                                 },
                                                 {
                                                   "text": "balance",
@@ -19001,7 +19001,7 @@
                                                   }
                                                 },
                                                 {
-                                                  "text": "⁠) may be refused when a punctuation mark after a word would end a line; it depends on the width."
+                                                  "text": " keeps the lines it was measured with, and is measured again when its width changes. In WebKit (Safari) some balanced headings with words of two sizes stay still: 6 of the 54 measured, all with 24 px words in a 48 px heading."
                                                 }
                                               ]
                                             },
@@ -19016,6 +19016,91 @@
                                           }
                                         ],
                                         "id": "phncx"
+                                      },
+                                      {
+                                        "kind": "column",
+                                        "style": {
+                                          "base": {
+                                            "gap": 12
+                                          }
+                                        },
+                                        "children": [
+                                          {
+                                            "kind": "text",
+                                            "props": {
+                                              "level": "p",
+                                              "runs": [
+                                                {
+                                                  "text": "Lines that overlap.",
+                                                  "style": {
+                                                    "weight": 700,
+                                                    "color": "#FFF9DF"
+                                                  }
+                                                },
+                                                {
+                                                  "text": " With a "
+                                                },
+                                                {
+                                                  "text": "lineHeight",
+                                                  "style": {
+                                                    "font": "sys:mono",
+                                                    "size": 14,
+                                                    "bg": "#33322E",
+                                                    "nowrap": true
+                                                  }
+                                                },
+                                                {
+                                                  "text": " of about 1 or less (1.1 in some fonts) the boxes of two lines overlap, and "
+                                                },
+                                                {
+                                                  "text": "lines",
+                                                  "style": {
+                                                    "font": "sys:mono",
+                                                    "size": 14,
+                                                    "bg": "#33322E",
+                                                    "nowrap": true
+                                                  }
+                                                },
+                                                {
+                                                  "text": " moves them together as one. Give the text a "
+                                                },
+                                                {
+                                                  "text": "lineHeight",
+                                                  "style": {
+                                                    "font": "sys:mono",
+                                                    "size": 14,
+                                                    "bg": "#33322E",
+                                                    "nowrap": true
+                                                  }
+                                                },
+                                                {
+                                                  "text": " of 1.2, or use "
+                                                },
+                                                {
+                                                  "text": "words",
+                                                  "style": {
+                                                    "font": "sys:mono",
+                                                    "size": 14,
+                                                    "bg": "#33322E",
+                                                    "nowrap": true
+                                                  }
+                                                },
+                                                {
+                                                  "text": "⁠."
+                                                }
+                                              ]
+                                            },
+                                            "style": {
+                                              "base": {
+                                                "size": 16,
+                                                "lineHeight": 1.7,
+                                                "color": "#E9E3CB"
+                                              }
+                                            },
+                                            "id": "phnd0"
+                                          }
+                                        ],
+                                        "id": "phncz"
                                       }
                                     ],
                                     "id": "phncu"
@@ -19168,10 +19253,10 @@
                                         "color": "#E9E3CB"
                                       }
                                     },
-                                    "id": "phnd0"
+                                    "id": "phnd2"
                                   }
                                 ],
-                                "id": "phncz"
+                                "id": "phnd1"
                               },
                               {
                                 "kind": "column",
@@ -19281,7 +19366,7 @@
                                         "color": "#E9E3CB"
                                       }
                                     },
-                                    "id": "phnd2"
+                                    "id": "phnd4"
                                   },
                                   {
                                     "kind": "list",
@@ -19358,10 +19443,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnd5"
+                                            "id": "phnd7"
                                           }
                                         ],
-                                        "id": "phnd4"
+                                        "id": "phnd6"
                                       },
                                       {
                                         "kind": "column",
@@ -19400,10 +19485,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnd7"
+                                            "id": "phnd9"
                                           }
                                         ],
-                                        "id": "phnd6"
+                                        "id": "phnd8"
                                       },
                                       {
                                         "kind": "column",
@@ -19449,10 +19534,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnd9"
+                                            "id": "phndb"
                                           }
                                         ],
-                                        "id": "phnd8"
+                                        "id": "phnda"
                                       },
                                       {
                                         "kind": "column",
@@ -19491,16 +19576,16 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phndb"
+                                            "id": "phndd"
                                           }
                                         ],
-                                        "id": "phnda"
+                                        "id": "phndc"
                                       }
                                     ],
-                                    "id": "phnd3"
+                                    "id": "phnd5"
                                   }
                                 ],
-                                "id": "phnd1"
+                                "id": "phnd3"
                               }
                             ],
                             "id": "phncj"
@@ -19569,10 +19654,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "phndd"
+                            "id": "phndf"
                           }
                         ],
-                        "id": "phndc"
+                        "id": "phnde"
                       },
                       {
                         "kind": "column",
@@ -19632,10 +19717,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "phndf"
+                            "id": "phndh"
                           }
                         ],
-                        "id": "phnde"
+                        "id": "phndg"
                       },
                       {
                         "kind": "column",
@@ -19686,10 +19771,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "phndh"
+                            "id": "phndj"
                           }
                         ],
-                        "id": "phndg"
+                        "id": "phndi"
                       }
                     ],
                     "id": "phn32"
@@ -19739,7 +19824,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "phndk"
+                            "id": "phndm"
                           },
                           {
                             "kind": "text",
@@ -19763,10 +19848,10 @@
                                 "size": 17
                               }
                             },
-                            "id": "phndl"
+                            "id": "phndn"
                           }
                         ],
-                        "id": "phndj"
+                        "id": "phndl"
                       },
                       {
                         "kind": "column",
@@ -19792,7 +19877,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "phndn"
+                            "id": "phndp"
                           },
                           {
                             "kind": "text",
@@ -19816,13 +19901,13 @@
                                 "size": 17
                               }
                             },
-                            "id": "phndo"
+                            "id": "phndq"
                           }
                         ],
-                        "id": "phndm"
+                        "id": "phndo"
                       }
                     ],
-                    "id": "phndi"
+                    "id": "phndk"
                   },
                   {
                     "kind": "text",
@@ -19845,7 +19930,7 @@
                         "size": 13
                       }
                     },
-                    "id": "phndp"
+                    "id": "phndr"
                   }
                 ],
                 "id": "phn2y"
