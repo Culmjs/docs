@@ -62,7 +62,7 @@ const FILES = [
   ['packages/webmcp/README.md', 'Packages', 'The WebMCP package'],
 ]
 const CHUNK = 14000
-// addresses the site had until 0.0.1-beta.11 (it was last built on 2026-12-12), each with its section: `redirects` leads to the page that has it now
+// addresses the site had until 0.0.1-beta.11, online (built on 2026-12-12) or in the pages of this repository, each with its section: `redirects` leads to the page that has it now
 const OLD = {
   '/generative-ui-describesurface': 'docs/app/generative-ui.md#describesurface',
   '/overview-package-layout': 'docs/overview.md#package-layout',
@@ -70,6 +70,12 @@ const OLD = {
   '/packages-the-lock-file-needs-code-review': 'docs/app/packages.md#the-lock-file-needs-code-review',
   '/surface-package-limits': 'packages/surface/README.md#limits',
   '/surfaces-rows': 'docs/app/surfaces.md#rows',
+  '/actions-what-is-not-prevented': 'docs/app/actions.md#what-is-not-prevented',
+  '/folder-what-is-kept-when-culm-writes': 'docs/folder-sites.md#what-is-kept-when-culm-writes',
+  '/generative-ui-mcp-apps-view': 'docs/app/generative-ui.md#mcp-apps-view',
+  '/overview-guarantees-and-their-limits': 'docs/overview.md#guarantees-and-their-limits',
+  '/packages-what-an-agent-may-do': 'docs/app/packages.md#what-an-agent-may-do',
+  '/surfaces-the-patch': 'docs/app/surfaces.md#the-patch',
 }
 export const redirects = {}
 const SLUG = { 'README.md': '', 'docs/overview.md': 'overview', 'docs/folder-sites.md': 'folder', 'docs/mcp.md': 'mcp-server', 'docs/hosting-mcp.md': 'hosting-mcp', 'docs/gpu/exit.md': 'gpu', 'packages/tools/README.md': 'cli', 'packages/surface/README.md': 'surface-package', 'packages/webmcp/README.md': 'webmcp-package' }
@@ -104,7 +110,8 @@ const sources = () => {
   return pages
 }
 
-const slugOf = (t) => t.replace(/<[^>]+>/g, '').replace(/`/g, '').trim().toLowerCase().replace(/[^\w\- ]/g, '').replaceAll(' ', '-')
+// as GitHub does: a tag is dropped, but `<name>` in code is text
+const slugOf = (t) => t.replace(/(`[^`]*`)|<[^>]+>/g, '$1').replace(/`/g, '').trim().toLowerCase().replace(/[^\w\- ]/g, '').replaceAll(' ', '-')
 const md = new MarkdownIt('commonmark').enable('table')
 
 // ---------------------------------------------------------------- text styles, shared so each compiles to one class
