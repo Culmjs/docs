@@ -76,6 +76,10 @@ const OLD = {
   '/overview-guarantees-and-their-limits': 'docs/overview.md#guarantees-and-their-limits',
   '/packages-what-an-agent-may-do': 'docs/app/packages.md#what-an-agent-may-do',
   '/surfaces-the-patch': 'docs/app/surfaces.md#the-patch',
+  '/actions-turning-tools-on': 'docs/app/actions.md#turning-tools-on',
+  '/live-data-bytes': 'docs/app/live-data.md#bytes',
+  '/surface-package-the-page-policy': 'packages/surface/README.md#the-page-policy',
+  '/surfaces-required-content': 'docs/app/surfaces.md#required-content',
 }
 export const redirects = {}
 const SLUG = { 'README.md': '', 'docs/overview.md': 'overview', 'docs/folder-sites.md': 'folder', 'docs/mcp.md': 'mcp-server', 'docs/hosting-mcp.md': 'hosting-mcp', 'docs/gpu/exit.md': 'gpu', 'packages/tools/README.md': 'cli', 'packages/surface/README.md': 'surface-package', 'packages/webmcp/README.md': 'webmcp-package' }
