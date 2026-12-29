@@ -18982,6 +18982,115 @@
                                               "level": "p",
                                               "runs": [
                                                 {
+                                                  "text": "What a mask cuts.",
+                                                  "style": {
+                                                    "weight": 700,
+                                                    "color": "#FFF9DF"
+                                                  }
+                                                },
+                                                {
+                                                  "text": " With "
+                                                },
+                                                {
+                                                  "text": "mask: true",
+                                                  "style": {
+                                                    "font": "sys:mono",
+                                                    "size": 14,
+                                                    "bg": "#33322E",
+                                                    "nowrap": true
+                                                  }
+                                                },
+                                                {
+                                                  "text": "⁠, a box around each unit cuts off what is outside it while the units wait and move, on tight lines also the foot of a p or g. The boxes stop cutting when the last step of the motion ends, if the text ends in its own place (no "
+                                                },
+                                                {
+                                                  "text": "xPx",
+                                                  "style": {
+                                                    "font": "sys:mono",
+                                                    "size": 14,
+                                                    "bg": "#33322E",
+                                                    "nowrap": true
+                                                  }
+                                                },
+                                                {
+                                                  "text": "⁠, "
+                                                },
+                                                {
+                                                  "text": "xPercent",
+                                                  "style": {
+                                                    "font": "sys:mono",
+                                                    "size": 14,
+                                                    "bg": "#33322E",
+                                                    "nowrap": true
+                                                  }
+                                                },
+                                                {
+                                                  "text": "⁠, "
+                                                },
+                                                {
+                                                  "text": "yPx",
+                                                  "style": {
+                                                    "font": "sys:mono",
+                                                    "size": 14,
+                                                    "bg": "#33322E",
+                                                    "nowrap": true
+                                                  }
+                                                },
+                                                {
+                                                  "text": "⁠, "
+                                                },
+                                                {
+                                                  "text": "yPercent",
+                                                  "style": {
+                                                    "font": "sys:mono",
+                                                    "size": 14,
+                                                    "bg": "#33322E",
+                                                    "nowrap": true
+                                                  }
+                                                },
+                                                {
+                                                  "text": " or "
+                                                },
+                                                {
+                                                  "text": "rotateDeg",
+                                                  "style": {
+                                                    "font": "sys:mono",
+                                                    "size": 14,
+                                                    "bg": "#33322E",
+                                                    "nowrap": true
+                                                  }
+                                                },
+                                                {
+                                                  "text": " left, and a scale of 1). A text that ends elsewhere stays cut until a later step without a mask starts, if there is one. Each box is 0.2 em wider at its end than its letters, so tight letters are not cut on the way, except where a step moves the text sideways; a slanted letter can still lose a little until the end. This room moves nothing, but in a block that scrolls and has less padding than 0.2 em of the text, a text at its edge lets it scroll sideways by the rest."
+                                                }
+                                              ]
+                                            },
+                                            "style": {
+                                              "base": {
+                                                "size": 16,
+                                                "lineHeight": 1.7,
+                                                "color": "#E9E3CB"
+                                              }
+                                            },
+                                            "id": "phncy"
+                                          }
+                                        ],
+                                        "id": "phncx"
+                                      },
+                                      {
+                                        "kind": "column",
+                                        "style": {
+                                          "base": {
+                                            "gap": 12
+                                          }
+                                        },
+                                        "children": [
+                                          {
+                                            "kind": "text",
+                                            "props": {
+                                              "level": "p",
+                                              "runs": [
+                                                {
                                                   "text": "Punctuation at the end of a line.",
                                                   "style": {
                                                     "weight": 700,
@@ -19012,10 +19121,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phncy"
+                                            "id": "phnd0"
                                           }
                                         ],
-                                        "id": "phncx"
+                                        "id": "phncz"
                                       },
                                       {
                                         "kind": "column",
@@ -19097,10 +19206,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnd0"
+                                            "id": "phnd2"
                                           }
                                         ],
-                                        "id": "phncz"
+                                        "id": "phnd1"
                                       }
                                     ],
                                     "id": "phncu"
@@ -19253,10 +19362,10 @@
                                         "color": "#E9E3CB"
                                       }
                                     },
-                                    "id": "phnd2"
+                                    "id": "phnd4"
                                   }
                                 ],
-                                "id": "phnd1"
+                                "id": "phnd3"
                               },
                               {
                                 "kind": "column",
@@ -19366,7 +19475,7 @@
                                         "color": "#E9E3CB"
                                       }
                                     },
-                                    "id": "phnd4"
+                                    "id": "phnd6"
                                   },
                                   {
                                     "kind": "list",
@@ -19443,10 +19552,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnd7"
+                                            "id": "phnd9"
                                           }
                                         ],
-                                        "id": "phnd6"
+                                        "id": "phnd8"
                                       },
                                       {
                                         "kind": "column",
@@ -19474,7 +19583,7 @@
                                                   }
                                                 },
                                                 {
-                                                  "text": "⁠, a unit sits in a clipped box and its lift is cut off."
+                                                  "text": "⁠, the lift is cut off for as long as the mask cuts (see What a mask cuts above)."
                                                 }
                                               ]
                                             },
@@ -19485,10 +19594,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phnd9"
+                                            "id": "phndb"
                                           }
                                         ],
-                                        "id": "phnd8"
+                                        "id": "phnda"
                                       },
                                       {
                                         "kind": "column",
@@ -19534,10 +19643,10 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phndb"
+                                            "id": "phndd"
                                           }
                                         ],
-                                        "id": "phnda"
+                                        "id": "phndc"
                                       },
                                       {
                                         "kind": "column",
@@ -19576,16 +19685,16 @@
                                                 "color": "#E9E3CB"
                                               }
                                             },
-                                            "id": "phndd"
+                                            "id": "phndf"
                                           }
                                         ],
-                                        "id": "phndc"
+                                        "id": "phnde"
                                       }
                                     ],
-                                    "id": "phnd5"
+                                    "id": "phnd7"
                                   }
                                 ],
-                                "id": "phnd3"
+                                "id": "phnd5"
                               }
                             ],
                             "id": "phncj"
@@ -19654,10 +19763,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "phndf"
+                            "id": "phndh"
                           }
                         ],
-                        "id": "phnde"
+                        "id": "phndg"
                       },
                       {
                         "kind": "column",
@@ -19717,10 +19826,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "phndh"
+                            "id": "phndj"
                           }
                         ],
-                        "id": "phndg"
+                        "id": "phndi"
                       },
                       {
                         "kind": "column",
@@ -19771,10 +19880,10 @@
                                 "color": "#E9E3CB"
                               }
                             },
-                            "id": "phndj"
+                            "id": "phndl"
                           }
                         ],
-                        "id": "phndi"
+                        "id": "phndk"
                       }
                     ],
                     "id": "phn32"
@@ -19824,7 +19933,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "phndm"
+                            "id": "phndo"
                           },
                           {
                             "kind": "text",
@@ -19848,10 +19957,10 @@
                                 "size": 17
                               }
                             },
-                            "id": "phndn"
+                            "id": "phndp"
                           }
                         ],
-                        "id": "phndl"
+                        "id": "phndn"
                       },
                       {
                         "kind": "column",
@@ -19877,7 +19986,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "phndp"
+                            "id": "phndr"
                           },
                           {
                             "kind": "text",
@@ -19901,13 +20010,13 @@
                                 "size": 17
                               }
                             },
-                            "id": "phndq"
+                            "id": "phnds"
                           }
                         ],
-                        "id": "phndo"
+                        "id": "phndq"
                       }
                     ],
-                    "id": "phndk"
+                    "id": "phndm"
                   },
                   {
                     "kind": "text",
@@ -19930,7 +20039,7 @@
                         "size": 13
                       }
                     },
-                    "id": "phndr"
+                    "id": "phndt"
                   }
                 ],
                 "id": "phn2y"
