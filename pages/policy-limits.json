@@ -1,0 +1,2967 @@
+{
+  "$schema": "../culm.schema.json",
+  "id": "d10",
+  "title": "Limits · Culm docs",
+  "slug": "/policy-limits",
+  "on": true,
+  "inMenu": false,
+  "inFooter": false,
+  "icon": "",
+  "root": {
+    "kind": "column",
+    "style": {
+      "base": {
+        "width": "fill",
+        "bg": "#262626",
+        "color": "#FFF9DF",
+        "align": "center"
+      }
+    },
+    "children": [
+      {
+        "kind": "column",
+        "slot": {
+          "align": "center"
+        },
+        "style": {
+          "base": {
+            "width": "fill",
+            "maxWidth": {
+              "n": 1200,
+              "unit": "px"
+            },
+            "borderLeft": {
+              "width": 1,
+              "color": "#3F3E39"
+            },
+            "borderRight": {
+              "width": 1,
+              "color": "#3F3E39"
+            }
+          }
+        },
+        "children": [
+          {
+            "kind": "row",
+            "style": {
+              "base": {
+                "width": "fill",
+                "align": "stretch"
+              },
+              "tablet": {
+                "direction": "column"
+              }
+            },
+            "children": [
+              {
+                "kind": "column",
+                "props": {
+                  "as": "aside"
+                },
+                "style": {
+                  "base": {
+                    "width": {
+                      "n": 264,
+                      "unit": "px"
+                    },
+                    "padding": [
+                      40,
+                      28,
+                      48,
+                      40
+                    ],
+                    "gap": 28,
+                    "borderRight": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    }
+                  },
+                  "tablet": {
+                    "width": "fill",
+                    "order": 2,
+                    "padding": [
+                      28,
+                      {
+                        "n": 4,
+                        "unit": "%"
+                      },
+                      28,
+                      {
+                        "n": 4,
+                        "unit": "%"
+                      }
+                    ],
+                    "borderRight": {
+                      "width": 0,
+                      "color": "#3F3E39"
+                    },
+                    "borderTop": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Get started"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p10n5"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Introduction",
+                              "link": {
+                                "page": "/"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n6"
+                      }
+                    ],
+                    "id": "p10n4"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Concepts"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p10n8"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Overview",
+                              "link": {
+                                "page": "/overview"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n9"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Nodes",
+                              "link": {
+                                "page": "/overview-nodes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10na"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Style layers and values",
+                              "link": {
+                                "page": "/overview-style-layers-and-values"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nb"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Kinds and limits",
+                              "link": {
+                                "page": "/overview-kinds-and-limits"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nc"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Colours and shadows",
+                              "link": {
+                                "page": "/overview-colours-and-shadows"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nd"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Focus, buttons and linked blocks",
+                              "link": {
+                                "page": "/overview-focus-buttons-and-linked-blocks"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10ne"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Menus and layers that open on hover",
+                              "link": {
+                                "page": "/overview-menus-and-layers-that-open-on-hover"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nf"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "State and width layers",
+                              "link": {
+                                "page": "/overview-state-and-width-layers"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10ng"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Versions and migration",
+                              "link": {
+                                "page": "/overview-versions-and-migration"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nh"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Plug-ins",
+                              "link": {
+                                "page": "/overview-plug-ins"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10ni"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Validation",
+                              "link": {
+                                "page": "/overview-validation"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nj"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Changing a site",
+                              "link": {
+                                "page": "/overview-changing-a-site"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nk"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Compiling",
+                              "link": {
+                                "page": "/overview-compiling"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nl"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Measure",
+                              "link": {
+                                "page": "/overview-measure"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nm"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Guarantees and their limits",
+                              "link": {
+                                "page": "/overview-guarantees-and-their-limits"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nn"
+                      }
+                    ],
+                    "id": "p10n7"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Folder sites"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p10np"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The folder",
+                              "link": {
+                                "page": "/folder"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nq"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The files",
+                              "link": {
+                                "page": "/folder-the-files"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nr"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Ids",
+                              "link": {
+                                "page": "/folder-ids"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10ns"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Commands",
+                              "link": {
+                                "page": "/folder-commands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nt"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": ".culm/: Culm's own record",
+                              "link": {
+                                "page": "/folder-culm-culms-own-record"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nu"
+                      }
+                    ],
+                    "id": "p10no"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Agents"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p10nw"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The MCP server",
+                              "link": {
+                                "page": "/mcp-server"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nx"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Every reply",
+                              "link": {
+                                "page": "/mcp-server-every-reply"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10ny"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Section profile (--sections)",
+                              "link": {
+                                "page": "/mcp-server-section-profile-sections"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10nz"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Full editing API (--full)",
+                              "link": {
+                                "page": "/mcp-server-full-editing-api-full"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n10"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Server instructions",
+                              "link": {
+                                "page": "/mcp-server-server-instructions"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n11"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Fonts, icons, borders and aliases",
+                              "link": {
+                                "page": "/mcp-server-fonts-icons-borders-and-aliases"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n12"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Hosting the MCP server",
+                              "link": {
+                                "page": "/hosting-mcp"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n13"
+                      }
+                    ],
+                    "id": "p10nv"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Apps"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p10n15"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Declared tools",
+                              "link": {
+                                "page": "/actions"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n16"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "What validation refuses",
+                              "link": {
+                                "page": "/actions-what-validation-refuses"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n17"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Islands and trust",
+                              "link": {
+                                "page": "/islands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n18"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Framed islands",
+                              "link": {
+                                "page": "/islands-framed-islands"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n19"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Live data",
+                              "link": {
+                                "page": "/live-data"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1a"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Bytes",
+                              "link": {
+                                "page": "/live-data-bytes"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1b"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The site policy",
+                              "link": {
+                                "page": "/policy"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1c"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "When you add a vendor script",
+                              "link": {
+                                "page": "/policy-when-you-add-a-vendor-script"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1d"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "■  ",
+                              "style": {
+                                "color": "#FF9400",
+                                "size": 11
+                              }
+                            },
+                            {
+                              "text": "Limits",
+                              "style": {
+                                "weight": 700
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1e"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Packages",
+                              "link": {
+                                "page": "/packages"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1f"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Approval",
+                              "link": {
+                                "page": "/packages-approval"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1g"
+                      }
+                    ],
+                    "id": "p10n14"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Reading and surfaces"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p10n1i"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Reading: Markdown twins",
+                              "link": {
+                                "page": "/reading"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1j"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Surfaces",
+                              "link": {
+                                "page": "/surfaces"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1k"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Operations",
+                              "link": {
+                                "page": "/surfaces-operations"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1l"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Refusals",
+                              "link": {
+                                "page": "/surfaces-refusals"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1m"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Required content",
+                              "link": {
+                                "page": "/surfaces-required-content"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1n"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Generative UI",
+                              "link": {
+                                "page": "/generative-ui"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1o"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "describeSurface",
+                              "link": {
+                                "page": "/generative-ui-describesurface"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1p"
+                      }
+                    ],
+                    "id": "p10n1h"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Effects"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p10n1r"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "GPU and WebAssembly",
+                              "link": {
+                                "page": "/gpu"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1s"
+                      }
+                    ],
+                    "id": "p10n1q"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Packages"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p10n1u"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The culm command",
+                              "link": {
+                                "page": "/cli"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1v"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The surface package",
+                              "link": {
+                                "page": "/surface-package"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1w"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The page policy",
+                              "link": {
+                                "page": "/surface-package-the-page-policy"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1x"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The WebMCP package",
+                              "link": {
+                                "page": "/webmcp-package"
+                              },
+                              "style": {
+                                "color": "#ADA897",
+                                "underline": false
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n1y"
+                      }
+                    ],
+                    "id": "p10n1t"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "More"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 12,
+                            "weight": 700,
+                            "color": "#ADA897",
+                            "upper": true,
+                            "letterSpacing": 0.06
+                          }
+                        },
+                        "id": "p10n20"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Benchmarks",
+                              "link": {
+                                "url": "https://culm.dev/compare"
+                              },
+                              "style": {
+                                "color": "#ADA897"
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15
+                          }
+                        },
+                        "id": "p10n21"
+                      }
+                    ],
+                    "id": "p10n1z"
+                  }
+                ],
+                "id": "p10n3"
+              },
+              {
+                "kind": "column",
+                "slot": {
+                  "grow": 1,
+                  "align": "start"
+                },
+                "props": {
+                  "as": "article"
+                },
+                "style": {
+                  "base": {
+                    "gap": 18,
+                    "maxWidth": {
+                      "n": 800,
+                      "unit": "px"
+                    },
+                    "width": "fill",
+                    "padding": [
+                      40,
+                      {
+                        "n": 4,
+                        "unit": "%"
+                      },
+                      72,
+                      {
+                        "n": 4,
+                        "unit": "%"
+                      }
+                    ]
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Apps"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 13,
+                        "color": "#ADA897"
+                      }
+                    },
+                    "id": "p10n23"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "h1",
+                      "runs": [
+                        {
+                          "text": "Limits"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 46,
+                        "weight": 800,
+                        "lineHeight": 1.04,
+                        "letterSpacing": -0.03,
+                        "balance": true
+                      },
+                      "phone": {
+                        "size": 30
+                      }
+                    },
+                    "id": "p10n24"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "These are stated, not tested away."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p10n25"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "h2",
+                      "runs": [
+                        {
+                          "text": "Navigation is not restricted"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 27,
+                        "weight": 700,
+                        "lineHeight": 1.2,
+                        "balance": true,
+                        "padding": [
+                          28,
+                          0,
+                          0,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill"
+                      }
+                    },
+                    "id": "p10n26"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "No policy browsers support can stop a link, a redirect or "
+                        },
+                        {
+                          "text": "location.href = …",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠. A script that can run can send the visitor, and what it knows, elsewhere by navigating (a URL can carry data). The policy limits what the page loads and sends in the background; it does not limit where the visitor can be sent. Treat any code you let run on a page as able to do this."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p10n27"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "h2",
+                      "runs": [
+                        {
+                          "text": "Styles: "
+                        },
+                        {
+                          "text": "'unsafe-inline'",
+                          "style": {
+                            "font": "sys:mono"
+                          }
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 27,
+                        "weight": 700,
+                        "lineHeight": 1.2,
+                        "balance": true,
+                        "padding": [
+                          28,
+                          0,
+                          0,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill"
+                      }
+                    },
+                    "id": "p10n28"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "style-src",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " allows inline styles because the compiler writes "
+                        },
+                        {
+                          "text": "style",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " attributes itself (the background of a hero, the margin of an icon, the paint of every shape). A policy with no inline style would break the pages Culm writes. Scripts stay hash-only. An injected style is therefore not stopped by this policy; an injected script is. This was a plan decision, recorded with its evidence in "
+                        },
+                        {
+                          "text": "limits.md",
+                          "link": {
+                            "url": "https://github.com/Culmjs/core/blob/main/docs/app/limits.md"
+                          }
+                        },
+                        {
+                          "text": ", not an owner ruling."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p10n29"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "h2",
+                      "runs": [
+                        {
+                          "text": "Images stay open until you declare them"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 27,
+                        "weight": 700,
+                        "lineHeight": 1.2,
+                        "balance": true,
+                        "padding": [
+                          28,
+                          0,
+                          0,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill"
+                      }
+                    },
+                    "id": "p10n2a"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "With no "
+                        },
+                        {
+                          "text": "origins",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " key in "
+                        },
+                        {
+                          "text": "site.json",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, "
+                        },
+                        {
+                          "text": "img-src",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " keeps "
+                        },
+                        {
+                          "text": "https:",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠: a remote image keeps working, and so does a script that makes an image request to any "
+                        },
+                        {
+                          "text": "https",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " address (an image request is a way to send a short message out). Once "
+                        },
+                        {
+                          "text": "origins.img",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " is declared, only those origins are listed (and the poster origin of each embed provider the site uses), and the build refuses a remote image outside them with a "
+                        },
+                        {
+                          "text": "POLICY_VIOLATION",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠. Declare "
+                        },
+                        {
+                          "text": "origins.img",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " for any site that holds sign-in. An agent cannot declare it: "
+                        },
+                        {
+                          "text": "setOrigins",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " is refused by the default guard (see "
+                        },
+                        {
+                          "text": "mcp.md",
+                          "link": {
+                            "page": "/mcp-server"
+                          }
+                        },
+                        {
+                          "text": ")."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p10n2b"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "h2",
+                      "runs": [
+                        {
+                          "text": "The policy is per build"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 27,
+                        "weight": 700,
+                        "lineHeight": 1.2,
+                        "balance": true,
+                        "padding": [
+                          28,
+                          0,
+                          0,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill"
+                      }
+                    },
+                    "id": "p10n2c"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "The hashes are the build's. A page from another build has hashes this document's policy does not list. So when you redeploy while a visitor has a tab open, the in-place navigation script compares the policy of the page it fetched with the one it holds, finds them different, and does a full page load instead of a swap. Nothing breaks; the visitor gets an ordinary page load. The same rule means a swap can never add a script the current policy does not allow."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p10n2d"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "h2",
+                      "runs": [
+                        {
+                          "text": "What is checked in a browser, and where"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 27,
+                        "weight": 700,
+                        "lineHeight": 1.2,
+                        "balance": true,
+                        "padding": [
+                          28,
+                          0,
+                          0,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill"
+                      }
+                    },
+                    "id": "p10n2e"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Every claim above that depends on browser behaviour was measured in Chromium only (a driver on the repository's own DevTools code, with no playwright). Safari and Firefox have not been run on the hash-only "
+                        },
+                        {
+                          "text": "script-src",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " with "
+                        },
+                        {
+                          "text": "integrity",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": "⁠, on "
+                        },
+                        {
+                          "text": "import()",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " against that policy, or on policy inheritance by "
+                        },
+                        {
+                          "text": "srcdoc",
+                          "style": {
+                            "font": "sys:mono",
+                            "size": 14,
+                            "bg": "#33322E",
+                            "nowrap": true
+                          }
+                        },
+                        {
+                          "text": " frames. Until someone does, treat those as Chromium results. This is an open item for the owner and is also listed in "
+                        },
+                        {
+                          "text": "limits.md",
+                          "link": {
+                            "url": "https://github.com/Culmjs/core/blob/main/docs/app/limits.md"
+                          }
+                        },
+                        {
+                          "text": "."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 16,
+                        "lineHeight": 1.7,
+                        "color": "#E9E3CB"
+                      }
+                    },
+                    "id": "p10n2f"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "h2",
+                      "runs": [
+                        {
+                          "text": "What the policy does not cover"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 27,
+                        "weight": 700,
+                        "lineHeight": 1.2,
+                        "balance": true,
+                        "padding": [
+                          28,
+                          0,
+                          0,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill"
+                      }
+                    },
+                    "id": "p10n2g"
+                  },
+                  {
+                    "kind": "list",
+                    "props": {
+                      "marker": "disc"
+                    },
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          22
+                        ],
+                        "color": "#E9E3CB",
+                        "width": "fill"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "It does not stop a script that is allowed to run from doing what scripts do within the page: reading the page, its storage and its form fields, and sending what it reads to a declared origin. That is why an island from a package runs in a sandboxed frame by default (see "
+                                },
+                                {
+                                  "text": "islands.md",
+                                  "link": {
+                                    "page": "/islands"
+                                  }
+                                },
+                                {
+                                  "text": ")."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p10n2j"
+                          }
+                        ],
+                        "id": "p10n2i"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "It does not stop WebRTC, which has no directive. It is open from a framed island: measured in Chromium with the test driver's two flags dropped, and not run in Safari or Firefox. The test driver launches Chromium with two flags that hide it (see "
+                                },
+                                {
+                                  "text": "islands.md",
+                                  "link": {
+                                    "page": "/islands"
+                                  }
+                                },
+                                {
+                                  "text": " and "
+                                },
+                                {
+                                  "text": "limits.md",
+                                  "link": {
+                                    "url": "https://github.com/Culmjs/core/blob/main/docs/app/limits.md"
+                                  }
+                                },
+                                {
+                                  "text": ")."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p10n2l"
+                          }
+                        ],
+                        "id": "p10n2k"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "It does not give an outside tool a place to run a script in the page. A form, a scheduling page or a player from another service is a frame: its provider's origin is in "
+                                },
+                                {
+                                  "text": "frame-src",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, and what runs in the frame runs on that provider's origin, under that provider's rules. "
+                                },
+                                {
+                                  "text": "script-src",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " lists hashes and never an origin (with one exception, above), so there is no trusted script origin, and a vendor's own script tag cannot be added by hand, through "
+                                },
+                                {
+                                  "text": "hostScripts",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " or by an agent: only the five vendors of "
+                                },
+                                {
+                                  "text": "analytics.vendors",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " can, each with "
+                                },
+                                {
+                                  "text": "widenPolicy",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠, and that widens the policy (see \"When you add a vendor script\"). Culm also writes no script that makes the frame: the page holds a link, and a product that wants the frame passes its own script through "
+                                },
+                                {
+                                  "text": "hostScripts",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " (see "
+                                },
+                                {
+                                  "text": "overview.md",
+                                  "link": {
+                                    "page": "/overview"
+                                  }
+                                },
+                                {
+                                  "text": ")."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p10n2n"
+                          }
+                        ],
+                        "id": "p10n2m"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "It is not a replacement for a backend that checks the key. The page is public; see "
+                                },
+                                {
+                                  "text": "live-data.md",
+                                  "link": {
+                                    "page": "/live-data"
+                                  }
+                                },
+                                {
+                                  "text": "."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p10n2p"
+                          }
+                        ],
+                        "id": "p10n2o"
+                      }
+                    ],
+                    "id": "p10n2h"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "h1",
+                      "runs": [
+                        {
+                          "text": "What a person does"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 46,
+                        "weight": 800,
+                        "lineHeight": 1.04,
+                        "letterSpacing": -0.03,
+                        "balance": true
+                      }
+                    },
+                    "id": "p10n2q"
+                  },
+                  {
+                    "kind": "list",
+                    "props": {
+                      "marker": "disc"
+                    },
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          22
+                        ],
+                        "color": "#E9E3CB",
+                        "width": "fill"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Set "
+                                },
+                                {
+                                  "text": "host",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " in "
+                                },
+                                {
+                                  "text": "culm.json",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p10n2t"
+                          }
+                        ],
+                        "id": "p10n2s"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Declare "
+                                },
+                                {
+                                  "text": "origins.img",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " once the site has sign-in."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p10n2v"
+                          }
+                        ],
+                        "id": "p10n2u"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Add "
+                                },
+                                {
+                                  "text": "analytics.vendors",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " and "
+                                },
+                                {
+                                  "text": "widenPolicy",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " only when you accept that the vendor's host can serve the site any script; read the notice the build prints."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p10n2x"
+                          }
+                        ],
+                        "id": "p10n2w"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Deploy "
+                                },
+                                {
+                                  "text": "_headers",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " (and "
+                                },
+                                {
+                                  "text": "vercel.json",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " or "
+                                },
+                                {
+                                  "text": "firebase.json",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": "⁠) with the site, and look at the response header of a deployed page. A "
+                                },
+                                {
+                                  "text": "<meta>",
+                                  "style": {
+                                    "font": "sys:mono",
+                                    "size": 14,
+                                    "bg": "#33322E",
+                                    "nowrap": true
+                                  }
+                                },
+                                {
+                                  "text": " in the page is not proof that the header is sent."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p10n2z"
+                          }
+                        ],
+                        "id": "p10n2y"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 12
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Redeploy knowing that open tabs will load in full once."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 16,
+                                "lineHeight": 1.7,
+                                "color": "#E9E3CB"
+                              }
+                            },
+                            "id": "p10n31"
+                          }
+                        ],
+                        "id": "p10n30"
+                      }
+                    ],
+                    "id": "p10n2r"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "justify": "between",
+                        "gap": 28,
+                        "wrap": true,
+                        "width": "fill",
+                        "padding": [
+                          28,
+                          0,
+                          0,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Previous"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 13,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p10n34"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "When you add a vendor script",
+                                  "link": {
+                                    "page": "/policy-when-you-add-a-vendor-script"
+                                  },
+                                  "style": {
+                                    "color": "#FFF9DF",
+                                    "weight": 700
+                                  }
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17
+                              }
+                            },
+                            "id": "p10n35"
+                          }
+                        ],
+                        "id": "p10n33"
+                      },
+                      {
+                        "kind": "column",
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Next"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 13,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p10n37"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Packages",
+                                  "link": {
+                                    "page": "/packages"
+                                  },
+                                  "style": {
+                                    "color": "#FFF9DF",
+                                    "weight": 700
+                                  }
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17
+                              }
+                            },
+                            "id": "p10n38"
+                          }
+                        ],
+                        "id": "p10n36"
+                      }
+                    ],
+                    "id": "p10n32"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Edit this page on GitHub",
+                          "link": {
+                            "url": "https://github.com/Culmjs/core/blob/main/docs/app/policy.md"
+                          },
+                          "style": {
+                            "color": "#ADA897"
+                          }
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 13
+                      }
+                    },
+                    "id": "p10n39"
+                  }
+                ],
+                "id": "p10n22"
+              }
+            ],
+            "id": "p10n2"
+          }
+        ],
+        "id": "p10n1"
+      }
+    ],
+    "id": "p10n0"
+  }
+}

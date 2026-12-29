@@ -146,36 +146,54 @@
   "pages": [
     "index.json",
     "overview.json",
+    "overview-nodes.json",
+    "overview-style-layers-and-values.json",
+    "overview-kinds-and-limits.json",
+    "overview-colours-and-shadows.json",
+    "overview-focus-buttons-and-linked-blocks.json",
+    "overview-menus-and-layers-that-open-on-hover.json",
+    "overview-state-and-width-layers.json",
+    "overview-versions-and-migration.json",
     "overview-plug-ins.json",
+    "overview-validation.json",
     "overview-changing-a-site.json",
     "overview-compiling.json",
+    "overview-measure.json",
     "overview-guarantees-and-their-limits.json",
     "folder.json",
     "folder-the-files.json",
-    "folder-what-is-kept-when-culm-writes.json",
+    "folder-ids.json",
+    "folder-commands.json",
     "folder-culm-culms-own-record.json",
     "mcp-server.json",
     "mcp-server-every-reply.json",
     "mcp-server-section-profile-sections.json",
     "mcp-server-full-editing-api-full.json",
     "mcp-server-server-instructions.json",
+    "mcp-server-fonts-icons-borders-and-aliases.json",
     "hosting-mcp.json",
     "actions.json",
-    "actions-what-is-not-prevented.json",
+    "actions-what-validation-refuses.json",
     "islands.json",
+    "islands-framed-islands.json",
     "live-data.json",
+    "live-data-bytes.json",
     "policy.json",
+    "policy-when-you-add-a-vendor-script.json",
+    "policy-limits.json",
     "packages.json",
-    "packages-what-an-agent-may-do.json",
+    "packages-approval.json",
     "reading.json",
     "surfaces.json",
+    "surfaces-operations.json",
     "surfaces-refusals.json",
-    "surfaces-the-patch.json",
+    "surfaces-required-content.json",
     "generative-ui.json",
-    "generative-ui-mcp-apps-view.json",
+    "generative-ui-describesurface.json",
     "gpu.json",
     "cli.json",
     "surface-package.json",
+    "surface-package-the-page-policy.json",
     "webmcp-package.json"
   ],
   "header": {
@@ -549,6 +567,29 @@
                   }
                 },
                 "id": "ft5"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "Cookie choice",
+                      "link": {
+                        "url": "#culm-consent"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "ft6"
               }
             ],
             "id": "ft2"

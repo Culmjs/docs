@@ -4,5 +4,7 @@
   "plugins": [],
   "out": "dist",
   "features": { "llms": true },
-  "favicon": "assets/favicon.ico"
+  "favicon": "assets/favicon.ico",
+  // Google Analytics, the same stream as culm.dev, loads only after a visitor accepts; the footer link "Cookie choice" opens the prompt again.
+  "analytics": { "vendors": { "ga4": "G-3BKBHYEPDE" }, "widenPolicy": true, "consent": "ask" }
 }

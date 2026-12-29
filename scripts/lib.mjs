@@ -52,7 +52,7 @@ export const link = (label, to, base = {}, x = {}) => {
   const { color = C.text, weight, ...rest } = base
   return tx('p', [{ text: label, link: toLink(to), style: { color, ...(weight ? { weight } : {}), ...(x.plain ? { underline: false } : {}) } }], rest, x)
 }
-export const toLink = (to) => (typeof to !== 'string' ? to : /^(https?:)/.test(to) ? { url: to } : to.startsWith('mailto:') ? { email: to.slice(7) } : { page: to })
+export const toLink = (to) => (typeof to !== 'string' ? to : /^(https?:|#)/.test(to) ? { url: to } : to.startsWith('mailto:') ? { email: to.slice(7) } : { page: to })
 export const btn = (label, to, primary = false, x = {}) =>
   node(
     'button',
