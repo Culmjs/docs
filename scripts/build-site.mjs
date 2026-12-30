@@ -12,6 +12,7 @@ const pages = docsPages()
 
 const site = parse(readFileSync(root + 'site.json', 'utf8'))
 site.name = 'Culm docs'
+site.url = 'https://docs.culm.dev'
 site.centreMaxWidth = true
 site.look = { id: 'culm', name: 'Culm', family: 'Minimal', brand: C.amber, ink: C.text, bg: C.bg, headingFont: SANS, bodyFont: SANS, corners: 0, dark: 'light', headingWeight: 800 }
 const colour = { ink: C.text, canvas: C.bg, brand: C.amber, muted: C.mute, line: C.line }
@@ -28,7 +29,7 @@ mkdirSync(root + 'pages', { recursive: true })
 for (const f of readdirSync(root + 'pages')) if (!site.pages.includes(f)) rmSync(root + 'pages/' + f)
 pages.forEach((p, i) => {
   const tree = withIds(p.root, 'p' + i.toString(36) + 'n')
-  write('pages/' + p.file, { $schema: '../culm.schema.json', id: 'd' + i.toString(36), title: p.title, slug: p.slug, on: true, inMenu: false, inFooter: false, icon: '', root: tree })
+  write('pages/' + p.file, { $schema: '../culm.schema.json', id: 'd' + i.toString(36), title: p.title, slug: p.slug, description: p.description, image: p.image, on: true, inMenu: false, inFooter: false, icon: '', root: tree })
   const n = count(tree), d = depth(tree)
   if (n > 1800 || d > 11) console.warn(`  ${p.file}: ${n} nodes, depth ${d}`)
 })

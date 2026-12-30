@@ -32,7 +32,7 @@ const merge = (title, secs, names) => '# ' + title + '\n\n' + names.map((n) => s
 
 // The pages are made from whole markdown files, cut at their `## ` headings into pages of about 14,000 characters, so a change to a document
 // shows up after `npm run gen` without anyone editing a list of section names.
-const FILES = [
+export const FILES = [
   // [source file, nav group, nav title for the first page]
   ['README.md', 'Get started', 'Introduction'],
   ['docs/not-supported.md', 'Get started', 'What Culm does and does not'],
@@ -115,6 +115,17 @@ const sources = () => {
 }
 
 // as GitHub does: a tag is dropped, but `<name>` in code is text
+// The start of a page, for search results and share cards: its first paragraph up to about 200 characters. One that is short or leads into a list says little alone, so the title stands in.
+const describe = (p) => {
+  if (p.slug === '/') return 'The documentation of Culm, the JavaScript framework for websites that an agent builds: sites as JSON, agents over MCP, motion, forms, live data and surfaces.'
+  const i = p.tokens.findIndex((t) => t.type === 'paragraph_open' && !t.level)
+  const text = i < 0 ? '' : p.tokens[i + 1].children.map((t) => (t.type === 'softbreak' ? ' ' : t.type === 'html_inline' ? '' : t.content)).join('').trim()
+  let out = ''
+  for (const s of text.split(/(?<=[.?!]) (?=[A-Z])/)) if (!s.endsWith(':') && (out + s).length < 200) out += (out && ' ') + s; else break
+  return out.length >= 60 ? out : `${p.title}, in the documentation of Culm, the JavaScript framework for websites that an agent builds.`
+}
+/** The share picture of a source file, in assets/; the pages cut from it share the picture (scripts/social.mjs). */
+export const picture = (src) => 'social/' + ((SLUG[src] ?? posix.basename(src, '.md')) || 'introduction') + '.jpg'
 const slugOf = (t) => t.replace(/(`[^`]*`)|<[^>]+>/g, '$1').replace(/`/g, '').trim().toLowerCase().replace(/[^\w\- ]/g, '').replaceAll(' ', '-')
 const md = new MarkdownIt('commonmark').enable('table')
 
@@ -263,6 +274,8 @@ export const docsPages = () => {
         // each list around it takes 22 px of the column, about three characters
         out.push(...texts('p', runsOf(toks[i + 1], p, LONGEST - 3 * Math.max(0, lists - 1)), S.p))
         i += 3
+      } else if (t.type === 'fence' && t.info === 'mermaid') {
+        i++ // GitHub draws the diagram; here it would be its source
       } else if (t.type === 'fence' || t.type === 'code_block') {
         out.push(code(t.content))
         i++
@@ -359,6 +372,8 @@ export const docsPages = () => {
       id: p.slug === '/' ? 'docs' : 'docs' + p.slug.slice(1).replace(/[^a-z0-9]/g, ''),
       title: p.title + ' · Culm docs',
       slug: p.slug,
+      description: describe(p),
+      image: picture(p.src),
       root: frame([row([sidebar(p.slug), article], { width: 'fill', align: 'stretch' }, { tablet: { direction: 'column' } })]),
     }
   })
