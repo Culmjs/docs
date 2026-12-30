@@ -88,7 +88,7 @@ const SITE = process.env.CULM_SITE_URL ?? 'https://culm.dev'
 const sources = () => {
   const pages = []
   for (const [src, group, title] of FILES) {
-    const text = read(src).replace(/<h1[\s\S]*?<\/h1>\s*/, '').replace(/^# .*\n/m, '').trimStart()
+    const text = read(src).replace(/<h1[\s\S]*?<\/h1>\s*/, '').replace(/^<a id="[^"]*"><\/a>\n+/gm, '').replace(/^# .*\n/m, '').trimStart()
     const [pre, secs] = splitH2(text)
     const names = Object.keys(secs)
     const base = SLUG[src] ?? posix.basename(src, '.md')
